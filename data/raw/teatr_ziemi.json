@@ -1,0 +1,802 @@
+[
+ {
+  "title": "Barbara Kowalczyk",
+  "start": "2026-12-09T17:30:00+01:00",
+  "end": "2027-01-03T23:59:00+01:00",
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/barbara-kowalczyk.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Wystawy"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/banerekkowalczyk800x1000.jpg",
+  "description": "Granice percepcji - malarskie introspekcje",
+  "ticket_url": null
+ },
+ {
+  "title": "Goło i wesoło. Sylwester w Teatrze",
+  "start": "2026-12-31T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/golo-i-wesolo-sylwester-w-teatrze.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/gooiwesoo_31-12.jpg",
+  "description": "Tylko dla widzów dorosłych",
+  "ticket_url": null
+ },
+ {
+  "title": "Goło i wesoło. Sylwester w Teatrze",
+  "start": "2026-12-31T21:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/golo-i-wesolo-sylwester-w-teatrze.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/gooiwesoo_31-12.jpg",
+  "description": "Tylko dla widzów dorosłych",
+  "ticket_url": null
+ },
+ {
+  "title": "Skrzypek na dachu - wersja filmowa!",
+  "start": "2027-01-03T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/skrzypek-na-dachu-wersja-filmowa.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/skrzypeknadachu_musical.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "A z nami kolęda 2027 - koncert ze wspólnym śpiewaniem kolęd",
+  "start": "2027-01-06T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/a-z-nami-koleda-2027-koncert-ze-wspolnym-spiewaniem-koled.html",
+  "venue": "Klub Kultury Harcówka",
+  "address": "Zakątek 19",
+  "district": "Ligota",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/2027plakatkoldy_9i16rswj5z72ft.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Przez ścianę",
+  "start": "2027-01-11T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/przez-sciane.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/przezcian.jpg",
+  "description": "dkfekran",
+  "ticket_url": null
+ },
+ {
+  "title": "Utrata równowagi",
+  "start": "2027-01-12T08:15:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/utrata-rownowagi.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/utratarwnowagi.jpg",
+  "description": "Mała Akademia Filmowa",
+  "ticket_url": null
+ },
+ {
+  "title": "Marian Bednarek",
+  "start": "2027-01-13T17:30:00+01:00",
+  "end": "2027-02-28T23:59:00+01:00",
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/marian-bednarek.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Wystawy"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/banerekbednarek800x1000.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Orkiestra Księżniczek - Noworoczny Koncert Wiedeński",
+  "start": "2027-01-14T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/orkiestra-ksiezniczek-noworoczny-koncert-wiedenski.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/orkiestraksiniczek_14-01-20272.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Carrantuohill – 40 lat minęło… i gramy dalej!",
+  "start": "2027-01-15T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/carrantuohill-40-lat-minelo-i-gramy-dalej.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/carrantuohill2027.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Igor Kwiatkowski - Introwertyk",
+  "start": "2027-01-16T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/igor-kwiatkowski-introwertyk.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/igorkwiatkowski-introwertyk_42qboju5.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Zakonnice w przebraniu",
+  "start": "2027-01-17T15:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/zakonnice-w-przebraniu.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/zakonnicezprzebraniu.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Zakonnice w przebraniu",
+  "start": "2027-01-17T18:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/zakonnice-w-przebraniu.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/zakonnicezprzebraniu.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Natura miłości",
+  "start": "2027-01-18T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/natura-milosci.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/naturamioci.jpg",
+  "description": "dkf ekran",
+  "ticket_url": null
+ },
+ {
+  "title": "\"Godej do mie\". Rybnicka premiera filmu w reżyserii Roberta Talarczyka",
+  "start": "2027-01-19T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/2160x2700-plakat-gdm-v01.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Ballady Rockowe przy Świecach: Polskie Legendy. Najważniejsze utwory polskiego rocka w jednym koncercie",
+  "start": "2027-01-21T19:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/ballady-rockowe-przy-swiecach-polskie-legendy-najwazniejsze-utwory-polskiego-rocka-w-jednym-koncercie.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/posterballadyrockoweikonypolskielegendy.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Teresa Werner. 15-lecie solowej kariery artystycznej!",
+  "start": "2027-01-22T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/teresa-werner-15-lecie-solowej-kariery-artystycznej.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/800x1000rybnik.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Budka Suflera w Rybniku!",
+  "start": "2027-01-23T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/budka-suflera-w-rybniku.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/budkasuflera.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Leszek Możdżer Solo",
+  "start": "2027-01-24T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/leszek-mozdzer-solo-012027.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/leszekmoder_800x1000px1.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Debiut",
+  "start": "2027-01-25T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/debiut.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/debiut.jpg",
+  "description": "dkf ekran",
+  "ticket_url": null
+ },
+ {
+  "title": "NOWOROCZNA GALA – Koncert Wiedeński",
+  "start": "2027-01-26T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/noworoczna-gala-koncert-wiedenski.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/26-01-2027polecane-rybnik.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Eleni – 50 lat na scenie. Koncert jubileuszowy",
+  "start": "2027-01-27T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/eleni-50-lat-na-scenie-koncert-jubileuszowy.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/rybnikjpgeleni.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Vivaldi przy świecach",
+  "start": "2027-01-28T19:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/vivaldi-przy-swiecach.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/600x850.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Małgorzata Ostrowska - 45 lat: koncert jubileuszowy",
+  "start": "2027-01-29T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/malgorzata-ostrowska-45-lat-koncert-jubileuszowy.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/m-ostrowska800x1000px.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Andrzej Sikorowski w duecie z Jackiem Królikiem",
+  "start": "2027-01-30T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/andrzej-sikorowski-w-duecie-z-jackiem-krolikiem.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/sikorowski_552x736_341.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Królowe życia",
+  "start": "2027-01-31T15:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolowe-zycia.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/krloweycia.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Królowe życia",
+  "start": "2027-01-31T18:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolowe-zycia.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/krloweycia.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Mietek Szcześniak - Czarno na białym",
+  "start": "2027-02-12T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/mietek-szczesniak-czarno-na-bialym.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/mietekszczesniak.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Historie miłosne",
+  "start": "2027-02-13T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/historie-milosne.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/historiemiosne.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Historie miłosne",
+  "start": "2027-02-13T18:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/historie-milosne.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/historiemiosne.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "IRA - Romantycznie",
+  "start": "2027-02-14T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/ira-romantycznie.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/iraromantycznie.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Erotic-Zdrój, czyli sanatorium nie wybacza",
+  "start": "2027-02-19T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/erotic-zdroj-czyli-sanatorium-nie-wybacza.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/eroticzdrj.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Erotic-Zdrój, czyli sanatorium nie wybacza",
+  "start": "2027-02-19T19:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/erotic-zdroj-czyli-sanatorium-nie-wybacza.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/eroticzdrj.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Rubinowe Gody",
+  "start": "2027-02-27T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/rubinowe-gody.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/rubinowegody.jpg",
+  "description": "Nowy termin",
+  "ticket_url": null
+ },
+ {
+  "title": "Między łóżkami",
+  "start": "2027-03-02T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/miedzy-lozkami-032027.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/midzykami2027.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Michał Bajor - \"JESZCZE...\"",
+  "start": "2027-04-02T19:00:00+02:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/michal-bajor-jeszcze.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/m-bajor-jeszcze.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Krzysztof Cugowski z Zespołem Mistrzów - Wiek to tylko liczba",
+  "start": "2027-04-03T18:00:00+02:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/krzysztof-cugowski-z-zespolem-mistrzow-wiek-to-tylko-liczba.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/k-cugowski.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Gra w randki. Komedia Petera Quiltera",
+  "start": "2027-04-04T15:30:00+02:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/gra-w-randki-komedia-petera-quiltera.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/teatr-kwadrat-gra-w-randki-plakat-internet.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "ŚWIATOWA PREMIERA! Orkiestra Księżniczek - Koncert Wiedeński 5 / Część 5.",
+  "start": "2027-04-20T20:00:00+02:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/swiatowa-premiera-orkiestra-ksiezniczek-koncert-wiedenski-5-czesc-5.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/kw5_7_960x1200.jpg",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Chór Mnichów przy świecach. Średniowieczna forma. Współczesne brzmienie",
+  "start": "2027-04-22T19:30:00+02:00",
+  "end": null,
+  "has_time": true,
+  "source": "teatr_ziemi",
+  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/chor-mnichow-przy-swiecach-sredniowieczna-forma-wspolczesne-brzmienie.html",
+  "venue": "Teatr Ziemi Rybnickiej",
+  "address": "Plac Teatralny im. Kazimierza Kutza 1",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.teatrziemirybnickiej.pl/files/events/chrmnichw.jpg",
+  "description": "",
+  "ticket_url": null
+ }
+]

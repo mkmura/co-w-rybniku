@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Rybnik. Miasto z piernika",
+  "start": "2026-12-17T00:00:00+01:00",
+  "end": "2027-01-10T23:59:00+01:00",
+  "has_time": false,
+  "source": "juliusz",
+  "url": "https://www.juliusz.eu/rybnik-miasto-z-piernika",
+  "venue": "Edukatorium Juliusz",
+  "address": "ul. Klasztorna 11",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Wystawy",
+   "Spotkania i literatura"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.juliusz.eu/images/og/news/816/aktualnosci-juliusz-eu-4_6b21284a68b164_07960225.jpg.jpg",
+  "description": "Wystawa prac konkursowych uczniów Branżowej Szkoły I Stopnia Izby Rzemieślniczej w Rybniku Zabytkowa i współczesna architektura Rybnika stała się inspiracją do stworzenia niezwykłych miniatur z tradycyjnego piernikowego ciasta. Na wystawie „Rybnik. Miasto z piernika” miejskie budowle, fragmenty ulic i placów zyskują niecodzienną, świąteczną formę. Ekspozycja jest rezultatem szkolnego konkursu cuki",
+  "ticket_url": null
+ },
+ {
+  "title": "Ludzka dłoń w małym palcu",
+  "start": "2027-01-19T09:00:00+01:00",
+  "end": "2027-01-29T13:00:00+01:00",
+  "has_time": true,
+  "source": "juliusz",
+  "url": "https://www.juliusz.eu/ludzka-dlon-w-malym-palcu",
+  "venue": "Edukatorium Juliusz",
+  "address": "ul. Klasztorna 11",
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "free": false,
+  "price": "25 zł",
+  "image": "https://www.juliusz.eu/images/og/news/813/raczka-edyta-kurczok_6b0045f1746786_70042939.jpg.jpg",
+  "description": "Dla: dzieci i młodzież w wieku 6-12 lat (grupy zorganizowane). Czas: 90 min. Zapisy: +48 797 356 147 (telefonicznie lub SMS-em), bilety@juliusz.eu. zajęcia realizowane są od wtorku do piątku. Ferie 2027 - warsztaty dla dzieci prowadzenie: Justyna Czorny, Aleksandra Borowska, Małgorzata Cała Przepis na udane ferie jest na wyciągnięcie ręki! Nie od dziś wiadomo, że najlepsza nauka to ta połączona z ",
+  "ticket_url": null
+ }
+]

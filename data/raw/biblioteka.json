@@ -1,0 +1,363 @@
+[
+ {
+  "title": "Spotkanie z Katarzyną Surmiak-Domańską",
+  "start": "2027-01-28T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/spotkanie-z-katarzyna-surmiak-domanska/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Sesja RPG w Strefie Młodych z cyklu „Miesięcznik Przygód”",
+  "start": "2027-01-09T10:00:00+01:00",
+  "end": "2027-01-09T14:00:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/sesja-rpg-w-strefie-mlodych-z-cyklu-miesiecznik-przygod/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Cozy English – rozmowy w j. angielskim z native speakerem w Strefie Młodych",
+  "start": "2027-01-12T17:00:00+01:00",
+  "end": "2027-01-12T18:30:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/cozy-english-rozmowy-w-j-angielskim-z-native-speakerem-w-strefie-mlodych/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Sesja RPG w Strefie Młodych",
+  "start": "2027-01-27T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/sesja-rpg-w-strefie-mlodych/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "„Strony dla młodych” – rozmowy o książkach w Strefie Młodych",
+  "start": "2027-01-16T11:00:00+01:00",
+  "end": "2027-01-16T12:00:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/strony-dla-mlodych-rozmowy-o-ksiazkach-w-strefie-mlodych/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "„Między słówkami” – zajęcia literackie dla dzieci",
+  "start": "2027-01-16T10:00:00+01:00",
+  "end": "2027-01-16T11:00:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/miedzy-slowkami-zajecia-literackie-dla-dzieci/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "98. giełda płyt winylowych Vinyl Swap",
+  "start": "2027-01-10T09:00:00+01:00",
+  "end": "2027-01-10T13:00:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/98-gielda-plyt-winylowych-vinyl-swap/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Wystawa „Piękno” Elwiry Zembrzuski",
+  "start": "2027-01-08T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/wystawa-piekno-elwiry-zembrzuski/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Wystawy"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "DKK w Filii nr 2: „Wszystkie życia Hedy Lamarr”",
+  "start": "2027-01-29T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/dkk-w-filii-nr-2-wszystkie-zycia-hedy-lamarr/",
+  "venue": "Filia nr 2 (Maroko)",
+  "address": null,
+  "district": "Maroko-Nowiny",
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Jak nie zgubić siebie w świecie nadmiaru? – dr Joanna Wojsiat w cyklu Swoją drogą",
+  "start": "2027-01-12T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/jak-nie-zgubic-siebie-w-swiecie-nadmiaru-dr-joanna-wojsiat-w-cyklu-swoja-droga/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Trump to nie wszystko. O jaką Amerykę toczy się walka? – spotkanie z Magdaleną Górnicką-Partyką",
+  "start": "2027-01-14T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/trump-to-nie-wszystko-o-jaka-ameryke-toczy-sie-walka-spoitkanie-z-magdalena-gornicka-partyka/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Literatura, która przekracza granice światów – spotkanie z Joanną Bator",
+  "start": "2027-01-15T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/literatura-ktora-przekracza-granice-swiatow-spotkanie-z-joanna-bator/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Medytacje kulturalne dra Jacka Kurka",
+  "start": "2027-01-19T17:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/medytacje-kulturalne-dra-jacka-kurka/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Biblioteczny klub planszówkowy w styczniu",
+  "start": "2027-01-18T17:00:00+01:00",
+  "end": "2027-01-18T19:00:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/biblioteczny-klub-planszowkowy-w-styczniu/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "DKK wokół książki Anny Arno pt. „Konstanty Ildefons Gałczyński. Niebezpieczny poeta”",
+  "start": "2027-01-13T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/dkk-wokol-ksiazki-anny-arno-pt-konstanty-ildefons-galczynski-niebezpieczny-poeta/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Tu czytamy w styczniu – ruszyły zapisy!",
+  "start": "2027-01-07T00:00:00+01:00",
+  "end": "2027-01-30T00:00:00+01:00",
+  "has_time": false,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/tu-czytamy-w-styczniu-2/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Styczniowa wyprzedaż magazynowa",
+  "start": "2027-01-09T09:00:00+01:00",
+  "end": "2027-01-09T13:00:00+01:00",
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/styczniowa-wyprzedaz-magazynowa/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Inne"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Troska i zależność. Anna Cieplak w eKOrelacjach",
+  "start": "2027-01-07T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "biblioteka",
+  "url": "https://www.biblioteka.rybnik.pl/wydarzenia/troska-i-zaleznosc-anna-cieplak-w-ekorelacjach/",
+  "venue": "Biblioteka główna",
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ }
+]

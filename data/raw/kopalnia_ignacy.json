@@ -1,0 +1,83 @@
+[
+ {
+  "title": "Kolędowanie na parafii. Koncert zespołu Albo i Nie",
+  "start": "2027-01-06T16:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "kopalnia_ignacy",
+  "url": "https://www.kopalniaignacy.pl/wydarzenia/koledowanie-na-parafii-koncert-zespolu-albo-i-nie/",
+  "venue": "Kościół pw. Bożego Ciała i św. Barbary",
+  "address": "ul. I. Mościckiego 3",
+  "district": "Niewiadom",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": true,
+  "price": null,
+  "image": "https://www.kopalniaignacy.pl/wp-content/uploads/2026/12/fb-post_wydarzenie-szablon.webp",
+  "description": "Kolędowanie z zespołem Albo i Nie w Rybniku. Koncert odbędzie się 6 stycznia 2027 r. o godz. 16:30. Wstęp wolny!",
+  "ticket_url": null
+ },
+ {
+  "title": "„Tajemnice Bożego Narodzenia w ikonie”",
+  "start": "2027-01-16T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "kopalnia_ignacy",
+  "url": "https://www.kopalniaignacy.pl/wydarzenia/tajemnice-bozego-narodzenia-w-ikonie-wystawa-wydzialu-kalokagathia-slaskiej-szkoly-ikonograficznej/",
+  "venue": "Galeria Sprężarkownia",
+  "address": "ul. I. Mościckiego 3",
+  "district": "Niewiadom",
+  "city": "Rybnik",
+  "categories": [
+   "Wystawy"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.kopalniaignacy.pl/wp-content/uploads/2026/12/projekt-bez-nazwy-_52_.webp",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Klub Młodego Odkrywcy wraca na Ignacego!",
+  "start": "2027-01-08T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "kopalnia_ignacy",
+  "url": "https://www.kopalniaignacy.pl/wydarzenia/klub-mlodego-odkrywcy-wraca-na-ignacego/",
+  "venue": "Zabytkowa Kopalnia Ignacy",
+  "address": "ul. I. Mościckiego 3",
+  "district": "Niewiadom",
+  "city": "Rybnik",
+  "categories": [
+   "Warsztaty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.kopalniaignacy.pl/wp-content/uploads/2026/12/fb-post_wydarzenie-szablon-_1_-2.webp",
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Ferie na Ignacym – półkolonie zimowe 2027",
+  "start": "2027-01-18T00:00:00+01:00",
+  "end": "2027-01-22T23:59:00+01:00",
+  "has_time": false,
+  "source": "kopalnia_ignacy",
+  "url": "https://www.kopalniaignacy.pl/wydarzenia/ferie-na-ignacym-polkolonie-zimowe-2027/",
+  "venue": "Zabytkowa Kopalnia Ignacy",
+  "address": "ul. I. Mościckiego 3",
+  "district": "Niewiadom",
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "free": null,
+  "price": null,
+  "image": "https://www.kopalniaignacy.pl/wp-content/uploads/2026/12/zabytkowa-kopalnia-ignacy-post-fb-_68_-e1796831613674.webp",
+  "description": "W programie półkolonii znalazły się warsztaty, zajęcia edukacyjne i ruchowe, kulig oraz wyjazdy do ciekawych miejsc regionu.",
+  "ticket_url": null
+ }
+]

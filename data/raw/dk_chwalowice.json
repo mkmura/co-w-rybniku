@@ -1,0 +1,289 @@
+[
+ {
+  "title": "Karnawał dla dzieci",
+  "start": "2027-02-06T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "\"Karnawał dla dzieci\" czyli animacje i zabawy. Godz. 15.00-16.00 - dla dzieci w wieku 2-4 lat. Bilety w cenie: 30zł. Godz. 16:30 -dla dzieci w wieku 5-8 lat. Bilety w cenie: 35zł.",
+  "ticket_url": null
+ },
+ {
+  "title": "Interaktywny, sensoryczny spektakl teatralny dla najmłodszych dzieci (w wieku 1–5 lat ) pt",
+  "start": "2027-02-07T11:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Teatr i kabaret"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "interaktywny, sensoryczny spektakl teatralny dla najmłodszych dzieci (w wieku 1–5 lat ) pt. \"Baballoon\", w wykonaniu Aktorek Teatru SAFO. Bilety dostępne w kasie domu kultury i w sprzedaży internetowej. Bilety: 35 zł (dorosły), 25 zł (dziecko). Obowiązuje 20% zniżka z Rybnicką Kartą Mieszkańca RYBKA.",
+  "ticket_url": null
+ },
+ {
+  "title": "Spektakl w wykonaniu grupy teatralnej działającej w domu kultury \"Dziwadło\" pt",
+  "start": "2027-02-11T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "spektakl w wykonaniu grupy teatralnej działającej w domu kultury \"Dziwadło\" pt. \"Alladyn\".",
+  "ticket_url": null
+ },
+ {
+  "title": "Jarmark staroci i rękodzieła",
+  "start": "2027-02-13T07:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Rybnicki Deptak",
+  "address": null,
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Warsztaty",
+   "Jarmarki i festyny"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "Jarmark staroci i rękodzieła. Rybnicki Deptak, ciąg ulic: Jana III Sobieskiego i Powstańców Śląskich. Wydarzenie dla kolekcjonerów, wytwórców regionalnych wyrobów artystycznych, rękodzielników, sprzedawców używanych książek oraz wszystkich osób zainteresowanych sprzedażą lub wymianą własnych rzeczy używanych. Wstęp wolny.",
+  "ticket_url": null
+ },
+ {
+  "title": "Plejada Fajnych Filmów",
+  "start": "2027-02-26T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Kino",
+   "Spotkania i literatura"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "Plejada Fajnych Filmów. Spotkania z lekkim i przyjemnym, ale zawsze dobrym kinem, które bawi, relaksuje i przede wszystkim pozwala miło spędzić czas. Od godz. 17:30 czekamy na Was z kawą i małym słodkim co nieco. Wstęp wolny.",
+  "ticket_url": null
+ },
+ {
+  "title": "Jarmark staroci i rękodzieła",
+  "start": "2027-01-09T07:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Rybnicki Deptak",
+  "address": null,
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Warsztaty",
+   "Jarmarki i festyny"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "Jarmark staroci i rękodzieła. Rybnicki Deptak, ciąg ulic: Jana III Sobieskiego i Powstańców Śląskich. Wydarzenie dla kolekcjonerów, wytwórców regionalnych wyrobów artystycznych, rękodzielników, sprzedawców używanych książek oraz wszystkich osób zainteresowanych sprzedażą lub wymianą własnych rzeczy używanych. Wstęp wolny.",
+  "ticket_url": null
+ },
+ {
+  "title": "II Chwałowicki Koncert Noworoczny",
+  "start": "2027-01-10T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Sanktuarium św. Teresy od Dzieciątka Jezus",
+  "address": null,
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Koncerty"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "\"II Chwałowicki Koncert Noworoczny\" w Sanktuarium św. Teresy od Dzieciątka Jezus w Chwałowicach. Po raz kolejny na jednej scenie spotkają się artyści związani z Chwałowicami - osoby, które tutaj mieszkają, stąd pochodzą, tu pracują lub właśnie tutaj rozwijają swoje talenty i muzyczne pasje… ale mamy też niespodziewanego gościa z innej dzielnicy! To wydarzenie o wyjątkowym, wspólnotowym charakterze",
+  "ticket_url": null
+ },
+ {
+  "title": "Stand-Up Cezary Jurkiewicz",
+  "start": "2027-01-15T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "stand-Up Cezary Jurkiewicz - trasa z nowymi tekstami i monologami. Tylko dla dorosłych! Czas trwania: ok. 90 min. Organizator: Aleksandra Wieczorek evening comedy. Bilety dostępne tylko w sprzedaży internetowej na: kup bilecik",
+  "ticket_url": "https://www.kupbilecik.pl/pl/event/226733/rybnik/cezary-jurkiewicz?_gl=1*jflwk6*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAq5rYBhB-EiwAhj1Rdncn4VuN3okBff6wBJiI1suDhc76jaP4G5OyWjOjoPcEAO7iYpETwhoCq6MQAvD_BwE&gbraid=0AAAAAD2KxQpK66NsP5C4qIbJbRNJUDI7M"
+ },
+ {
+  "title": "Koncert \"Best Film Soundtracks\"",
+  "start": "2027-01-16T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty",
+   "Kino"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "koncert \"Best Film Soundtracks\". Najpiękniejsza muzyka filmowa w wyjątkowym wydaniu! Dombrova Piano Duo zagra na fortepianach kultowe melodie Zimmera, Williamsa, Morricone i innych mistrzów. Czas trwania: ok 80 min. Bilety dostępne tylko w sprzedaży internetowej na: biletyna",
+  "ticket_url": "https://biletyna.pl/koncert/Piano-Best-Covers-Best-Film-Soundtracks-Candles/Rybnik?eid=696728&utm_source=google&utm_medium=cpc&utm_campaign=c_4_o_2746_oc_22_n_Sales-Performance_Max-Koncerty_DF65&utm_content=18529407310&utm_content=&utm_agid=&utm_term=&creative=&device=c&placement=&gad_source=1&gad_campaignid=18529427938&gbraid=0AAAAApQS1EphnLgyrnhMjkASmtX4c-MvI&gclid=CjwKCAiAq5rYBhB-EiwAhj1RdnY-aHxz9JeTvs39M_cTfUYqYMddD8yw-uuxyb-yDHnDjdLNBAD7PxoC9s0QAvD_BwE"
+ },
+ {
+  "title": "Spektakl Teatru Lalek Marka Żyły pt",
+  "start": "2027-01-17T11:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Teatr i kabaret"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "spektakl Teatru Lalek Marka Żyły pt. \"Szopka Śląska, czyli Kacper, Melchior i… tego trzeciego mi brakuje!\" Wesoła historia dla dzieci i dorosłych o tym jak prosty górnik, Baltuś, udać się musiał do Betlejem aby przywitać nowonarodzonego Króla. W misji próbują przeszkodzić mu diabeł i Herod, zaś pomagają często rozkojarzeni aniołowie. Lalkowo, śmiesznie i przede wszystkim – po śląsku! Bilety: 35 zł",
+  "ticket_url": "https://biletyna.pl/dla-dzieci/Spektakl-Narodziny-Pana-czyli-Kacper-Melchior-i-tego-trzeciego-mi-brakuje/Rybnik?utm_source=referral&utm_medium=link&utm_campaign=linkgen&utm_content=733614"
+ },
+ {
+  "title": "Stand up Paweł Chałupka",
+  "start": "2027-01-20T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "stand up Paweł Chałupka - nowy program pt. \"Życie jest nobelon\". Tylko dla dorosłych! Organizator: Agencja Stand-up Comedy Warszawa. Bilety dostępne tylko w sprzedaży internetowej na: kup bilecik",
+  "ticket_url": "https://www.kupbilecik.pl/pl/event/228458/rybnik/pawel-chalupka?_gl=1*16nxbnj*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAq5rYBhB-EiwAhj1RdqbvBSBX1OMUb6XBXFpcLhkp24n859mZxlwrLVKCbZqT-b5IqalpkRoCI94QAvD_BwE&gbraid=0AAAAAD2KxQpK66NsP5C4qIbJbRNJUDI7M"
+ },
+ {
+  "title": "Plejada Fajnych Filmów",
+  "start": "2027-01-22T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Kino"
+  ],
+  "free": true,
+  "price": null,
+  "image": null,
+  "description": "Plejada Fajnych Filmów. Zobaczymy amerykański film z 2011 roku, wyreżyserowany przez Tate’a Taylora, będący ekranizacją bestsellerowej powieści Kathryn Stockett. W znakomitej obsadzie znaleźli się m.in. Emma Stone, Viola Davis, Octavia Spencer, Jessica Chastain oraz Bryce Dallas Howard. To piękna, wzruszająca, pełna humoru i mądrości opowieść o kobiecej solidarności, godności, sile przyjaźni i odw",
+  "ticket_url": null
+ },
+ {
+  "title": "Spektakl komediowy \"Sklep z facetami\"",
+  "start": "2027-01-24T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "spektakl komediowy \"Sklep z facetami\". Hit, który pokochało ponad 50 000 widzów! Ponad 300 spektakli, serialowa obsada i historie, przy których pomyślisz: „Skąd oni to znają?. Organizator: Artluuk Films Sp. z o. o z Warszawy. Bilety dostępne tylko w sprzedaży internetowej na: kup bilecik",
+  "ticket_url": "https://www.kupbilecik.pl/pl/event/209544/rybnik/sklep-z-facetami?utm_source=adwords&utm_medium=n_a_925&gad_source=1&gad_campaignid=23385694717&gbraid=0AAAAAD2KxQogIlDF98VVUPOi2mYcxxBjI&gclid=CjwKCAiAq5rYBhB-EiwAhj1RdsHGjoQV0eWoLR7AlrUW5ChmifdmtDym225L7lYQAESzW6n_OCq0SRoChgwQAvD_BwE"
+ },
+ {
+  "title": "Koncert zespołu \"Ponad Chmurami\"",
+  "start": "2027-01-29T19:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "dk_chwalowice",
+  "url": "https://www.dkchwalowice.pl/repertuar.html",
+  "venue": "Dom Kultury Chwałowice",
+  "address": "ul. 1 Maja 91b, Rybnik",
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "koncert zespołu \"Ponad Chmurami\" - poezja śpiewana. Piosenki z nowej płyty, ale także utwory, które od lat są śpiewane razem i które stały się ważną częścią historii zespołu \"Ponad Chmurami\". Organizator: NikART Nikodem Jacuk z Bystrzycy Kłodzkiej. Bilety dostępne tylko w sprzedaży internetowej na: kup bilecik",
+  "ticket_url": "https://www.kupbilecik.pl/pl/event/223482/rybnik/zespol-ponad-chmurami"
+ }
+]
