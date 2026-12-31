@@ -1,5 +1,46 @@
 [
  {
+  "title": "Oni wygrali Biegowe Grand Prix Rybnika",
+  "start": "2027-12-06T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/sport/Oni-wygrali-Biegowe-Grand-Prix-Rybnika/idn:4815",
+  "venue": null,
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci",
+   "Sport"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. Doświadczeni biegacze Katarzyna Parzych i Marcin Ciepłak wygrali tegoroczną 9. edycję zorganizowanego przez Miejski Ośrodek Sportu i Rekreacji Biegowego Grand Prix Rybnika. Bieg Barbórkowy, który odbył się 6 grudnia, czyli w dniu św. Mikołaja, był czwartą i ostatnią imprezą zaliczaną do Biegowego GP Rybnika. W czterech poprze",
+  "ticket_url": null
+ },
+ {
+  "title": "Park Handlowy S1 w Rybniku zaprasza na event świąteczny 19 grudnia",
+  "start": "2027-12-19T12:00:00+01:00",
+  "end": "2027-12-19T18:00:00+01:00",
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/biznes/Park-Handlowy-S1-w-Rybniku-zaprasza-na-event-swiateczny-19-grudnia-Na-gosci-czekaja-swiateczne-atrakcje-i-100-choinek/idn:4785",
+  "venue": "Park Handlowy S1",
+  "address": "ul. Żorska 2",
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Dla dzieci"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. Artykuł sponsorowany. Już 19 grudnia w Parku Handlowym S1 przy ul. Żorskiej 2 odbędzie się wielki event świąteczny z okazji niedawnego otwarcia parku. Na mieszkańców Rybnika i okolic czeka popołudnie pełne atrakcji, konkursów i niespodzianek – wśród nagród znajdzie się aż 100 choinek. Wydarzenie odbędzie się w godzinach od 12",
+  "ticket_url": null
+ },
+ {
   "title": "Patricia Kazadi i Sargis z Miejską Orkiestrą Dętą „Rybnik”",
   "start": "2027-01-03T17:00:00+01:00",
   "end": null,
@@ -17,6 +58,49 @@
   "price": null,
   "image": null,
   "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. Przed nami świąteczno-noworoczne koncerty w rybnickich kościołach z udziałem Miejskiej Orkiestry Dętej „Rybnik” i zaproszonych przez nią gości. Tym razem z rybnickimi muzykami wystąpi Patricia Kazadi, którą usłyszymy w kościołach w Rybnickiej Kuźni i Popielowie oraz Sargis, który zaśpiewa w Niedobczycach i Kamieniu. Ale to ni",
+  "ticket_url": null
+ },
+ {
+  "title": "Kiermasz świąteczny i koncert kolęd w Focus Parku",
+  "start": "2027-12-18T00:00:00+01:00",
+  "end": "2027-12-20T23:59:00+01:00",
+  "has_time": false,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Kiermasz-swiateczny-i-koncert-koled-w-Focus-Parku/idn:4794",
+  "venue": null,
+  "address": null,
+  "district": "Śródmieście",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty",
+   "Wystawy",
+   "Warsztaty",
+   "Jarmarki i festyny"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. Ręcznie wykonane ozdoby, wyjątkowe prezenty, klimatyczne dekoracje i muzyka, która wprowadzi w bożonarodzeniowy nastrój. W dniach 18-20 grudnia Focus Park w Rybniku zaprasza na kiermasz „Prezenty & Kolędy”. To doskonała okazja, by znaleźć niepowtarzalne upominki pod choinkę, a jednocześnie wesprzeć lokalne organizacje społecz",
+  "ticket_url": null
+ },
+ {
+  "title": "Rybnicka premiera słuchowiska „Mianujom mie Hanka”",
+  "start": "2027-12-11T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Rybnicka-premiera-sluchowiska-Mianujom-mie-Hanka/idn:4778",
+  "venue": null,
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Spotkania i literatura"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 11 grudnia w Zabytkowej Kopalni \"Ignacy\" w Niewiadomiu odbędzie się rybnicka premiera słuchowiska „Mianujom mie Hanka”. Przejmująca opowieść o śląskiej tożsamości poznamy w zupełnie nowej formie. Losów Hanki w mistrzowskiej interpretacji Grażyny Bułki wysłuchamy w zupełnej ciemności, w przestrzeni kopalni Ignacy. Słuchowisko ",
   "ticket_url": null
  }
 ]

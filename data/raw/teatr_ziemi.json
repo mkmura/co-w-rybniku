@@ -20,46 +20,6 @@
   "ticket_url": null
  },
  {
-  "title": "Goło i wesoło. Sylwester w Teatrze",
-  "start": "2026-12-31T18:00:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "teatr_ziemi",
-  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/golo-i-wesolo-sylwester-w-teatrze.html",
-  "venue": "Teatr Ziemi Rybnickiej",
-  "address": "Plac Teatralny im. Kazimierza Kutza 1",
-  "district": "Śródmieście",
-  "city": "Rybnik",
-  "categories": [
-   "Teatr i kabaret"
-  ],
-  "free": null,
-  "price": null,
-  "image": "https://www.teatrziemirybnickiej.pl/files/events/gooiwesoo_31-12.jpg",
-  "description": "Tylko dla widzów dorosłych",
-  "ticket_url": null
- },
- {
-  "title": "Goło i wesoło. Sylwester w Teatrze",
-  "start": "2026-12-31T21:30:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "teatr_ziemi",
-  "url": "https://www.teatrziemirybnickiej.pl/wydarzenia/golo-i-wesolo-sylwester-w-teatrze.html",
-  "venue": "Teatr Ziemi Rybnickiej",
-  "address": "Plac Teatralny im. Kazimierza Kutza 1",
-  "district": "Śródmieście",
-  "city": "Rybnik",
-  "categories": [
-   "Teatr i kabaret"
-  ],
-  "free": null,
-  "price": null,
-  "image": "https://www.teatrziemirybnickiej.pl/files/events/gooiwesoo_31-12.jpg",
-  "description": "Tylko dla widzów dorosłych",
-  "ticket_url": null
- },
- {
   "title": "Skrzypek na dachu - wersja filmowa!",
   "start": "2027-01-03T16:00:00+01:00",
   "end": null,

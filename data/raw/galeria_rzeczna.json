@@ -165,25 +165,5 @@
   "image": "https://galeriarzeczna.pl/app/uploads/2026/09/Apolonia-Dwurnik-Autoportret-autoportret-2026-olej-na-plotnie-146-x-114-cm-1-1024x955.jpg",
   "description": "Wystawa: Apolonia Dwurnik, Edward Dwurnik. Galeria czynna wt–czw 9–17, pt–niedz 11–19, w poniedziałki nieczynna.",
   "ticket_url": null
- },
- {
-  "title": "Ślady pędzla, kreski światów – przerwany dialog",
-  "start": "2026-12-04T00:00:00+01:00",
-  "end": "2026-12-31T23:59:00+01:00",
-  "has_time": false,
-  "source": "galeria_rzeczna",
-  "url": "https://galeriarzeczna.pl/wystawa/slady-pedzla-kreski-swiatow-przerwany-dialog/",
-  "venue": "Galeria Sztuki Rzeczna",
-  "address": "ul. Rzeczna 1",
-  "district": "Śródmieście",
-  "city": "Rybnik",
-  "categories": [
-   "Wystawy"
-  ],
-  "free": null,
-  "price": null,
-  "image": "https://galeriarzeczna.pl/app/uploads/2026/11/2003-Tysony-olej-deska-90x84-1-1024x971.jpg",
-  "description": "Wystawa: Andrzej Dyrcz. Galeria czynna wt–czw 9–17, pt–niedz 11–19, w poniedziałki nieczynna.",
-  "ticket_url": null
  }
 ]
