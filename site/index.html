@@ -124,6 +124,12 @@
 
     <div class="controls" id="fv-controls" role="search" hidden>
       <p class="lbl fvh">Preferowane</p>
+      <div class="row">
+        <div class="view" id="fv-mode" role="group" aria-label="Podsumowanie">
+          <button type="button" data-fvmode="week" aria-pressed="true">Tydzień</button>
+          <button type="button" data-fvmode="month" aria-pressed="false">Miesiąc</button>
+        </div>
+      </div>
       <div class="chips" id="fv-who" role="group" aria-label="Pokaż plan dla"></div>
       <div class="row weeknav" id="fv-nav">
         <button type="button" id="fv-prev" class="toggle quiet" aria-label="Poprzedni tydzień">‹</button>
@@ -204,7 +210,11 @@
   </main>
 
   <main id="preferowane" hidden>
-    <p id="fv-count" class="count" aria-live="polite"></p>
+    <div id="fv-sumrow" class="sumrow">
+      <p id="fv-count" class="count" aria-live="polite"></p>
+      <button type="button" id="fv-copy" class="btn alt" hidden>Kopiuj jako tekst</button>
+    </div>
+    <div id="fv-copybox" class="copybox"></div>
     <div id="fv-list"></div>
     <div id="fv-empty" class="empty" hidden>
       <p id="fv-empty-1"></p>
