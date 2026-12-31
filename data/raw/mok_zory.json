@@ -1,0 +1,1022 @@
+[
+ {
+  "title": "31.12 Czw",
+  "start": "2026-12-31T22:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3935-sylwester_z_teatrem_zelaznym-szczegoly-782611.html",
+  "venue": "Sylwester z Teatrem Żelaznym",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "01.01 Pią",
+  "start": "2027-01-01T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3863-studium_rysunku_i_malarstwa-szczegoly-777020.html",
+  "venue": "Studium Rysunku i Malarstwa",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "01.01 Pią",
+  "start": "2027-01-01T19:00:00+01:00",
+  "end": "2027-01-01T20:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3865-taniec_towarzyski_uzytkowy_slubny-szczegoly-777233.html",
+  "venue": "Taniec towarzyski, użytkowy, ślubny",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Sylwester z Teatrem Żelaznym",
+  "start": "2026-12-31T22:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3935-sylwester_z_teatrem_zelaznym-szczegoly-782611.html",
+  "venue": "Miejski Ośrodek Kultury w Żorach",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Teatr i kabaret"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "02.01 Sob",
+  "start": "2027-01-02T09:30:00+01:00",
+  "end": "2027-01-02T10:30:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3859-rodzinne_warsztaty_ceramiczne-szczegoly-777770.html",
+  "venue": "Rodzinne warsztaty ceramiczne",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "03.01 Nie",
+  "start": "2027-01-03T10:00:00+01:00",
+  "end": "2027-01-03T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776522.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "04.01 Pon",
+  "start": "2027-01-04T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1934-amatorski_teatr_doroslych_apteczka-szczegoly-770647.html",
+  "venue": "Amatorski Teatr Dorosłych \"Apteczka\"",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "04.01 Pon",
+  "start": "2027-01-04T15:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1696-kolo_hafciarskie-szczegoly-773338.html",
+  "venue": "Koło hafciarskie",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "05.01 Wto",
+  "start": "2027-01-05T10:00:00+01:00",
+  "end": "2027-01-05T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776524.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "05.01 Wto",
+  "start": "2027-01-05T17:00:00+01:00",
+  "end": "2027-01-05T19:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3432-aikido-szczegoly-766937.html",
+  "venue": "Aikido",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "06.01 Śro",
+  "start": "2027-01-06T10:00:00+01:00",
+  "end": "2027-01-06T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776525.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "06.01 Śro",
+  "start": "2027-01-06T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3383-zespol_wokalny_magic_voice-szczegoly-775242.html",
+  "venue": "Zespół wokalny Magic Voice",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Potem i Hrabi na bis",
+  "start": "2027-01-06T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3945-potem_i_hrabi_na_bis-szczegoly-783099.html",
+  "venue": "Miejski Ośrodek Kultury w Żorach",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "07.01 Czw",
+  "start": "2027-01-07T10:00:00+01:00",
+  "end": "2027-01-07T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776526.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "07.01 Czw",
+  "start": "2027-01-07T18:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3850-k_pop-szczegoly-770063.html",
+  "venue": "K-pop",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "08.01 Pią",
+  "start": "2027-01-08T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3863-studium_rysunku_i_malarstwa-szczegoly-777021.html",
+  "venue": "Studium Rysunku i Malarstwa",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "08.01 Pią",
+  "start": "2027-01-08T18:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1943-zespol_piesni_i_tanca_sari_zajecia_dla-szczegoly-772079.html",
+  "venue": "Zespół Pieśni i Tańca SARI – zajęcia dla dzieci i młodzieży",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Noworoczna Gala z szampanem",
+  "start": "2027-01-08T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3936-noworoczna_gala_z_szampanem-szczegoly-782846.html",
+  "venue": "Miejski Ośrodek Kultury w Żorach",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "09.01 Sob",
+  "start": "2027-01-09T09:30:00+01:00",
+  "end": "2027-01-09T10:30:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3859-rodzinne_warsztaty_ceramiczne-szczegoly-777771.html",
+  "venue": "Rodzinne warsztaty ceramiczne",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "10.01 Nie",
+  "start": "2027-01-10T10:00:00+01:00",
+  "end": "2027-01-10T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776529.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "11.01 Pon",
+  "start": "2027-01-11T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1934-amatorski_teatr_doroslych_apteczka-szczegoly-770648.html",
+  "venue": "Amatorski Teatr Dorosłych \"Apteczka\"",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "11.01 Pon",
+  "start": "2027-01-11T14:00:00+01:00",
+  "end": "2027-01-11T19:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-2681-klub_piosenki_ballo-szczegoly-775089.html",
+  "venue": "Klub Piosenki BALLO",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "12.01 Wto",
+  "start": "2027-01-12T10:00:00+01:00",
+  "end": "2027-01-12T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776531.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "12.01 Wto",
+  "start": "2027-01-12T14:00:00+01:00",
+  "end": "2027-01-12T19:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-2681-klub_piosenki_ballo-szczegoly-775090.html",
+  "venue": "Klub Piosenki BALLO",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "13.01 Śro",
+  "start": "2027-01-13T10:00:00+01:00",
+  "end": "2027-01-13T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776532.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "13.01 Śro",
+  "start": "2027-01-13T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3383-zespol_wokalny_magic_voice-szczegoly-775243.html",
+  "venue": "Zespół wokalny Magic Voice",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "14.01 Czw",
+  "start": "2027-01-14T10:00:00+01:00",
+  "end": "2027-01-14T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776533.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "14.01 Czw",
+  "start": "2027-01-14T18:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3850-k_pop-szczegoly-770064.html",
+  "venue": "K-pop",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "15.01 Pią",
+  "start": "2027-01-15T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3863-studium_rysunku_i_malarstwa-szczegoly-777022.html",
+  "venue": "Studium Rysunku i Malarstwa",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "15.01 Pią",
+  "start": "2027-01-15T19:00:00+01:00",
+  "end": "2027-01-15T20:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3393-aerobik-szczegoly-766504.html",
+  "venue": "Aerobik",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "16.01 Sob",
+  "start": "2027-01-16T09:30:00+01:00",
+  "end": "2027-01-16T10:30:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3859-rodzinne_warsztaty_ceramiczne-szczegoly-777772.html",
+  "venue": "Rodzinne warsztaty ceramiczne",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "17.01 Nie",
+  "start": "2027-01-17T10:00:00+01:00",
+  "end": "2027-01-17T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776536.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "18.01 Pon",
+  "start": "2027-01-18T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1934-amatorski_teatr_doroslych_apteczka-szczegoly-770649.html",
+  "venue": "Amatorski Teatr Dorosłych \"Apteczka\"",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "18.01 Pon",
+  "start": "2027-01-18T15:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1696-kolo_hafciarskie-szczegoly-773340.html",
+  "venue": "Koło hafciarskie",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "19.01 Wto",
+  "start": "2027-01-19T10:00:00+01:00",
+  "end": "2027-01-19T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776538.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "19.01 Wto",
+  "start": "2027-01-19T17:00:00+01:00",
+  "end": "2027-01-19T18:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3394-pilates-szczegoly-766724.html",
+  "venue": "Pilates",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "20.01 Śro",
+  "start": "2027-01-20T10:00:00+01:00",
+  "end": "2027-01-20T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776539.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "20.01 Śro",
+  "start": "2027-01-20T18:00:00+01:00",
+  "end": "2027-01-20T19:30:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3396-joga-szczegoly-766852.html",
+  "venue": "Joga",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "21.01 Czw",
+  "start": "2027-01-21T10:00:00+01:00",
+  "end": "2027-01-21T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776540.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "22.01 Pią",
+  "start": "2027-01-22T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3863-studium_rysunku_i_malarstwa-szczegoly-777023.html",
+  "venue": "Studium Rysunku i Malarstwa",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "22.01 Pią",
+  "start": "2027-01-22T19:00:00+01:00",
+  "end": "2027-01-22T20:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3393-aerobik-szczegoly-766507.html",
+  "venue": "Aerobik",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "23.01 Sob",
+  "start": "2027-01-23T09:30:00+01:00",
+  "end": "2027-01-23T10:30:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3859-rodzinne_warsztaty_ceramiczne-szczegoly-777773.html",
+  "venue": "Rodzinne warsztaty ceramiczne",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "24.01 Nie",
+  "start": "2027-01-24T10:00:00+01:00",
+  "end": "2027-01-24T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776543.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "25.01 Pon",
+  "start": "2027-01-25T00:00:00+01:00",
+  "end": null,
+  "has_time": false,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1934-amatorski_teatr_doroslych_apteczka-szczegoly-770650.html",
+  "venue": "Amatorski Teatr Dorosłych \"Apteczka\"",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "25.01 Pon",
+  "start": "2027-01-25T15:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1696-kolo_hafciarskie-szczegoly-773341.html",
+  "venue": "Koło hafciarskie",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "Szlagierowe marzenia",
+  "start": "2027-01-24T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3937-szlagierowe_marzenia-szczegoly-782847.html",
+  "venue": "Miejski Ośrodek Kultury w Żorach",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "26.01 Wto",
+  "start": "2027-01-26T10:00:00+01:00",
+  "end": "2027-01-26T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776545.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "26.01 Wto",
+  "start": "2027-01-26T17:00:00+01:00",
+  "end": "2027-01-26T19:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3432-aikido-szczegoly-766940.html",
+  "venue": "Aikido",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "27.01 Śro",
+  "start": "2027-01-27T10:00:00+01:00",
+  "end": "2027-01-27T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776546.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "27.01 Śro",
+  "start": "2027-01-27T18:00:00+01:00",
+  "end": "2027-01-27T19:30:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3396-joga-szczegoly-766853.html",
+  "venue": "Joga",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ },
+ {
+  "title": "28.01 Czw",
+  "start": "2027-01-28T10:00:00+01:00",
+  "end": "2027-01-28T11:00:00+01:00",
+  "has_time": true,
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-3861-zhp_zory_szczep_debina-szczegoly-776547.html",
+  "venue": "Zhp żory- szczep dębina",
+  "address": null,
+  "district": null,
+  "city": "Żory",
+  "categories": [
+   "Inne"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "",
+  "ticket_url": null
+ }
+]
