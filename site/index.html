@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Co w Rybniku: wydarzenia, koncerty, darmowe atrakcje</title>
+  <meta name="description" content="Wszystkie wydarzenia z Rybnika i okolic w jednym miejscu: domy kultury, teatr, biblioteka. Z filtrem na wydarzenia za darmo.">
+  <meta name="theme-color" content="#3a1d4d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%233a1d4d'/%3E%3Crect x='6' y='20' width='20' height='6' fill='%23c8f03c'/%3E%3C/svg%3E">
+  <link rel="alternate" type="text/calendar" title="Wydarzenia w Rybniku" href="rybnik.ics">
+  <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#lista">Przejdź do listy</a>
+
+  <div id="sample-banner" class="banner" hidden>
+    Dane przykładowe. To podgląd na kilkunastu wydarzeniach z plików testowych. Prawdziwy kalendarz pojawi się po pierwszym uruchomieniu scrapera.
+  </div>
+
+  <header class="top">
+    <div class="top-inner">
+      <h1 class="brand">Co w Rybniku</h1>
+      <p class="stamp" id="stamp"></p>
+    </div>
+
+    <nav class="tabs" id="tabs" aria-label="Dział">
+      <button type="button" data-tab="events" aria-current="page">Wydarzenia</button>
+      <button type="button" data-tab="courses" id="tab-courses" hidden>Zajęcia</button>
+      <button type="button" data-tab="camps" id="tab-camps" hidden>Półkolonie</button>
+      <button type="button" data-tab="birthdays" id="tab-birthdays" hidden>Urodzinki</button>
+    </nav>
+
+    <div class="controls" id="ev-controls" role="search">
+      <div class="range" role="tablist" aria-label="Zakres dat" id="range"></div>
+
+      <div class="row">
+        <button type="button" id="free" class="toggle" aria-pressed="false">Za darmo</button>
+        <label class="field grow">
+          <span class="sr">Szukaj wydarzenia</span>
+          <input id="q" type="search" placeholder="Szukaj: koncert, dzieci, biblioteka" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="row selects">
+        <label class="field"><span class="sr">Miasto</span>
+          <select id="city"></select></label>
+        <label class="field"><span class="sr">Dzielnica</span>
+          <select id="district"></select></label>
+        <div class="view" role="group" aria-label="Widok">
+          <button type="button" data-view="list" aria-pressed="true">Lista</button>
+          <button type="button" data-view="month" aria-pressed="false">Miesiąc</button>
+        </div>
+      </div>
+
+      <div class="chips" id="cats" role="group" aria-label="Kategorie"></div>
+    </div>
+
+    <div class="controls" id="co-controls" role="search" hidden>
+      <div class="row agebar">
+        <span class="lbl" id="age-lbl">Wiek dziecka</span>
+        <label class="field num"><span class="sr">Lata</span>
+          <input id="age-y" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="age-lbl"></label>
+        <span class="unit">lat</span>
+        <label class="field num"><span class="sr">Miesiące</span>
+          <input id="age-m" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="age-lbl"></label>
+        <span class="unit">mies.</span>
+      </div>
+
+      <div class="row agebar">
+        <span class="lbl" id="co-price-lbl">Cena do</span>
+        <label class="field num wide"><span class="sr">Najwyższa cena w złotych</span>
+          <input id="co-price" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="bez limitu" aria-describedby="co-price-lbl"></label>
+        <span class="unit">zł</span>
+      </div>
+
+      <div class="row">
+        <label class="field grow">
+          <span class="sr">Szukaj zajęć</span>
+          <input id="co-q" type="search" placeholder="Szukaj: rytmika, taniec, ceramika" autocomplete="off">
+        </label>
+        <label class="field"><span class="sr">Miasto</span>
+          <select id="co-city"></select></label>
+      </div>
+
+      <div class="chips" id="co-days" role="group" aria-label="Dni, w które masz wolne"><span class="lab" aria-hidden="true">Wolne dni</span></div>
+      <div class="chips" id="co-cats" role="group" aria-label="Rodzaj zajęć, kolor oznacza kategorię"></div>
+      <div class="row">
+        <button type="button" id="co-ms" class="toggle quiet" aria-pressed="false" title="Zajęcia, przy których organizator albo oficjalna wyszukiwarka Multisport podaje, że karta jest przyjmowana">Multisport</button>
+        <button type="button" id="co-adults" class="toggle quiet" aria-pressed="false">Także dla dorosłych</button>
+      </div>
+    </div>
+
+    <div class="controls" id="pk-controls" role="search" hidden>
+      <div class="row agebar">
+        <span class="lbl" id="pk-age-lbl">Wiek dziecka</span>
+        <label class="field num"><span class="sr">Lata</span>
+          <input id="pk-age-y" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="pk-age-lbl"></label>
+        <span class="unit">lat</span>
+        <label class="field num"><span class="sr">Miesiące</span>
+          <input id="pk-age-m" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="pk-age-lbl"></label>
+        <span class="unit">mies.</span>
+      </div>
+
+      <div class="row agebar">
+        <span class="lbl" id="pk-price-lbl">Cena do</span>
+        <label class="field num wide"><span class="sr">Najwyższa cena za turnus w złotych</span>
+          <input id="pk-price" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="bez limitu" aria-describedby="pk-price-lbl"></label>
+        <span class="unit">zł za turnus</span>
+      </div>
+
+      <div class="row">
+        <label class="field grow">
+          <span class="sr">Szukaj półkolonii</span>
+          <input id="pk-q" type="search" placeholder="Szukaj: robotyka, taniec, basen" autocomplete="off">
+        </label>
+        <label class="field"><span class="sr">Miasto</span>
+          <select id="pk-city"></select></label>
+      </div>
+
+      <div class="chips" id="pk-weeks" role="group" aria-label="Tydzień turnusu"></div>
+    </div>
+
+    <div class="controls" id="ur-controls" role="search" hidden>
+      <div class="row agebar">
+        <span class="lbl" id="ur-age-lbl">Wiek solenizanta</span>
+        <label class="field num"><span class="sr">Lata</span>
+          <input id="ur-age-y" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="ur-age-lbl"></label>
+        <span class="unit">lat</span>
+        <label class="field num"><span class="sr">Miesiące</span>
+          <input id="ur-age-m" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="ur-age-lbl"></label>
+        <span class="unit">mies.</span>
+      </div>
+
+      <div class="row agebar">
+        <span class="lbl" id="ur-kids-lbl">Dzieci</span>
+        <label class="field num"><span class="sr">Liczba dzieci razem z solenizantem</span>
+          <input id="ur-kids" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="10" aria-describedby="ur-kids-lbl"></label>
+        <span class="unit">z solenizantem</span>
+      </div>
+
+      <div class="row agebar">
+        <span class="lbl" id="ur-budget-lbl">Budżet do</span>
+        <label class="field num wide"><span class="sr">Najwyższy koszt całej imprezy w złotych</span>
+          <input id="ur-budget" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="bez limitu" aria-describedby="ur-budget-lbl"></label>
+        <span class="unit">zł za całość</span>
+      </div>
+
+      <div class="row">
+        <label class="field grow">
+          <span class="sr">Szukaj miejsca na urodziny</span>
+          <input id="ur-q" type="search" placeholder="Szukaj: lizaki, klocki, sala zabaw" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="chips" id="ur-kinds" role="group" aria-label="Rodzaj miejsca"></div>
+    </div>
+  </header>
+
+  <main id="lista">
+    <div id="active" class="active" hidden></div>
+    <div id="month" hidden></div>
+    <div id="list"></div>
+    <div id="empty" class="empty" hidden>
+      <p>Nic nie pasuje do filtrów.</p>
+      <p class="muted">Zmień zakres dat albo wyczyść filtry.</p>
+      <button type="button" id="reset" class="btn">Wyczyść filtry</button>
+    </div>
+  </main>
+
+  <main id="zajecia" hidden>
+    <p id="co-count" class="count" aria-live="polite"></p>
+    <details id="co-ms-box" class="mspl" hidden>
+      <summary>Gdzie działa karta Multisport Kids</summary>
+      <div id="co-ms-list"></div>
+    </details>
+    <div id="co-list"></div>
+    <div id="co-empty" class="empty" hidden>
+      <p>Nie ma zajęć dla takiego wieku.</p>
+      <p class="muted">Zmień wiek, dzień tygodnia albo wyczyść filtry. Zajęcia bez podanego wieku pokazujemy osobno.</p>
+      <button type="button" id="co-reset" class="btn">Wyczyść filtry</button>
+    </div>
+  </main>
+
+  <main id="polkolonie" hidden>
+    <p id="pk-count" class="count" aria-live="polite"></p>
+    <div id="pk-list"></div>
+    <div id="pk-empty" class="empty" hidden>
+      <p>Nie ma półkolonii dla takiego wieku i tygodnia.</p>
+      <p class="muted">Zmień wiek albo tydzień, albo wyczyść filtry. Organizatorzy często ogłaszają terminy późno, więc zajrzyj tu za kilka dni.</p>
+      <button type="button" id="pk-reset" class="btn">Wyczyść filtry</button>
+    </div>
+  </main>
+
+  <main id="urodziny" hidden>
+    <p id="ur-count" class="count" aria-live="polite"></p>
+    <div id="ur-list"></div>
+    <div id="ur-empty" class="empty" hidden>
+      <p>Nie ma miejsca na takie urodziny.</p>
+      <p class="muted">Zmień wiek, liczbę dzieci albo budżet, albo wyczyść filtry.</p>
+      <button type="button" id="ur-reset" class="btn">Wyczyść filtry</button>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p><a href="rybnik.ics">Subskrybuj cały kalendarz (.ics)</a>. Wklej ten adres do Google Kalendarza albo kalendarza w telefonie, a nowe wydarzenia dojdą same.</p>
+    <details>
+      <summary>Skąd te wydarzenia</summary>
+      <ul id="sources" class="sources"></ul>
+      <p class="muted">Dane pobiera program raz na kilka godzin ze stron instytucji. Przed wyjściem sprawdź informacje na stronie wydarzenia.</p>
+    </details>
+    <details id="co-foot" hidden>
+      <summary>Skąd te zajęcia</summary>
+      <ul id="co-sources" class="sources"></ul>
+      <p class="muted">Wiek, dni i ceny czytamy z opisów organizatorów, więc mogą być niepełne. Przed zapisem sprawdź je na stronie zajęć.</p>
+    </details>
+    <details id="pk-foot" hidden>
+      <summary>Skąd te półkolonie</summary>
+      <ul id="pk-sources" class="sources"></ul>
+      <p class="muted">Terminy, wiek i ceny wpisujemy ze stron organizatorów, a strona sprawdza je raz w tygodniu. Ceny i wolne miejsca zmieniają się szybko, więc przed zapisem zajrzyj na stronę organizatora.</p>
+    </details>
+    <details id="ur-foot" hidden>
+      <summary>Skąd te urodzinki</summary>
+      <ul id="ur-sources" class="sources"></ul>
+      <p class="muted">Ceny i zasady przepisujemy ze stron miejsc, a przy każdym wpisie jest data, kiedy je sprawdziliśmy. Tropy bez cennika pochodzą z artykułów i katalogów, więc zadzwoń i potwierdź, że miejsce działa. Ceny się zmieniają, dlatego przed rezerwacją zajrzyj na stronę organizatora.</p>
+    </details>
+  </footer>
+
+  <script src="zajecia.js"></script>
+  <script src="polkolonie.js"></script>
+  <script src="urodziny.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

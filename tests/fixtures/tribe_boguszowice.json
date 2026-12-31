@@ -1,0 +1,38 @@
+{
+  "events": [
+    {
+      "id": 11145,
+      "url": "https://dkboguszowice.pl/wydarzenie/ogolnopolski-konkurs-plastyczny-moj-przyjaciel-wyobraznia/",
+      "title": "Ogólnopolski Konkurs Plastyczny &#8211; &#8222;MÓJ PRZYJACIEL WYOBRAŹNIA&#8221;",
+      "description": "<p>Dom Kultury w Rybniku-Boguszowicach zaprasza dzieci i młodzież z całej Polski do udziału w konkursie plastycznym.</p>",
+      "image": {"url": "https://dkboguszowice.pl/wp-content/uploads/2026/10/www_repertuar.jpg"},
+      "all_day": false,
+      "start_date": "2026-12-18 16:00:00",
+      "end_date": "2027-01-15 19:00:00",
+      "cost": "Bezpłatne",
+      "cost_details": {"currency_symbol": " zł", "values": ["0"]},
+      "website": "",
+      "categories": [{"name": "Dla dzieci"}, {"name": "Konkurs"}],
+      "venue": [],
+      "organizer": []
+    },
+    {
+      "id": 11200,
+      "url": "https://dkboguszowice.pl/wydarzenie/spektakl-przyklad/",
+      "title": "Spektakl dla dorosłych",
+      "description": "<p>Opis.</p>",
+      "image": false,
+      "all_day": false,
+      "start_date": "2027-01-20 18:00:00",
+      "end_date": "2027-01-20 19:30:00",
+      "cost": "40 zł",
+      "cost_details": {"currency_symbol": " zł", "values": ["40"]},
+      "website": "https://bilety.example.pl/spektakl",
+      "categories": [{"name": "Scena Dorosłego Widza"}],
+      "venue": {"venue": "Dom Kultury Boguszowice", "address": "ul. Przykładowa 1", "city": "Rybnik"},
+      "organizer": []
+    }
+  ],
+  "total": 2,
+  "next_rest_url": null
+}

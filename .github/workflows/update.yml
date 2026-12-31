@@ -1,0 +1,63 @@
+name: Odśwież wydarzenia i opublikuj stronę
+
+on:
+  schedule:
+    - cron: "17 4,10,16,20 * * *"   # 4 razy dziennie (UTC)
+  workflow_dispatch:                  # przycisk „Run workflow” w zakładce Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Testy parserów
+        run: python -m pytest -q
+      - name: Harmonogramy z systemów zapisów (przeglądarka)
+        # strony, których treść ładuje skrypt (np. ActiveNow u Lionków); błąd tu nie zatrzymuje strony,
+        # bo używamy wtedy ostatnich dobrych danych z data/raw/rendered
+        continue-on-error: true
+        run: |
+          pip install -r requirements-render.txt
+          python -m playwright install --with-deps chromium
+          python -m scraper.render_fetch ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      - name: Pobierz wydarzenia
+        run: python -m scraper.run
+        env:
+          # tajny adres kalendarza wydarzeń z Facebooka (opcjonalny, patrz README)
+          FB_ICAL_URL: ${{ secrets.FB_ICAL_URL }}
+      - name: Zapisz ostatnie dobre dane źródeł
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add data/raw
+          git diff --cached --quiet || (git commit -m "Aktualizacja danych" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

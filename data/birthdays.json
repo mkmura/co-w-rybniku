@@ -1,0 +1,529 @@
+{
+  "updated": "2026-12-19",
+  "comment": "Miejsca na urodziny dla dzieci. Wpisy ręczne: ceny i zasady przepisujemy ze stron organizatorów (pole checked mówi, kiedy). Miejsce bez packages to trop bez cennika w sieci. Wiek w miesiącach, granice włącznie (7 lat = 84, do 12 lat i 11 mies. = 155). Pakiet z unit=grupa ma covers (ile osób w cenie) i extra (dopłata za każdą kolejną osobę); price_alt to druga cena (np. weekend).",
+  "venues": [
+    {
+      "id": "bombon",
+      "name": "Bombon",
+      "kind": "Warsztaty",
+      "blurb": "Sklep i manufaktura ręcznie robionych lizaków i cukierków. Dzieci same robią lizaka, ciachają cukierki i dostają dyplomy karmelarza.",
+      "address": "ul. Wysoka 2",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": 84,
+      "age_max": null,
+      "age_soft": true,
+      "age_label": "od 7 lat",
+      "min_kids": null,
+      "max_kids": 15,
+      "hours": "Sklep czynny codziennie 10:00–18:00",
+      "phone": "+48 731 071 180",
+      "email": "biuro@bombon.info",
+      "contact_url": "https://bombon.info/kontakt/",
+      "url": "https://bombon.info/imprezy-okolicznosciowe/",
+      "packages": [
+        {
+          "name": "Podstawowy",
+          "unit": "grupa",
+          "price": 300,
+          "price_alt": 350,
+          "base_label": "pn–czw",
+          "alt_label": "pt–sob",
+          "covers": 10,
+          "extra": 30,
+          "extra_alt": 35,
+          "max_kids": 15,
+          "duration": "ok. 45 min",
+          "includes": "Po 2 lizaki dla każdego dziecka, duży lizak dla solenizanta, dyplomy karmelarza.",
+          "price_text": "300 zł (pn–czw) albo 350 zł (pt–sob) za grupę do 10 osób z solenizantem, każda kolejna osoba +30 zł albo +35 zł"
+        },
+        {
+          "name": "Rozszerzony",
+          "unit": "grupa",
+          "price": 350,
+          "price_alt": 400,
+          "base_label": "pn–czw",
+          "alt_label": "pt–sob",
+          "covers": 10,
+          "extra": 35,
+          "extra_alt": 40,
+          "max_kids": 15,
+          "duration": "ok. 60 min",
+          "includes": "Jak podstawowy, a do tego ręczne ciachanie cukiereczków.",
+          "price_text": "350 zł (pn–czw) albo 400 zł (pt–sob) za grupę do 10 osób z solenizantem, każda kolejna osoba +35 zł albo +40 zł"
+        },
+        {
+          "name": "Niespodzianka",
+          "unit": "grupa",
+          "price": 450,
+          "price_alt": 500,
+          "base_label": "pn–czw",
+          "alt_label": "pt–sob",
+          "covers": 10,
+          "extra": 45,
+          "extra_alt": 50,
+          "max_kids": 15,
+          "duration": null,
+          "includes": "Lizaki, ręczne ciachanie cukiereczków i „żelkotasza” w prezencie dla każdego dziecka.",
+          "price_text": "450 zł (pn–czw) albo 500 zł (pt–sob) za grupę do 10 osób z solenizantem, każda kolejna osoba +45 zł albo +50 zł",
+          "note": "Na stronie podział cen na dni tygodnia jest zapisany niejasno. Potwierdź cenę przy rezerwacji."
+        },
+        {
+          "name": "BOMBON (sala urodzinowa)",
+          "unit": "grupa",
+          "price": 550,
+          "price_alt": 650,
+          "base_label": "pn–czw",
+          "alt_label": "pt–sob",
+          "covers": 10,
+          "extra": 50,
+          "extra_alt": 55,
+          "max_kids": 12,
+          "duration": null,
+          "includes": "Nowa sala za sklepem z ozdobionym stołem i kącikiem zabaw, animacje, lizaki, ciachanie cukierków i prezenty. Tylko w tym pakiecie można przynieść własne jedzenie, tort albo pizzę.",
+          "price_text": "550 zł (pn–czw) albo 650 zł (pt–sob) za grupę do 10 osób z solenizantem, każda kolejna osoba +50 zł albo +55 zł"
+        }
+      ],
+      "extras": [],
+      "rules": [
+        "W każdym pakiecie są upominki dla dzieci i „Sto lat” dla solenizanta.",
+        "Zaliczki ani minimalnej liczby dzieci strona nie podaje."
+      ],
+      "note": "Poza urodzinami robią warsztaty „Zmajstruj lizaka” dla szkół, przedszkoli i grup oraz warsztaty otwarte. Cen ani terminów warsztatów otwartych strona nie podaje.",
+      "sources": [
+        {
+          "label": "Bombon: imprezy okolicznościowe",
+          "url": "https://bombon.info/imprezy-okolicznosciowe/"
+        },
+        {
+          "label": "Bombon: warsztaty otwarte",
+          "url": "https://bombon.info/warsztaty-otwarte/"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "dzungla",
+      "name": "Dżungla",
+      "kind": "Sala zabaw",
+      "blurb": "Duża sala zabaw w domu handlowym Hermes. Pakiety liczone za dziecko, sala urodzinowa z boksem.",
+      "address": "ul. Chrobrego 6 (dom handlowy Hermes)",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": 12,
+      "age_max": 143,
+      "age_soft": false,
+      "age_label": "ok. 1–11 lat",
+      "min_kids": 6,
+      "max_kids": null,
+      "hours": "Pn–pt 12:00–19:00, sob 10:00–20:00, nd 10:00–19:00",
+      "phone": "+48 730 947 361",
+      "email": "rybnik@dzungla.com.pl",
+      "contact_url": null,
+      "url": "https://dzungla.com.pl/urodziny-rybnik/",
+      "packages": [
+        {
+          "name": "Tropikalna Dżungla",
+          "unit": "dziecko",
+          "price": 48,
+          "duration": "2 godziny",
+          "includes": "Rezerwacja boksu urodzinowego, zastawa jednorazowa, voucher na godzinę zabawy dla solenizanta. Jedzenie przynoszą rodzice.",
+          "price_text": "48 zł za dziecko"
+        },
+        {
+          "name": "Tygrysia Uczta",
+          "unit": "dziecko",
+          "price": 59,
+          "duration": "2 godziny",
+          "includes": "Wszystko z pakietu Tropikalna Dżungla, a do tego poczęstunek: ciastka, paluszki, chrupki lub chipsy, wafelki, żelki, sok 100% 250 ml na dziecko i woda bez limitu.",
+          "price_text": "59 zł za dziecko"
+        }
+      ],
+      "extras": [
+        "Dodatkowa godzina: 15 zł za dziecko",
+        "Koordynator urodzin: 95 zł (wita gości, śpiewa, podaje tort, obsługuje zamówienia dorosłych w kawiarni)",
+        "Animator: 125 zł (jeden na maksymalnie 15 dzieci)",
+        "Malowanie buziek, tatuaże i balony: po 9,50 zł za sztukę",
+        "Zaproszenie: 1,80 zł, składane 2,20 zł"
+      ],
+      "rules": [
+        "Minimum 6 dzieci razem z solenizantem.",
+        "Zaliczka 100 zł po ustaleniu terminu, przelewem. Gdy zrezygnujesz, zamienia się w voucher na 4 godziny zabawy.",
+        "Własny tort albo jedzenie: opłata 50 zł (napoje są poza tą opcją).",
+        "W weekend terminy to 10:00–12:00, 12:30–14:30, 15:00–17:00 i 17:30–19:30. W tygodniu godziny ustala się indywidualnie.",
+        "Dzieci liczą przy wejściu. Przyjdź najwyżej 10 minut przed startem."
+      ],
+      "note": "Strona nie podaje limitu wieku. Przedział ok. 1–11 lat bierzemy z opisów sali w serwisach z atrakcjami dla dzieci.",
+      "sources": [
+        {
+          "label": "Dżungla: urodziny w Rybniku",
+          "url": "https://dzungla.com.pl/urodziny-rybnik/"
+        },
+        {
+          "label": "Dżungla: cennik wstępu",
+          "url": "https://dzungla.com.pl/cennik-rybnik/"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "bricks4kidz",
+      "name": "Bricks 4 Kidz (Centrum Kreatywności B4K)",
+      "kind": "Warsztaty",
+      "blurb": "Urodziny z klockami LEGO: dzieci budują modele i grają w gry według wybranego motywu (np. Star Wars, Ninjago) albo własnego pomysłu.",
+      "address": "ul. Św. Jana 3",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": 60,
+      "age_max": 155,
+      "age_soft": false,
+      "age_label": "5–12 lat",
+      "min_kids": null,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": "https://bricks4kidz.pl/rybnik/contact-us/",
+      "url": "https://bricks4kidz.pl/rybnik/nasze-aktywnosci/urodziny/",
+      "packages": [
+        {
+          "name": "EXPERT",
+          "unit": "grupa",
+          "price": 750,
+          "covers": 10,
+          "extra": 25,
+          "duration": "120 min",
+          "includes": "Prywatna sala, ponad 150 modeli do wyboru, gry tematyczne, dekoracje, przekąski, woda i sok, drobny upominek dla każdego dziecka, zaproszenia elektroniczne, 5 zdjęć, voucher 30 zł na inne zajęcia, 10% zniżki w pobliskiej kawiarni, 2 pizze i ubezpieczenie NNW dzieci.",
+          "price_text": "750 zł za grupę do 10 dzieci, każde kolejne dziecko +25 zł"
+        },
+        {
+          "name": "MASTER",
+          "unit": "grupa",
+          "price": 850,
+          "covers": 10,
+          "extra": 25,
+          "duration": "120 min",
+          "includes": "Jak EXPERT, a do tego prezent dla solenizanta, drukowane zaproszenia i napoje „Szampan” dla dzieci.",
+          "price_text": "850 zł za grupę do 10 dzieci, każde kolejne dziecko +25 zł"
+        },
+        {
+          "name": "VIP",
+          "unit": "grupa",
+          "price": 999,
+          "covers": 11,
+          "extra": 25,
+          "duration": "180 min",
+          "includes": "Dodatkowa godzina, a solenizant wchodzi gratis i nie wlicza się do 10 dzieci.",
+          "price_text": "999 zł za 10 dzieci i solenizanta, każde kolejne dziecko +25 zł"
+        }
+      ],
+      "extras": [
+        "Drukowane zaproszenia: 2,50 zł za sztukę",
+        "Dodatkowy napój „Szampan”: 12 zł za sztukę"
+      ],
+      "rules": [
+        "Rezerwacja przez formularz na stronie. Dostajesz mailem kwotę zaliczki i numer konta, a resztę rozliczasz po imprezie.",
+        "Przy dużej grupie uwzględnij dopłaty za dodatkowe dzieci."
+      ],
+      "note": "Strona wymienia tort w pakiecie EXPERT, a w pytaniach i odpowiedziach pisze, że tortu nie dają. Zapytaj przy rezerwacji.",
+      "sources": [
+        {
+          "label": "Bricks 4 Kidz Rybnik: urodziny",
+          "url": "https://bricks4kidz.pl/rybnik/nasze-aktywnosci/urodziny/"
+        },
+        {
+          "label": "Strona miasta: lokalne firmy z zajęciami dla dzieci",
+          "url": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/wakacje-w-miescie-moga-byc-ciekawe"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "magma",
+      "name": "Magma Fitness & Kids",
+      "kind": "Taniec i ruch",
+      "blurb": "Klub z akrobatyką w chustach, trampolinami i torem przeszkód. Urodziny to 2 godziny zajęć z animatorami i instruktorami: sport, warsztaty kreatywne albo przyjęcie tematyczne.",
+      "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": 60,
+      "age_max": null,
+      "age_soft": true,
+      "age_label": "od 5 roku życia",
+      "min_kids": null,
+      "max_kids": null,
+      "hours": "Klub czynny: pn 16:00–20:15, wt 17:00–20:15, śr 16:00–21:15, cz 17:00–21:15, pt 17:00–20:15. Strona nie podaje, czy urodziny są też w weekendy.",
+      "phone": "+48 45 126 11 63",
+      "email": "magmafitnesskids@gmail.com",
+      "contact_url": "https://magmafitness.pl/kontakt",
+      "url": "https://magmafitness.pl/oferta/urodziny-dla-dzieci",
+      "packages": [
+        {
+          "name": "Sportowy",
+          "unit": "grupa",
+          "price": 700,
+          "covers": 10,
+          "extra": 50,
+          "duration": "2 godziny",
+          "includes": "Dwa rodzaje zajęć sportowych do wyboru (bungee, elementy akrobatyki w chustach, trampoliny, tor przeszkód), animacje i zabawy, poczęstunek w formie słonych i słodkich przekąsek, woda bez limitu, zaproszenia w cenie.",
+          "price_text": "700 zł za grupę do 10 osób, każda kolejna osoba +50 zł"
+        },
+        {
+          "name": "Sportowo-kreatywny",
+          "unit": "grupa",
+          "price": 900,
+          "covers": 10,
+          "extra": 50,
+          "duration": "2 godziny",
+          "includes": "Jeden rodzaj zajęć sportowych (bungee, elementy akrobatyki w chustach, trampoliny, tor przeszkód) i jeden rodzaj zajęć kreatywnych (tworzenie mydełek, tworzenie świec, haft na płótnie, string art, decoupage, naklejki w formie haftu diamentowego, las w szkle, lekcja eliksirów, własny kubek, własna koszulka, własny slime, kule kąpielowe, bransoletki lub naszyjniki), poczęstunek w formie słonych i słodkich przekąsek, woda bez limitu, zaproszenia w cenie. Każde dziecko zabiera swoje dzieło do domu.",
+          "price_text": "900 zł za grupę do 10 osób, każda kolejna osoba +50 zł"
+        },
+        {
+          "name": "Tematyczny full",
+          "unit": "grupa",
+          "price": 1100,
+          "covers": 10,
+          "extra": 50,
+          "duration": "2 godziny",
+          "includes": "Jeden rodzaj zajęć sportowych i jeden rodzaj zajęć kreatywnych (jak w pakiecie sportowo-kreatywnym) oraz motyw przewodni do wyboru: jednorożce, Lego Ninjago, Harry Potter, Wednesday, Barbie, Kraina Lodu, fluo party, hula party, księżniczki, Super Mario, eksperymenty, dinozaury i inne, według zainteresowań solenizanta. Poczęstunek w formie słonych i słodkich przekąsek, woda bez limitu, zaproszenia w cenie, wystrój urodzinowy dostosowany do wieku uczestników.",
+          "price_text": "1100 zł za grupę do 10 osób, każda kolejna osoba +50 zł"
+        }
+      ],
+      "extras": [
+        "Malowanie twarzy: 80 zł",
+        "Brokatowe tatuaże: 80 zł",
+        "Modelowanie balonów: 80 zł",
+        "Gofry: 80 zł",
+        "Bubble tea: 110 zł",
+        "Zamykanie w bańce mydlanej: 80 zł",
+        "Piniata bez wypełnienia: 80 zł",
+        "Piniata z wypełnieniem: 120 zł",
+        "Tort na 10 porcji: 100 zł",
+        "Babeczki kakaowe: 80 zł"
+      ],
+      "rules": [
+        "Termin ustalasz telefonicznie w godzinach pracy klubu, od poniedziałku do piątku. Drugi numer klubu: +48 882 181 863.",
+        "Cena dotyczy grupy do 10 osób. Strona nie pisze, czy solenizant wlicza się do tych 10.",
+        "Cennik dodatków jest z plakatu dla pakietów sportowego i sportowo-kreatywnego. Ceny dodatków dotyczą 10 osób, przy większej grupie rosną proporcjonalnie."
+      ],
+      "note": "Pakiety i ceny są na plakatach (obrazkach), a nie w tekście strony, więc zostały przepisane ręcznie. Plakat pisze „od 5 roku życia”, co może znaczyć 4 lata skończone, zapytaj przy rezerwacji. Strona nie podaje zaliczki ani tego, czy można przynieść własny tort lub jedzenie.",
+      "sources": [
+        {
+          "label": "Magma Fitness & Kids: urodziny dla dzieci",
+          "url": "https://magmafitness.pl/oferta/urodziny-dla-dzieci"
+        },
+        {
+          "label": "Plakat z pakietami (Tematyczny full)",
+          "url": "https://magmafitness.pl/images/design/uro1.webp"
+        },
+        {
+          "label": "Plakat z pakietami (Sportowy i Sportowo-kreatywny)",
+          "url": "https://magmafitness.pl/images/design/uro2.webp"
+        },
+        {
+          "label": "Cennik atrakcji dodatkowych",
+          "url": "https://magmafitness.pl/images/photo-offer-cennik.webp"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "kreatywne_dzieci",
+      "name": "Kreatywne Dzieci",
+      "kind": "Warsztaty",
+      "blurb": "Warsztaty rękodzielnicze i plastyczne. Według strony miasta urodziny to jedna z ich najchętniej wybieranych usług.",
+      "address": "ul. Grunwaldzka 46",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": null,
+      "age_max": null,
+      "age_soft": false,
+      "age_label": null,
+      "min_kids": null,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": "https://kd-kreatywnedzieci.pl/kontakt/",
+      "url": "https://kd-kreatywnedzieci.pl/oferta-zajec-stacjonarnych-i-urodzinek/",
+      "packages": [],
+      "extras": [],
+      "rules": [],
+      "note": "Oferta urodzinowa jest na osobnej stronie, której nie udało mi się odczytać, więc nie znam cen ani wieku. Zapytaj przez formularz.",
+      "sources": [
+        {
+          "label": "Kreatywne Dzieci: zajęcia stacjonarne i urodzinki",
+          "url": "https://kd-kreatywnedzieci.pl/oferta-zajec-stacjonarnych-i-urodzinek/"
+        },
+        {
+          "label": "Strona miasta: lokalne firmy z zajęciami dla dzieci",
+          "url": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/wakacje-w-miescie-moga-byc-ciekawe"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "pirat",
+      "name": "Pirat Sala Zabaw (dawny Figloraj)",
+      "kind": "Sala zabaw",
+      "blurb": "Sala zabaw ponad 300 m² z konstrukcją, trampolinami, boiskiem i strefą malucha. Według opisów ma kilka tematycznych salek urodzinowych.",
+      "address": "ul. M. Skłodowskiej-Curie 1b",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": 0,
+      "age_max": 155,
+      "age_soft": false,
+      "age_label": "0–12 lat",
+      "min_kids": null,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": null,
+      "url": null,
+      "packages": [],
+      "extras": [],
+      "rules": [],
+      "note": "Opisy pochodzą z artykułów sprzed kilku lat i z katalogów. Nie znalazłem oficjalnej strony ani aktualnego cennika, więc sprawdź przez telefon albo na miejscu, czy lokal działa i ile kosztują urodziny.",
+      "sources": [
+        {
+          "label": "rybnik.com.pl: Sala Zabaw PIRAT",
+          "url": "https://www.rybnik.com.pl/wiadomosci,najlepsze-miejsce-rozrywki-dla-dzieci-sala-zabaw-pirat-rybnik,wia5-3321-46065.html"
+        },
+        {
+          "label": "rybnicka.eu: 10 pomysłów na Dzień Dziecka",
+          "url": "https://www.rybnicka.eu/aktualnosci/miasto/10-pomyslow-na-spedzenie-Dnia-Dziecka-w-Rybniku/idn:2279"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "cioci_kloci",
+      "name": "Baza u Cioci Kloci",
+      "kind": "Sala zabaw",
+      "blurb": "Kawiarnia z salą zabaw dla dzieci przy ul. Hallera. W ofercie są urodziny z animatorem.",
+      "address": "ul. Hallera (nowy budynek TBS)",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": null,
+      "age_max": null,
+      "age_soft": false,
+      "age_label": null,
+      "min_kids": null,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": null,
+      "url": null,
+      "packages": [],
+      "extras": [],
+      "rules": [],
+      "note": "Artykuł z 20 stycznia 2026 nie podaje cen, wieku ani numeru telefonu. Na ul. Hallera 12D jest też BazaLab (bawialnia z kawiarnią). Nie udało mi się potwierdzić, czy to ten sam lokal.",
+      "sources": [
+        {
+          "label": "NaszeMiasto: Baza u Cioci Kloci",
+          "url": "https://rybnik.naszemiasto.pl/baza-u-cioci-kloci-to-nowe-miejsce-na-mapie-rybnika-przestrzen-dla-dzieci-i-rodzicow-z-sala-zabaw/ar/c1p2-28652161"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "planeta_gigantow",
+      "name": "Planeta Gigantów",
+      "kind": "Sala zabaw",
+      "blurb": "Sala z dmuchanymi atrakcjami. W katalogu urodzinowym jest opisana jako miejsce dla dzieci od 1 roku, od 6 osób.",
+      "address": "ul. Broniewskiego (nr 44 według katalogu, nr 26 według artykułu)",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": 12,
+      "age_max": null,
+      "age_soft": false,
+      "age_label": "od 1 roku",
+      "min_kids": 6,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": null,
+      "url": null,
+      "packages": [],
+      "extras": [],
+      "rules": [],
+      "note": "Dwa źródła podają różny numer domu, a cennika urodzin nie znalazłem. Sprawdź adres i ceny przed wyjazdem.",
+      "sources": [
+        {
+          "label": "bday.love: urodziny dla dzieci w Rybniku",
+          "url": "https://www.bday.love/miejsca/rybnik/urodziny-dla-dzieci"
+        },
+        {
+          "label": "rybnicka.eu: 10 pomysłów na Dzień Dziecka",
+          "url": "https://www.rybnicka.eu/aktualnosci/miasto/10-pomyslow-na-spedzenie-Dnia-Dziecka-w-Rybniku/idn:2279"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "dance4kids",
+      "name": "Dance4Kids",
+      "kind": "Taniec i ruch",
+      "blurb": "Szkoła tańca (ta sama sala co Formini). W ofercie są urodziny taneczne.",
+      "address": "ul. Chrobrego 25A",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": null,
+      "age_max": null,
+      "age_soft": false,
+      "age_label": null,
+      "min_kids": null,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": null,
+      "url": null,
+      "packages": [],
+      "extras": [],
+      "rules": [],
+      "note": "Wzmianka o urodzinach tanecznych pochodzi z artykułu promocyjnego. Cen i wieku nie znalazłem, zapytaj w szkole.",
+      "sources": [
+        {
+          "label": "rybnik.com.pl: Dance4Kids",
+          "url": "https://www.rybnik.com.pl/wiadomosci,dance4kids-tu-zaczyna-sie-pasja-do-tanca,wia5-3321-62838.html"
+        }
+      ],
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "craftzona",
+      "name": "CraftZona: urodziny Minecraft",
+      "kind": "Inne",
+      "blurb": "Urodziny w klimacie Minecrafta. Mam tylko wpis z katalogu miejsc na urodziny.",
+      "address": "ul. Raciborska 125D",
+      "city": "Rybnik",
+      "district": null,
+      "age_min": null,
+      "age_max": null,
+      "age_soft": false,
+      "age_label": null,
+      "min_kids": null,
+      "max_kids": null,
+      "hours": null,
+      "phone": null,
+      "email": null,
+      "contact_url": null,
+      "url": null,
+      "packages": [],
+      "extras": [],
+      "rules": [],
+      "note": "Nie znalazłem strony ani cennika. Wpis może być nieaktualny, więc najpierw sprawdź, czy miejsce działa.",
+      "sources": [
+        {
+          "label": "bday.love: urodziny dla dzieci w Rybniku",
+          "url": "https://www.bday.love/miejsca/rybnik/urodziny-dla-dzieci"
+        }
+      ],
+      "checked": "2026-12-19"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Przykład: Koncert w klubie (z Facebooka)",
+    "start": "2027-01-15T20:00",
+    "end": null,
+    "venue": "Nazwa miejsca",
+    "address": "ul. Przykładowa 1",
+    "city": "Rybnik",
+    "free": true,
+    "categories": ["Koncerty"],
+    "description": "Krótki opis.",
+    "url": "https://www.facebook.com/events/0000000000/"
+  }
+]

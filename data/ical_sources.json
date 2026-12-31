@@ -1,0 +1,11 @@
+[
+  {
+    "key": "facebook",
+    "label": "Wydarzenia z Facebooka (oznaczone „Zainteresowany”)",
+    "ics_env": "FB_ICAL_URL",
+    "page_url": "https://www.facebook.com/events/",
+    "city": "Rybnik",
+    "priority": 40,
+    "require_location": true
+  }
+]

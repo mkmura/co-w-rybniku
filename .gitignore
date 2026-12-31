@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# generowane przy każdym uruchomieniu scrapera:
+site/events.json
+site/courses.json
+site/birthdays.json
+site/rybnik.ics
+
+# tajne źródła nie trafiają do repozytorium
+data/raw/ical_facebook.json
+watch_report.md

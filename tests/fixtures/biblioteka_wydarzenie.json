@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "link": "https://www.biblioteka.rybnik.pl/wydarzenia/dkk-w-filii-nr-2-wszystkie-zycia-hedy-lamarr/",
+    "title": {"rendered": "DKK w Filii nr 2: „Wszystkie życia Hedy Lamarr”"},
+    "excerpt": {"rendered": "<p>Na styczniowym spotkaniu Dyskusyjnego Klubu Książki omówimy książkę.</p>"},
+    "kategoria_wydarzenia": [],
+    "meta_box": {
+      "events_to_branches_to": ["123"],
+      "pimbp_event_admission_type": "free",
+      "pimbp_event_admission_details": "",
+      "pimbp_event_alternative_location_name": "",
+      "pimbp_event_alternative_location_address": "",
+      "pimbp_event_date": "2027-01-29",
+      "pimbp_event_date_end": "",
+      "pimbp_event_hour": "16:00",
+      "pimbp_event_hour_end": ""
+    }
+  },
+  {
+    "id": 2,
+    "link": "https://www.biblioteka.rybnik.pl/wydarzenia/swoja-droga-wojsiat/",
+    "title": {"rendered": "Jak nie zgubić siebie w świecie nadmiaru? – dr Joanna Wojsiat w cyklu Swoją drogą"},
+    "excerpt": {"rendered": "<p>Spotkanie autorskie.</p>"},
+    "kategoria_wydarzenia": [14],
+    "meta_box": {
+      "events_to_branches_to": ["268"],
+      "pimbp_event_admission_type": "free",
+      "pimbp_event_date": "2027-01-12",
+      "pimbp_event_date_end": "",
+      "pimbp_event_hour": "18:00",
+      "pimbp_event_hour_end": ""
+    }
+  },
+  {
+    "id": 3,
+    "link": "https://www.biblioteka.rybnik.pl/wydarzenia/stare-wydarzenie/",
+    "title": {"rendered": "Stare wydarzenie"},
+    "excerpt": {"rendered": ""},
+    "kategoria_wydarzenia": [],
+    "meta_box": {"pimbp_event_admission_type": "free", "pimbp_event_date": "2020-01-01", "pimbp_event_hour": "10:00"}
+  }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "key": "lionki",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "wait": "\\d{1,2}:\\d{2}\\s*[–-]\\s*\\d{1,2}:\\d{2}",
+  "parser": "activenow",
+  "why": "Harmonogram pływania Lionków ładuje skrypt systemu ActiveNow, więc potrzebna jest prawdziwa przeglądarka."
+ },
+ {
+  "key": "misiek",
+  "url": "https://szkolamisiek.pl/kursy-plywania/",
+  "wait": "\\d{1,2}:\\d{2}\\s*[–-]\\s*\\d{1,2}:\\d{2}",
+  "parser": "activenow",
+  "why": "Terminarz szkoły Misiek na Yntce ładuje skrypt ActiveNow."
+ },
+ {
+  "key": "duda",
+  "url": "https://zapisy.activenow.pl/dudasport/",
+  "wait": "\\d{1,2}:\\d{2}\\s*[–-]\\s*\\d{1,2}:\\d{2}",
+  "parser": "activenow",
+  "filter": {
+   "button": "Miejsce",
+   "options": [
+    "Rybnik Boguszowice",
+    "Rybnik Elektrownia",
+    "Rybnik Yntka"
+   ]
+  },
+  "why": "Strona zapisów Duda Sport w ActiveNow nie podaje miejsca w kartach, tylko w filtrze „Miejsce”, więc czytamy ją raz dla każdego basenu w Rybniku."
+ }
+]

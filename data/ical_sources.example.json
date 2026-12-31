@@ -1,0 +1,11 @@
+[
+  {
+    "key": "bazalab",
+    "label": "Bazalab (kalendarz Google)",
+    "ics": "https://calendar.google.com/calendar/ical/ADRES_KALENDARZA/public/basic.ics",
+    "page_url": "https://www.facebook.com/BazaLab.Rybnik",
+    "city": "Rybnik",
+    "venue": "Bazalab",
+    "free": null
+  }
+]

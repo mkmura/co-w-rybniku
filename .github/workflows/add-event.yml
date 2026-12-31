@@ -1,0 +1,53 @@
+name: Dodaj wydarzenie z formularza
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  add:
+    # Tylko zgłoszenia właściciela i współpracowników, żeby nikt obcy nie dopisał nic do strony.
+    if: >-
+      contains(github.event.issue.labels.*.name, 'wydarzenie') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dopisz wpis do data/manual.json
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if python tools/add_from_issue.py > result.txt 2> error.txt; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Zapisz zmianę i odśwież stronę
+        if: steps.add.outputs.ok == '1'
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add data/manual.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Nowe wydarzenie z formularza (#$NUMBER)"
+            git pull --rebase
+            git push
+          fi
+          gh workflow run update.yml
+          gh issue comment "$NUMBER" --body "Dodane: $(cat result.txt). Strona odświeży się za kilka minut."
+          gh issue close "$NUMBER" --reason completed
+      - name: Podpowiedz, co poprawić
+        if: steps.add.outputs.ok != '1'
+        run: gh issue comment "$NUMBER" --body-file error.txt

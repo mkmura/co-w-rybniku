@@ -1,0 +1,156 @@
+{
+  "checked": "2026-12-19",
+  "source": {
+    "label": "Oficjalna wyszukiwarka MultiSport (wyszukiwanie „Rybnik”, karty Kids)",
+    "url": "https://www.kartamultisport.pl/multisport/wyszukiwarka-obiektow"
+  },
+  "note": "Lista z oficjalnej wyszukiwarki Multisport. Wejścia, limity i godziny dla kart dziecięcych ustala każdy obiekt, więc przed wyjściem sprawdź obiekt w aplikacji Multisport albo u organizatora. Szkoły pływania i kursy (Lionki, Duda Sport, Misiek, Kejza, Masterworks, Formini, RAP, Przygoda) nie wspominają o karcie na swoich stronach, więc zapytaj, czy ją przyjmują.",
+  "places": [
+    {
+      "id": "rondo",
+      "name": "Szkoła Tańca Rondo",
+      "kind": "Zajęcia",
+      "address": "ul. Wysoka 15",
+      "city": "Rybnik",
+      "cards": "Kids, Classic KIDS, Light Kids",
+      "note": "Limit: jedne zajęcia raz podczas jednej wizyty. Zajęcia dziecięce Rondo są w tej zakładce.",
+      "url": "https://szkolatancarondo.pl/"
+    },
+    {
+      "id": "magma",
+      "name": "Magma Fitness & Kids",
+      "kind": "Zajęcia",
+      "address": "ul. 3 Maja 7",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Zajęcia dziecięce Magmy są w tej zakładce, z grafikiem i cenami.",
+      "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci"
+    },
+    {
+      "id": "mosir_akwarium",
+      "name": "MOSiR Kryta Pływalnia (Akwarium)",
+      "kind": "Baseny",
+      "address": "ul. Powstańców Śląskich 40",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Wejście na pływalnię. Czy karta działa na kursach nauki pływania, trzeba zapytać szkołę.",
+      "url": "https://mosir.rybnik.pl/obiekty/kompleks-akwarium-plywalnia/opis-obiektu"
+    },
+    {
+      "id": "mosir_boguszowice",
+      "name": "MOSiR Kryta Pływalnia Boguszowice",
+      "kind": "Baseny",
+      "address": "ul. Jastrzębska 3a",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Wejście na pływalnię. Czy karta działa na kursach nauki pływania, trzeba zapytać szkołę."
+    },
+    {
+      "id": "podmiejska",
+      "name": "Pływalnia przy ul. Podmiejskiej 47",
+      "kind": "Baseny",
+      "address": "ul. Podmiejska 47",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Wejście na pływalnię. Czy karta działa na kursach nauki pływania, trzeba zapytać szkołę."
+    },
+    {
+      "id": "ruda",
+      "name": "Kąpielisko Miejskie Ruda",
+      "kind": "Baseny",
+      "address": "ul. Gliwicka 72",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Basen letni, sezonowo.",
+      "url": "https://mosir.rybnik.pl/obiekty/osrodek-rekreacyjno-sportowy-ruda/opis-obiektu"
+    },
+    {
+      "id": "chwalowice",
+      "name": "Basen otwarty Chwałowice",
+      "kind": "Baseny",
+      "address": "ul. 1-go Maja 75",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Basen letni, sezonowo."
+    },
+    {
+      "id": "lodowisko",
+      "name": "Lodowisko MOSiR",
+      "kind": "Lodowisko, wrotki, trampoliny",
+      "address": "ul. Gliwicka 72",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Lodowisko jest sezonowe, godziny sprawdź u MOSiR."
+    },
+    {
+      "id": "wrotkarnia",
+      "name": "Wrotkarnia Roller Cafe Club",
+      "kind": "Lodowisko, wrotki, trampoliny",
+      "address": "ul. Kominka 15e",
+      "city": "Rybnik",
+      "cards": "Kids"
+    },
+    {
+      "id": "flypark",
+      "name": "FlyPark Radlin (park trampolin)",
+      "kind": "Lodowisko, wrotki, trampoliny",
+      "address": "ul. Rybnicka 125C",
+      "city": "Radlin",
+      "cards": "Kids"
+    },
+    {
+      "id": "zdrofit_obwiednia",
+      "name": "Zdrofit Obwiednia Południowa",
+      "kind": "Kluby fitness",
+      "address": "Obwiednia Południowa 3",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Zajęcia i wiek ustala klub."
+    },
+    {
+      "id": "zdrofit_plaza",
+      "name": "Zdrofit Plaza",
+      "kind": "Kluby fitness",
+      "address": "ul. Raciborska 16",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Zajęcia i wiek ustala klub."
+    },
+    {
+      "id": "life_power",
+      "name": "Life Power Studio Fitness",
+      "kind": "Kluby fitness",
+      "address": "ul. Grunwaldzka 46",
+      "city": "Rybnik",
+      "cards": "Kids",
+      "note": "Zajęcia i wiek ustala klub."
+    },
+    {
+      "id": "mosir_radlin",
+      "name": "MOSiR Radlin (pływalnia)",
+      "kind": "Okolice",
+      "address": "ul. Korfantego 17",
+      "city": "Radlin",
+      "cards": "Kids",
+      "note": "Wejście na pływalnię."
+    },
+    {
+      "id": "mosir_czerwionka",
+      "name": "MOSiR Czerwionka-Leszczyny (pływalnia)",
+      "kind": "Okolice",
+      "address": "ul. 3 Maja 36a",
+      "city": "Czerwionka-Leszczyny",
+      "cards": "Kids",
+      "note": "Wejście na pływalnię."
+    },
+    {
+      "id": "okis_gaszowice",
+      "name": "Ośrodek Kultury i Sportu w Gaszowicach",
+      "kind": "Okolice",
+      "address": "ul. Rydułtowska 7",
+      "city": "Gaszowice",
+      "cards": "Kids",
+      "note": "W wyszukiwarce: taniec, siłownia, fitness."
+    }
+  ]
+}

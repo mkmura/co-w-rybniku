@@ -1,0 +1,74 @@
+name: Dodaj wydarzenie
+description: Wydarzenie z Facebooka, plakatu albo od znajomych. Pojawi się na stronie po kilku minutach.
+title: "Wydarzenie: "
+labels: ["wydarzenie"]
+body:
+  - type: input
+    id: tytul
+    attributes:
+      label: Tytuł
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: Data i godzina
+      description: "Np. 2027-01-15 20:00 albo 15.01.2027 20:00. Bez godziny też może być."
+    validations:
+      required: true
+  - type: input
+    id: koniec
+    attributes:
+      label: Koniec (opcjonalnie)
+      description: "Ten sam format. Dla wystaw i wydarzeń kilkudniowych."
+  - type: input
+    id: miejsce
+    attributes:
+      label: Miejsce
+      description: "Np. Bazalab, Klub Kultury Harcówka."
+  - type: input
+    id: adres
+    attributes:
+      label: Adres
+  - type: input
+    id: miasto
+    attributes:
+      label: Miasto
+      description: "Zostaw puste dla Rybnika."
+  - type: dropdown
+    id: darmo
+    attributes:
+      label: Za darmo?
+      options:
+        - nie wiem
+        - tak, wstęp wolny
+        - nie, płatne
+      default: 0
+  - type: dropdown
+    id: kategorie
+    attributes:
+      label: Kategorie
+      multiple: true
+      options:
+        - Koncerty
+        - Dla dzieci
+        - Teatr i kabaret
+        - Wystawy
+        - Warsztaty
+        - Kino
+        - Spotkania i literatura
+        - Sport
+        - Jarmarki i festyny
+        - Inne
+  - type: input
+    id: link
+    attributes:
+      label: Link do wydarzenia
+      description: "Adres wydarzenia na Facebooku albo strony organizatora (zaczyna się od https://)."
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Opis
+      description: "Maksymalnie kilka zdań."
