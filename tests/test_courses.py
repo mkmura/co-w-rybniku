@@ -580,3 +580,11 @@ def test_strefa_age_from_late_description_and_plus_field():
     assert (page.min_m, page.max_m) == (96, 143)
     plus = strefa_zajec._age_from_page({"age_hint": "30+", "all_text": ""})
     assert (plus.min_m, plus.max_m, plus.label) == (360, None, "od 30 lat")
+
+
+def test_adults_recognised_in_both_spellings():
+    from scraper.ages import parse_age
+
+    for text in ("dorośli", "dla dorosłych", "Grupa dla mam i kobiet"):
+        a = parse_age(text)
+        assert (a.min_m, a.max_m, a.label) == (216, None, "dorośli"), text

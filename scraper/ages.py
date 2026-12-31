@@ -25,7 +25,7 @@ _SEP_RANGE = re.compile(r"^\s*(?:-|/|–|—)\s*$")
 _SEP_DO = re.compile(r"^\s*do\s*$", re.I)
 _EXTRA_MONTHS = re.compile(r"^\s+i\s+(\d{1,2})\s*mies\w*", re.I)
 ROUND_FROM_YEARS = 3  # od tylu lat zaokrąglamy „3 lata i 5 miesięcy” do całych lat; maluchy zostają w miesiącach
-_ADULTS = re.compile(r"doros[łl]\w*|senior\w*", re.I)
+_ADULTS = re.compile(r"doro[sś][łl]\w*|senior\w*|(?:dla\s+)?mam\s+i\s+kobiet\w*|\bkobiet\w*\s+i\s+mam\w*", re.I)
 
 
 @dataclass(frozen=True)

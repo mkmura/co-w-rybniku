@@ -315,6 +315,7 @@
  },
  {
   "title": "Dzieciaki na 5! (klasy 2–4)",
+  "age": "klasy 2–4",
   "provider": "Kreatywne Dzieci",
   "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
   "venue": "Kreatywne Dzieci",
@@ -1908,6 +1909,7 @@
   ],
   "price": null,
   "title": "Judo: mamy i kobiety",
+  "age": "dorośli",
   "schedule": [
    {
     "day": "wt",
