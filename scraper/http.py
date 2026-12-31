@@ -8,9 +8,10 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
+# Nagłówki HTTP muszą być ASCII: polska litera w User-Agent psuje każde zapytanie (UnicodeEncodeError).
 USER_AGENT = (
-    "RybnikWydarzeniaBot/1.0 (+agregator wydarzeń z Rybnika; "
-    "czyta publiczne kalendarze, kilka zapytań dziennie)"
+    "RybnikWydarzeniaBot/1.0 (+aggregator of events in Rybnik, Poland; "
+    "reads public calendars, a few requests per day)"
 )
 TIMEOUT = 25
 PAUSE = 0.4  # sekundy przerwy między zapytaniami do jednego serwisu

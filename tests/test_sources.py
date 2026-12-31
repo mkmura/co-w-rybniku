@@ -578,3 +578,41 @@ def test_focus_park_fetch_reads_list_then_detail_pages(monkeypatch):
     monkeypatch.setattr(fp.http, "get_text", lambda url, **kw: pages[url])
     events = fp.FocusPark().fetch(datetime(2026, 12, 19, 10, 0, tzinfo=TZ))
     assert [e.title for e in events] == ["Prezenty & Kolędy w Focus Park Rybnik"]
+
+
+# --- klient HTTP -----------------------------------------------------------------
+
+def test_http_client_sends_ascii_headers_to_a_real_server():
+    """Pierwszy przebieg w GitHub Actions padł na polskim „ń” w User-Agent; testy na zapisanych stronach tego nie widziały."""
+    import threading
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+
+    from scraper import http
+
+    USER_AGENT_SEEN = []
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            USER_AGENT_SEEN.append(self.headers.get("User-Agent"))
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.end_headers()
+            self.wfile.write("zażółć gęślą jaźń".encode("utf-8"))
+
+        def log_message(self, *args):
+            pass
+
+    server = HTTPServer(("127.0.0.1", 0), Handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        old_pause, http.PAUSE = http.PAUSE, 0
+        text = http.get_text(f"http://127.0.0.1:{server.server_port}/")
+    finally:
+        http.PAUSE = old_pause
+        server.shutdown()
+    assert text == "zażółć gęślą jaźń"  # odpowiedź z polskimi literami czytana poprawnie
+    assert USER_AGENT_SEEN == [http.USER_AGENT]
+    http.USER_AGENT.encode("ascii")
+    for value in http.session().headers.values():
+        str(value).encode("ascii")
