@@ -413,7 +413,7 @@ def test_przygoda_art_timetable_has_hours_and_ages():
     assert _slots(p["Flora (od 6 lat)"]) == [(3, "17:30", "19:45"), (4, "16:00", "17:30")]
     assert _slots(p["Grafika (od 11 lat)"]) == [(4, "17:30", "19:45")]
     assert _slots(p["Ceramika 2 (od 12 lat)"]) == [(3, "17:30", "19:45")] and p["Ceramika 2 (od 12 lat)"].age_min == 144
-    assert p["Abstrakcja (plastyka)"].age_min is None and (5, "09:00", "12:45") in _slots(p["Abstrakcja (plastyka)"])
+    assert p["Abstrakcja (plastyka)"].age_min == 84 and (5, "09:00", "12:45") in _slots(p["Abstrakcja (plastyka)"])  # 7–18 lat ze strony Przygody
     assert "Ceramika, grafika, fotografia i rękodzieło" not in p  # zastąpione grupami z godzinami
 
 
@@ -498,3 +498,24 @@ def test_strefa_last_season_course_without_end_date_is_dropped_only_with_no_futu
     assert strefa_zajec.build_courses(_row("Stary", "04.09.2025"), dict(detail, lessons=old), TEATR, TODAY) == []
     assert strefa_zajec.build_courses(_row("Nowy", "04.09.2025"), detail, TEATR, TODAY)  # są przyszłe lekcje
     assert strefa_zajec.build_courses(_row("Z końcem", "04.09.2025 - 30.06.2027"), dict(detail, lessons=old), TEATR, TODAY)
+
+
+def test_mosir_winter_camps_2027_have_age_price_and_turns_from_announcement():
+    m = _manual("MOSiR Rybnik")
+    yntka, nowiny = m["Akcja Zima na Yntce 2027"], m["Akcja Zima na Nowinach 2027"]
+    for c in (yntka, nowiny):
+        assert c.kind == "półkolonie" and (c.age_min, c.age_max) == (84, 167)  # 7–13 lat
+        assert c.price.startswith("600 zł") and "480 zł z Kartą Rybka" in c.price
+        assert c.schedule_text == "Codziennie 8:00–16:00"
+    assert [(t["start"], t["end"]) for t in yntka.turns] == [("2027-01-18", "2027-01-22")]
+    assert [(t["start"], t["end"]) for t in nowiny.turns] == [("2027-01-25", "2027-01-29")]
+
+
+def test_ages_found_on_organizers_pages_are_filled_in_and_unknown_ones_stay_empty():
+    przygoda = _manual("Przygoda")
+    assert przygoda["Pętelka i Niteczka (pracownia krawiecka)"].age_min == 108  # Niteczka 2 jest od 12 lat, opisane w notatce
+    assert "od 12 lat" in przygoda["Pętelka i Niteczka (pracownia krawiecka)"].note
+    assert przygoda["Mała Abstrakcja (plastyka)"].age_min == 48
+    assert przygoda["Kogucik (plastyka)"].age_min == 72 and "2025/2026" in przygoda["Kogucik (plastyka)"].note  # wiek z planu poprzedniego roku jest opisany jako taki
+    assert _manual("KS Kejza Team Rybnik")["Judo: grupy 1–6 (kontynuacja)"].age_min == 60
+    assert _manual("Magma Fitness")["Aerial Kids (akrobatyka na chuście)"].age_min is None  # klub nie podaje wieku, nie zgadujemy
