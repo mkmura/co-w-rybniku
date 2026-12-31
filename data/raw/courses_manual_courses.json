@@ -590,9 +590,9 @@
   "categories": [
    "Edukacja"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 96,
+  "age_max": 143,
+  "age_label": "kl. 2–4 (8–11 lat)",
   "schedule": [
    {
     "day": 0,
@@ -3275,9 +3275,9 @@
   "categories": [
    "Ruch i sport"
   ],
-  "age_min": null,
+  "age_min": 216,
   "age_max": null,
-  "age_label": null,
+  "age_label": "dorośli",
   "schedule": [
    {
     "day": 1,

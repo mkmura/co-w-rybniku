@@ -3428,9 +3428,9 @@
    "Sztuka i rękodzieło",
    "Teatr"
   ],
-  "age_min": 156,
+  "age_min": 168,
   "age_max": null,
-  "age_label": "od 13 lat",
+  "age_label": "od 14 lat",
   "schedule": [
    {
     "day": 0,
@@ -3476,9 +3476,9 @@
   "categories": [
    "Sztuka i rękodzieło"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 300,
+  "age_max": 311,
+  "age_label": "25 lat",
   "schedule": [
    {
     "day": 0,
@@ -3572,9 +3572,9 @@
   "categories": [
    "Taniec"
   ],
-  "age_min": 60,
-  "age_max": null,
-  "age_label": "od 5 lat",
+  "age_min": 72,
+  "age_max": 95,
+  "age_label": "6–7 lat",
   "schedule": [
    {
     "day": 1,
@@ -3620,9 +3620,9 @@
   "categories": [
    "Taniec"
   ],
-  "age_min": 132,
+  "age_min": 144,
   "age_max": null,
-  "age_label": "od 11 lat",
+  "age_label": "od 12 lat",
   "schedule": [
    {
     "day": 1,
@@ -3668,9 +3668,9 @@
   "categories": [
    "Taniec"
   ],
-  "age_min": 36,
-  "age_max": null,
-  "age_label": "od 3 lat",
+  "age_min": 48,
+  "age_max": 71,
+  "age_label": "4–5 lat",
   "schedule": [
    {
     "day": 1,
@@ -3716,9 +3716,9 @@
   "categories": [
    "Taniec"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 96,
+  "age_max": 143,
+  "age_label": "8–11 lat",
   "schedule": [
    {
     "day": 0,
@@ -3764,9 +3764,9 @@
   "categories": [
    "Taniec"
   ],
-  "age_min": 84,
-  "age_max": null,
-  "age_label": "od 7 lat",
+  "age_min": 96,
+  "age_max": 143,
+  "age_label": "8–11 lat",
   "schedule": [
    {
     "day": 0,
@@ -5662,9 +5662,9 @@
   "categories": [
    "Ruch i sport"
   ],
-  "age_min": null,
+  "age_min": 360,
   "age_max": null,
-  "age_label": null,
+  "age_label": "od 30 lat",
   "schedule": [],
   "schedule_text": null,
   "price": null,
@@ -6506,9 +6506,9 @@
   "categories": [
    "Edukacja"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 72,
+  "age_max": 107,
+  "age_label": "6–8 lat",
   "schedule": [],
   "schedule_text": null,
   "price": null,
@@ -7101,7 +7101,7 @@
   "price_unit": null
  },
  {
-  "title": "Korepetycje z matematyki dla dzieci i młodzieży",
+  "title": "Korepetycje z matematyki dla dzieci i młodzieży: GRUPA WCZESNOSZKOLNA – klasy",
   "source": "strefa_zajec",
   "url": "https://www.strefazajec.pl/course/view/id/96019",
   "provider": "Centrum Kultury i Biblioteka w Kornowacu",
@@ -7113,28 +7113,9 @@
    "Edukacja"
   ],
   "age_min": 84,
-  "age_max": 228,
-  "age_label": "7–19 lat",
-  "schedule": [
-   {
-    "day": 1,
-    "start": "17:30",
-    "end": "18:30",
-    "note": "GRUPA EGZAMINACYJNA – klasy 7–8, Świetlica w Kornowacu"
-   },
-   {
-    "day": 2,
-    "start": "16:00",
-    "end": "17:00",
-    "note": "GRUPA WCZESNOSZKOLNA – klasy 1–3, Świetlica w Kornowacu"
-   },
-   {
-    "day": 2,
-    "start": "17:15",
-    "end": "18:15",
-    "note": "GRUPA ŚREDNIA – klasy 4–6, Świetlica w Kornowacu"
-   }
-  ],
+  "age_max": 131,
+  "age_label": "kl. 1–3 (7–10 lat)",
+  "schedule": [],
   "schedule_text": null,
   "price": null,
   "free": null,
@@ -7150,7 +7131,147 @@
   "manual": false,
   "unconfirmed": false,
   "multisport": null,
-  "id": "825fb0b8f344",
+  "id": "994bfad4b02e",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Korepetycje z matematyki dla dzieci i młodzieży: GRUPA ŚREDNIA – klasy",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/96019",
+  "provider": "Centrum Kultury i Biblioteka w Kornowacu",
+  "city": "Kornowac",
+  "venue": "Centrum Kultury i Biblioteka",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 120,
+  "age_max": 167,
+  "age_label": "kl. 4–6 (10–13 lat)",
+  "schedule": [],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": "2026-10-01",
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "MATEMATYKA BEZ STRESU Korepetycje z matematyki dla dzieci i młodzieży Matematyka nie musi być trudna ani stresująca! Jeśli Twoje dziecko potrzebuje spokojnego wytłumaczenia materiału, nadrobienia zaległości, przygotowania do egzaminu albo po prostu chce lepiej radzić sobie z matematyką – zapraszamy na zajęcia prowadzon",
+  "instructor": "Monika Barszcz",
+  "spots_left": null,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/96019",
+  "note": null,
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "f6d004b8a34d",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Korepetycje z matematyki dla dzieci i młodzieży: GRUPA EGZAMINACYJNA – klasy",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/96019",
+  "provider": "Centrum Kultury i Biblioteka w Kornowacu",
+  "city": "Kornowac",
+  "venue": "Centrum Kultury i Biblioteka",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 156,
+  "age_max": 191,
+  "age_label": "kl. 7–8 (13–15 lat)",
+  "schedule": [],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": "2026-10-01",
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "MATEMATYKA BEZ STRESU Korepetycje z matematyki dla dzieci i młodzieży Matematyka nie musi być trudna ani stresująca! Jeśli Twoje dziecko potrzebuje spokojnego wytłumaczenia materiału, nadrobienia zaległości, przygotowania do egzaminu albo po prostu chce lepiej radzić sobie z matematyką – zapraszamy na zajęcia prowadzon",
+  "instructor": "Monika Barszcz",
+  "spots_left": null,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/96019",
+  "note": null,
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "60f512505e0a",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Korepetycje z matematyki dla dzieci i młodzieży: GRUPA DOBRY START – klasa",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/96019",
+  "provider": "Centrum Kultury i Biblioteka w Kornowacu",
+  "city": "Kornowac",
+  "venue": "Centrum Kultury i Biblioteka",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 84,
+  "age_max": 107,
+  "age_label": "kl. 1 (7–8 lat)",
+  "schedule": [],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": "2026-10-01",
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "MATEMATYKA BEZ STRESU Korepetycje z matematyki dla dzieci i młodzieży Matematyka nie musi być trudna ani stresująca! Jeśli Twoje dziecko potrzebuje spokojnego wytłumaczenia materiału, nadrobienia zaległości, przygotowania do egzaminu albo po prostu chce lepiej radzić sobie z matematyką – zapraszamy na zajęcia prowadzon",
+  "instructor": "Monika Barszcz",
+  "spots_left": null,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/96019",
+  "note": null,
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "ee81961c4ba1",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Korepetycje z matematyki dla dzieci i młodzieży: GRUPA „Z GÓRKI DO MATURY” – klasy",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/96019",
+  "provider": "Centrum Kultury i Biblioteka w Kornowacu",
+  "city": "Kornowac",
+  "venue": "Centrum Kultury i Biblioteka",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 96,
+  "age_max": 143,
+  "age_label": "kl. 2–4 (8–11 lat)",
+  "schedule": [],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": "2026-10-01",
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "MATEMATYKA BEZ STRESU Korepetycje z matematyki dla dzieci i młodzieży Matematyka nie musi być trudna ani stresująca! Jeśli Twoje dziecko potrzebuje spokojnego wytłumaczenia materiału, nadrobienia zaległości, przygotowania do egzaminu albo po prostu chce lepiej radzić sobie z matematyką – zapraszamy na zajęcia prowadzon",
+  "instructor": "Monika Barszcz",
+  "spots_left": null,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/96019",
+  "note": null,
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "68180e76589b",
   "price_min": null,
   "price_unit": null
  },
