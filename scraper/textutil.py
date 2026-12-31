@@ -12,7 +12,8 @@ def clean(text: str | None) -> str:
     """Zamienia HTML-owe encje i białe znaki na zwykłą, jednoliniową spację."""
     if not text:
         return ""
-    text = html.unescape(text).replace("\xa0", " ").replace("\u200b", "").replace("\ufeff", "")
+    # \ufffd to znak zastępczy po źle odczytanym znaku (np. emoji ucięte na stronie): pokazywałby się jako ciemny romb z pytajnikiem
+    text = html.unescape(text).replace("\xa0", " ").replace("\u200b", "").replace("\ufeff", "").replace("\ufffd", "")
     return re.sub(r"\s+", " ", text).strip()
 
 
