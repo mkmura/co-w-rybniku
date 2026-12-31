@@ -90,7 +90,7 @@ window.Zajecia = (() => {
   /** Kategoria pokazana przy zajęciach: najbardziej szczegółowa (Pływanie zamiast Ruch i sport). */
   const mainCat = (c) => c.categories.find((k) => CAT_PARENT[k]) || c.categories[0] || "Inne";
   const todayIdx = () => (new Date(new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Warsaw" }).format(new Date()) + "T12:00:00Z").getUTCDay() + 6) % 7;
-  const state = { adults: false, ms: false, days: new Set(), cats: new Set(), city: "all", q: "", price: "" };
+  const state = { adults: false, ms: false, spots: false, days: new Set(), cats: new Set(), city: "all", q: "", price: "" };
   let DATA = { courses: [], sources: [] };
   let COURSES = [];
   let built = false;
@@ -136,9 +136,10 @@ window.Zajecia = (() => {
 
   function split() {
     const a = childMonths();
-    const out = { yes: [], unknown: [], unconfirmed: [], noDay: 0, total: 0, ageHidden: 0 };
+    const out = { yes: [], unknown: [], unconfirmed: [], noDay: 0, total: 0, ageHidden: 0, full: 0 };
     for (const c of COURSES) {
       if (!passesBase(c)) continue;
+      if (state.spots && c.spots_left === 0) { out.full++; continue; } // organizator podaje, że grupa jest pełna
       let status = ageStatus(c, a);
       const price = Shared.priceStatus(c.price_min, c.free, Shared.parsePrice(state.price));
       if (status === "no") { if (a != null) out.ageHidden++; continue; } // bez wpisanego wieku „no” znaczy tylko: zajęcia dla dorosłych
@@ -191,6 +192,7 @@ window.Zajecia = (() => {
       c.kind === "warsztaty" ? el("span", { class: "tag" }, "warsztaty") : null,
       c.starts && c.starts > today && !c.ends ? el("span", { class: "until" }, `od ${dmy(c.starts)}`) : null,
       c.spots_left === 0 ? el("span", { class: "tag warn" }, "brak wolnych miejsc") : null,
+      state.spots && c.spots_left > 0 ? el("span", { class: "tag" }, `wolnych miejsc: ${c.spots_left}`) : null,
       c.city !== "Rybnik" ? el("span", { class: "tag" }, c.city) : null,
     );
     const row = el("article", { class: "co", "data-open": "false", style: `--cat:${catColor(cat)}` });
@@ -277,6 +279,10 @@ window.Zajecia = (() => {
     const multi = [...res.yes, ...res.unknown].some((c) => new Set(c.schedule.map((x) => x.day).filter((d) => !state.days.size || state.days.has(d))).size > 1);
     let text = base + (base.endsWith(".") ? "" : ".");
     if (res.ageHidden) text += ` Ukryto ${res.ageHidden} ${pluralCourses(res.ageHidden)} spoza tego wieku.`;
+    if (state.spots) {
+      const noInfo = [...res.yes, ...res.unknown].filter((c) => c.spots_left == null).length;
+      text += ` Ukryto ${res.full} bez wolnych miejsc.${noInfo ? ` Przy ${noInfo} organizator nie podaje liczby miejsc, więc zapytaj, zanim się zapiszesz.` : ""}`;
+    }
     if (state.ms) text += " Tylko zajęcia, przy których organizator albo oficjalna wyszukiwarka Multisport podaje, że karta jest przyjmowana.";
     if (limit != null) text += " Ceny bywają za miesiąc albo za jedno zajęcie, więc sprawdź jednostkę przy cenie.";
     if (multi) text += " Zajęcia na kilka dni stoją pod każdym z nich.";
@@ -371,8 +377,9 @@ window.Zajecia = (() => {
     $("co-q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); rerender(); }, 150); });
     $("co-adults").addEventListener("click", () => { state.adults = !state.adults; rerender(); });
     $("co-ms").addEventListener("click", () => { state.ms = !state.ms; rerender(); });
+    $("co-spots").addEventListener("click", () => { state.spots = !state.spots; rerender(); });
     $("co-reset").addEventListener("click", () => {
-      Object.assign(state, { adults: false, ms: false, city: "all", q: "", price: "" });
+      Object.assign(state, { adults: false, ms: false, spots: false, city: "all", q: "", price: "" });
       Shared.clearAge();
       state.days.clear();
       state.cats.clear();
@@ -387,6 +394,7 @@ window.Zajecia = (() => {
     $("co-city").value = state.city;
     $("co-adults").setAttribute("aria-pressed", String(state.adults));
     $("co-ms").setAttribute("aria-pressed", String(state.ms));
+    $("co-spots").setAttribute("aria-pressed", String(state.spots));
     document.querySelectorAll("[data-day]").forEach((b) => b.setAttribute("aria-pressed", String(state.days.has(Number(b.dataset.day)))));
     document.querySelectorAll("#co-cats [data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(state.cats.has(b.dataset.cat))));
   }
@@ -397,6 +405,7 @@ window.Zajecia = (() => {
     Shared.writeAge(p);
     if (state.adults) p.set("dorosli", "1");
     if (state.ms) p.set("ms", "1");
+    if (state.spots) p.set("miejsca", "1");
     if (state.days.size) p.set("dni", [...state.days].sort().join("|"));
     if (state.cats.size) p.set("kat", [...state.cats].join("|"));
     if (state.city !== "all") p.set("miasto", state.city);
@@ -408,6 +417,7 @@ window.Zajecia = (() => {
     state.price = /^\d{1,4}$/.test(p.get("cena") || "") ? p.get("cena") : "";
     state.adults = p.get("dorosli") === "1";
     state.ms = p.get("ms") === "1";
+    state.spots = p.get("miejsca") === "1";
     state.days = new Set((p.get("dni") || "").split("|").filter((d) => /^[0-6]$/.test(d)).map(Number));
     state.cats = new Set((p.get("kat") || "").split("|").filter(Boolean));
     state.city = p.get("miasto") || "all";
@@ -453,7 +463,7 @@ window.Zajecia = (() => {
   }
 
   function reset() {
-    Object.assign(state, { adults: false, ms: false, city: "all", q: "", price: "" });
+    Object.assign(state, { adults: false, ms: false, spots: false, city: "all", q: "", price: "" });
     Shared.clearAge();
     state.days.clear();
     state.cats.clear();

@@ -309,3 +309,4 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
 .personrow input { flex: 1; min-width: 0; }
 .personrow .btn { flex: none; padding: .35rem .7rem; font-size: .9375rem; }
 .err { color: #b3261e; }
+.row.wrap { flex-wrap: wrap; }
