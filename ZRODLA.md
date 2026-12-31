@@ -14,9 +14,9 @@ Co znaczą statusy:
 
 Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources.py` (workflow `watch-sources.yml`). Gdy coś się zmieni, powstaje zgłoszenie w zakładce Issues na GitHubie.
 
-## Wydarzenia (31)
+## Wydarzenia (35)
 
-### Pobierane automatycznie (13)
+### Pobierane automatycznie (14)
 
 - **Kalendarz miasta Rybnik (rybnik.eu)**. Plik JSON kalendarza miejskiego, scraper/sources/rybnik_eu.py.
   Największe źródło, ale według Ciebie brakuje w nim wielu rzeczy, więc reszta źródeł go uzupełnia.
@@ -51,6 +51,9 @@ Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources
 - **Focus Park Rybnik (centrum handlowe, ul. Bolesława Chrobrego 1)**. scraper/sources/focus_park.py czyta listę „Najnowsze wydarzenia” na focuspark.pl/wydarzenia/ (kafelek: tytuł, data „20.12.2026 r.” albo zakres „13-20.12.2026 r.”), a potem stronę każdego przyszłego wydarzenia: pełny tytuł, zakres dat, godzinę koncertu, wstęp wolny, obrazek. Reklamy centrum (loterie, aplikacja, karta podarunkowa, wyprzedaże, godziny otwarcia) pomija.  Obserwujemy.
   Znalezione 19.12.2026 po tym, jak S1 pokazał, że centra handlowe mają imprezy poza kalendarzami miejskimi. Na liście jest ok. 118 kafelków od 2022 roku, ale tylko przyszłe są pobierane. Przy kiermaszu „Prezenty & Kolędy” (18–20.12.2026) lista pokazuje tylko 20.12, a zakres 18–20 jest w treści strony, więc parser sprawdza oba. Strona nie ma kanału RSS ani numerów stron (przycisk „ZOBACZ POZOSTAŁE”), więc czytamy tylko pierwszą porcję, na której są najnowsze wpisy. Układ znam z widoku strony, nie z surowego HTML-a, więc pierwsze uruchomienie w Actions pokaże, czy czyta prawdziwe znaczniki. Wpisy w /aktualnosci-rybniczanie/ to artykuły o browarze, nie wydarzenia, i są pomijane.
   https://focuspark.pl/wydarzenia/
+- **Miejski Ośrodek Kultury w Żorach**. Parser harmonogramu wydarzeń (ten sam system co MOK Radlin), scraper/sources/mok_zory.py. Czyta ok. 4 tygodni do przodu. Wpisy powtarzające się w 3 różnych dniach uważa za zajęcia stałe: dla dzieci trafiają do zakładki Zajęcia, dla dorosłych są pomijane, wydarzenia jednorazowe i koncerty idą na listę wydarzeń.  Obserwujemy.
+  Kalendarz ma ok. 1500 wpisów (głównie zajęcia stałe). Parser napisany na podstawie widoku strony, nie surowego HTML, więc pierwszy przebieg na GitHubie jest prawdziwym testem (liczba w stopce przy „Miejski Ośrodek Kultury w Żorach”). Miejsce wydarzenia jest tylko na podstronie, więc na razie jest podany sam MOK.
+  https://mok.zory.pl/wydarzenia-harmonogram.html
 
 ### Wpisane ręcznie (strażnik pilnuje zmian) (2)
 
@@ -59,7 +62,7 @@ Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources
 - **Dom Kultury Niedobczyce**. Strona to same aktualności, daty wydarzeń są tylko w treści wpisów, więc nie da się ich wiarygodnie wyciągnąć.
   Pojedyncze wydarzenia dopisujemy ręcznie.
 
-### Da się zautomatyzować, jeszcze nie napisane (5)
+### Da się zautomatyzować, jeszcze nie napisane (8)
 
 - **Gazeta Rybnicka: miesięczny dodatek „Kulturalny <miesiąc>” (PDF)**. Miesięczna lista wydarzeń w PDF-ie. Można pobierać plik i czytać tekst, ale potrzebny jest stały adres pliku i próbka PDF-a, żeby napisać parser.
   To był Twój pierwszy trop na „czego nie mamy”. Wydaje ją Teatr Ziemi Rybnickiej, a pliki leżą w rybnik.eu/fileadmin/user_files/gazeta-rybnicka/<rok>/Gazeta_Rybnicka_<rok>_nr_<n>_<numer>_.pdf (styczeń 2026 to nr 1/653, więc styczeń 2027 to pewnie 1/665, ale nazwy bywają nieregularne). Opóźnienie jest po stronie wydawcy: parser wciągnąłby wydarzenia w dniu publikacji, ale nie wcześniej. Daty w repertuarze teatru i na stronach organizatorów są zwykle wcześniejsze.
@@ -74,6 +77,15 @@ Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources
   Parser: lista kafelków, potem podstrony, z których czytamy datę. Godzin i miejsc często brak.
   https://mosir.rybnik.pl/kalendarz
   https://mosir.rybnik.pl/imprezy/rybnicki-polmaraton-ksiezycowy/edycja-2027
+- **Kalendarz miasta Żory (zory.pl)**. Ten sam plik JSON co rybnik.eu (https://www.zory.pl/json), ale w grudniu 2026 zawierał głównie miesięczne zestawienia („Grudzień pełen atrakcji…”), a nie pojedyncze wydarzenia.
+  Warto podpiąć do dużych imprez (jarmarki, Przystanek Żory, Twinpigs), gdy parser MOK będzie działał.
+  https://www.zory.pl/czas-wolny/kalendarz-wydarzen
+- **Muzeum Miejskie w Żorach**. Strona muzeum publikuje miesięczny folder „MuzeoINFO” w PDF i zajęcia dla przedszkoli i szkół w plikach .docx.
+  Do sprawdzenia, czy jest lista wydarzeń w HTML.
+  https://muzeum.zory.pl/
+- **MOSiR Żory**. Miesięczny harmonogram wydarzeń sportowych („MOSiR – harmonogram wydarzeń”) pojawia się w kalendarzu miasta Żory.
+  Do sprawdzenia: basen, lodowisko, zajęcia dla dzieci.
+  https://www.zory.pl/czas-wolny/kalendarz-wydarzen
 
 ### Tylko obrazki albo posty społecznościowe (1)
 

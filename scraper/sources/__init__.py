@@ -12,6 +12,7 @@ from .kopalnia_ignacy import KopalniaIgnacy
 from .manual import Manual
 from .manual_courses import ManualCourses
 from .mok_radlin import MokRadlin
+from .mok_zory import MokZory, MokZoryCourses
 from .rybnicka_news import RybnickaNews
 from .rybnik_eu import RybnikEu
 from .strefa_zajec import StrefaZajec
@@ -40,10 +41,11 @@ def all_sources() -> list[Source]:
         FocusPark(),
         RybnickaNews(),
         MokRadlin(),
+        MokZory(),
         *ical_sources(),
         Manual(),
     ]
 
 
 def all_course_sources() -> list[CourseSource]:
-    return [StrefaZajec(), ManualCourses()]
+    return [StrefaZajec(), MokZoryCourses(), ManualCourses()]

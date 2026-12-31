@@ -4,7 +4,7 @@ from pathlib import Path
 
 from scraper import pipeline
 from scraper.model import TZ
-from scraper.sources import biblioteka, dk_chwalowice, galeria_rzeczna, ical, kopalnia_ignacy, manual, mok_radlin, rybnik_eu, teatr_ziemi, tribe
+from scraper.sources import biblioteka, dk_chwalowice, galeria_rzeczna, ical, kopalnia_ignacy, manual, mok_radlin, mok_zory, rybnik_eu, teatr_ziemi, tribe
 from scraper.textutil import classify, detect_district, detect_free, sentence_case
 
 FIX = Path(__file__).parent / "fixtures"
@@ -686,3 +686,39 @@ def test_clean_drops_the_replacement_character_left_by_broken_emoji():
     from scraper.textutil import clean
 
     assert clean("dołącz do naszej rodziny! \ufffd Rybnicka Akademia") == "dołącz do naszej rodziny! Rybnicka Akademia"
+
+
+def test_mok_zory_rows_are_read_by_the_date_in_the_title_attribute():
+    """Fixture odtworzony z widoku strony (nie surowy HTML): data w atrybucie title, godzina bywa pominięta."""
+    from datetime import date
+
+    rows = mok_zory.parse_rows(read("zory_harmonogram.html"), date(2026, 12, 31))
+    assert len(rows) == 13  # pasek wyboru dnia nie jest wierszem
+    first, no_hour = rows[0], rows[1]
+    assert (first.day, first.start, first.title) == (date(2026, 12, 31), (22, 0), "Sylwester z Teatrem Żelaznym")
+    assert first.url == "https://mok.zory.pl/wydarzenie-3935-sylwester_z_teatrem_zelaznym-szczegoly-782611.html"
+    assert no_hour.start is None and no_hour.title == "STUDIUM RYSUNKU I MALARSTWA"
+    assert next(r for r in rows if "JOGA" in r.title).end == (19, 0)
+
+
+def test_mok_zory_splits_one_off_events_from_weekly_classes():
+    from datetime import date
+
+    rows = mok_zory.parse_rows(read("zory_harmonogram.html"), date(2026, 12, 31))
+    events, classes = mok_zory.split_rows(rows)
+    titles = {mok_zory.build_event(r).title for r in events}
+    assert "Noworoczna Gala z szampanem" in titles and "Sylwester z Teatrem Żelaznym" in titles
+    assert "Koncert noworoczny" in titles  # powtarza się 3 razy, ale koncert nie jest zajęciami
+    assert not any("Joga" in t or "Sari" in t for t in titles)
+    assert len(classes) == 2  # joga i SARI
+
+
+def test_mok_zory_course_only_for_kids_with_weekday_and_time():
+    from datetime import date
+
+    rows = mok_zory.parse_rows(read("zory_harmonogram.html"), date(2026, 12, 31))
+    _, classes = mok_zory.split_rows(rows)
+    courses = [c for c in (mok_zory.build_course(g) for g in classes.values()) if c]
+    assert [c.title for c in courses] == ["Zespół Pieśni i Tańca SARI – zajęcia dla dzieci i młodzieży"]  # joga dla dorosłych pominięta
+    c = courses[0]
+    assert c.city == "Żory" and c.schedule == [{"day": 4, "start": "17:30", "end": None, "note": None}]  # piątek

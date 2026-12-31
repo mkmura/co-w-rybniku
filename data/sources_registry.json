@@ -1258,6 +1258,63 @@
    "notes": "Event świąteczny 19.12.2026 (12:00–18:00, konkurs 100 choinek, fotobudka ze Świętym Mikołajem) był ogłoszony tylko tym artykułem z 10.12. Jeśli park ma profil na Facebooku, najlepiej go dodać do kanału iCal „Interesuje mnie”.",
    "watch": [],
    "checked": "2026-12-19"
+  },
+  {
+   "id": "mok_zory",
+   "name": "Miejski Ośrodek Kultury w Żorach",
+   "section": "wydarzenia",
+   "status": "auto",
+   "how": "Parser harmonogramu wydarzeń (ten sam system co MOK Radlin), scraper/sources/mok_zory.py. Czyta ok. 4 tygodni do przodu. Wpisy powtarzające się w 3 różnych dniach uważa za zajęcia stałe: dla dzieci trafiają do zakładki Zajęcia, dla dorosłych są pomijane, wydarzenia jednorazowe i koncerty idą na listę wydarzeń.",
+   "urls": [
+    "https://mok.zory.pl/wydarzenia-harmonogram.html"
+   ],
+   "notes": "Kalendarz ma ok. 1500 wpisów (głównie zajęcia stałe). Parser napisany na podstawie widoku strony, nie surowego HTML, więc pierwszy przebieg na GitHubie jest prawdziwym testem (liczba w stopce przy „Miejski Ośrodek Kultury w Żorach”). Miejsce wydarzenia jest tylko na podstronie, więc na razie jest podany sam MOK.",
+   "watch": [
+    {
+     "url": "https://mok.zory.pl/wydarzenia-harmonogram.html",
+     "why": "układ tabeli harmonogramu"
+    }
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "zory_miasto",
+   "name": "Kalendarz miasta Żory (zory.pl)",
+   "section": "wydarzenia",
+   "status": "do_zrobienia",
+   "how": "Ten sam plik JSON co rybnik.eu (https://www.zory.pl/json), ale w grudniu 2026 zawierał głównie miesięczne zestawienia („Grudzień pełen atrakcji…”), a nie pojedyncze wydarzenia.",
+   "urls": [
+    "https://www.zory.pl/czas-wolny/kalendarz-wydarzen"
+   ],
+   "notes": "Warto podpiąć do dużych imprez (jarmarki, Przystanek Żory, Twinpigs), gdy parser MOK będzie działał.",
+   "watch": [],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "muzeum_zory",
+   "name": "Muzeum Miejskie w Żorach",
+   "section": "wydarzenia",
+   "status": "do_zrobienia",
+   "how": "Strona muzeum publikuje miesięczny folder „MuzeoINFO” w PDF i zajęcia dla przedszkoli i szkół w plikach .docx.",
+   "urls": [
+    "https://muzeum.zory.pl/"
+   ],
+   "notes": "Do sprawdzenia, czy jest lista wydarzeń w HTML.",
+   "watch": [],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "mosir_zory",
+   "name": "MOSiR Żory",
+   "section": "wydarzenia",
+   "status": "do_zrobienia",
+   "how": "Miesięczny harmonogram wydarzeń sportowych („MOSiR – harmonogram wydarzeń”) pojawia się w kalendarzu miasta Żory.",
+   "urls": [
+    "https://www.zory.pl/czas-wolny/kalendarz-wydarzen"
+   ],
+   "notes": "Do sprawdzenia: basen, lodowisko, zajęcia dla dzieci.",
+   "watch": [],
+   "checked": "2026-12-31"
   }
  ]
 }
