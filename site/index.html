@@ -29,7 +29,7 @@
       <button type="button" data-tab="courses" id="tab-courses" hidden>Zajęcia</button>
       <button type="button" data-tab="camps" id="tab-camps" hidden>Półkolonie</button>
       <button type="button" data-tab="birthdays" id="tab-birthdays" hidden>Urodzinki</button>
-      <button type="button" data-tab="favs" id="tab-favs" class="star" aria-label="Preferowane" title="Preferowane"><span aria-hidden="true">★</span><span id="fav-count" class="badge" hidden></span></button>
+      <button type="button" data-tab="favs" id="tab-favs" class="star" aria-label="Preferowane" title="Preferowane"><span aria-hidden="true">★</span></button>
     </nav>
 
     <div class="controls" id="ev-controls" role="search">
@@ -124,14 +124,12 @@
 
     <div class="controls" id="fv-controls" role="search" hidden>
       <p class="lbl fvh">Preferowane</p>
-      <form id="fv-form" class="row">
-        <label class="field grow">
-          <span class="sr">Dodaj do preferowanych</span>
-          <input id="fv-q" type="text" placeholder="Dodaj: np. przesypywanki bazalab" autocomplete="off" maxlength="80">
-        </label>
-        <button type="submit" class="toggle">Dodaj</button>
-      </form>
-      <div class="chips" id="fv-chips" role="group" aria-label="Obserwowane" hidden></div>
+      <div class="chips" id="fv-who" role="group" aria-label="Pokaż plan dla"></div>
+      <div class="row weeknav" id="fv-nav">
+        <button type="button" id="fv-prev" class="toggle quiet" aria-label="Poprzedni tydzień">‹</button>
+        <p id="fv-week-label" class="weeklbl" aria-live="polite"></p>
+        <button type="button" id="fv-next" class="toggle quiet" aria-label="Następny tydzień">›</button>
+      </div>
     </div>
 
     <div class="controls" id="ur-controls" role="search" hidden>
@@ -212,6 +210,7 @@
       <p id="fv-empty-1"></p>
       <p id="fv-empty-2" class="muted"></p>
     </div>
+    <div id="fv-extra"></div>
   </main>
 
   <main id="urodziny" hidden>

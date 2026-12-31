@@ -229,7 +229,6 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
 .day.fold { cursor: pointer; }
 .day.fold:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }
 .more-days { padding: 1rem; background: var(--paper); }
-.badge { margin-left: .35rem; background: var(--accent); color: var(--ink); border-radius: 999px; font: 700 .8rem/1 var(--body); padding: .15rem .45rem; vertical-align: .15rem; }
 .fav { color: var(--link); font-size: 1rem; line-height: 1; }
 #fv-form { display: flex; gap: .5rem; align-items: stretch; }
 #fv-form .toggle { flex: none; }
@@ -238,7 +237,6 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
 .unk > .meta { margin: 0; padding: 0 .85rem .6rem; }
 .unk h3.sub { margin: 0; padding: .6rem 1rem .25rem; font: 700 1.1rem/1.2 var(--board); background: var(--paper); border-bottom: 1px solid var(--ink); }
 .tabs button.star { font-size: 1.3rem; padding-left: .7rem; padding-right: .7rem; }
-.badge { font-size: .75rem; margin-left: .25rem; }
 .fvh { margin: 0 0 .3rem; font: 700 1.1rem/1.2 var(--board); color: #fff; }
 @media (max-width: 26rem) {
   .tabs { padding-left: .25rem; padding-right: .25rem; gap: 0; }
@@ -251,3 +249,39 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
   .tabs button.star { padding-left: .45rem; padding-right: .45rem; }
 }
 .nodays { margin: 0; padding: .6rem 1rem; background: var(--sheet); border-bottom: 1px solid var(--rule); }
+
+/* Preferowane: plan tygodnia */
+.weeknav { display: flex; align-items: center; gap: .5rem; flex-wrap: nowrap; }
+.weeknav .toggle { flex: none; min-width: 2.6rem; font-size: 1.3rem; line-height: 1; }
+.weeknav .toggle:disabled { opacity: .35; cursor: default; }
+.weeklbl { flex: 1; margin: 0; text-align: center; color: #fff; font-weight: 600; }
+.wrapchips { flex-wrap: wrap; overflow: visible; margin-top: .5rem; }
+.day.free { color: var(--muted); }
+.pl { background: var(--sheet); border-bottom: 1px solid var(--rule); border-left: 6px solid var(--pc, var(--rule)); display: grid; grid-template-columns: 4.1rem 1fr; gap: .25rem .75rem; padding: .7rem 1rem; }
+.pl.sugg { background: transparent; border-left-style: dashed; }
+.pl a.title { color: var(--ink); }
+.who { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .5rem; }
+.pchip { border: 1.5px solid var(--pc); background: transparent; color: var(--ink); border-radius: 999px; padding: .2rem .8rem; min-height: 2.1rem; font: 600 .9375rem var(--body); cursor: pointer; }
+.pchip[aria-pressed="true"] { background: var(--pc); color: #fff; }
+.pchip:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.planbox { margin: .8rem 0 .2rem; padding: .6rem .7rem .7rem; border: 1.5px solid var(--rule); border-radius: var(--radius); }
+.planbox > .meta { margin: 0 0 .2rem; }
+.slotline { margin-top: .55rem; }
+.slotline .slotname { margin: 0; font-weight: 600; }
+.slotline .slotname .meta { font-weight: 400; }
+.nextsugg { padding: 1rem; background: var(--paper); }
+.nextsugg .meta { margin: 0 0 .6rem; }
+.fvbox { margin: .8rem 1rem 0; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--radius); }
+.fvbox > summary { cursor: pointer; font-weight: 600; padding: .65rem .85rem; }
+.fvbox > summary:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.fvbox > .meta, .fvbox > form, .fvbox > div { margin-left: .85rem; margin-right: .85rem; }
+.fvbox > :last-child { margin-bottom: .85rem; }
+.fvbox .field { background: #fff; }
+.ownform { display: grid; gap: .6rem; }
+.ownfield { display: grid; gap: .2rem; font-weight: 600; }
+.ownfield input[type="text"], .ownfield input[type="date"], .ownfield input[type="time"], .namesbox input { font: inherit; padding: .5rem .6rem; border: 1.5px solid var(--ink); border-radius: var(--radius); background: #fff; color: var(--ink); width: 100%; box-sizing: border-box; }
+.ownfield.inline { display: flex; gap: .4rem; align-items: center; font-weight: 400; }
+.namesbox { display: grid; gap: .5rem; }
+.fvnote { padding: 1rem; }
+.pl .time .end { display: block; font: 500 .875rem/1.2 var(--body); color: var(--muted); margin-top: .15rem; }
+.slotline .slotname .meta { display: block; }

@@ -171,6 +171,7 @@ window.Zajecia = (() => {
     const others = day == null ? [] : [...new Set(c.schedule.map((x) => x.day))].filter((d) => d !== day && (!state.days.size || state.days.has(d))).sort();
     const cat = mainCat(c);
     const tags = el("div", { class: "tags" },
+      Preferowane.mark("c", c.id),
       el("span", { class: "cat" }, el("i", { class: "dot", "aria-hidden": "true" }), cat),
       day == null && c.schedule_text ? el("span", { class: "tag" }, c.schedule_text) : null,
       others.length ? el("span", { class: "tag" }, `też: ${others.map((d) => DAY_SHORT[d]).join(", ")}`) : null,
@@ -223,6 +224,7 @@ window.Zajecia = (() => {
       c.description ? el("p", {}, c.description) : null,
       facts.length ? el("dl", { class: "facts" }, facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])) : null,
       c.note ? el("p", { class: "meta" }, c.note) : null,
+      Preferowane.coursePlanner(c),
       el("div", { class: "actions" },
         signup && signup !== page ? el("a", { class: "btn", href: signup, target: "_blank", rel: "noopener" }, "Zapisy") : null,
         page ? el("a", { class: signup && signup !== page ? "btn alt" : "btn", href: page, target: "_blank", rel: "noopener" }, "Strona zajęć") : null,
@@ -446,5 +448,5 @@ window.Zajecia = (() => {
     state.cats.clear();
   }
 
-  return { init, render, read, write, reset };
+  return { init, render, read, write, reset, byId: (id) => COURSES.find((c) => c.id === id) || null };
 })();
