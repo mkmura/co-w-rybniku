@@ -94,6 +94,9 @@ window.Zajecia = (() => {
   let DATA = { courses: [], sources: [] };
   let COURSES = [];
   let built = false;
+  let flipped = new Set(); // dni, które użytkownik przełączył względem ustawienia domyślnego
+  let unkOpen = false;
+  let lastSig = "";
 
   const { safeUrl, dmy, isCamp } = Shared;
   const pluralCourses = (n) => Shared.plural(n, "zajęcie", "zajęcia", "zajęć");
@@ -179,7 +182,7 @@ window.Zajecia = (() => {
     );
     const row = el("article", { class: "co", "data-open": "false", style: `--cat:${catColor(cat)}` });
     const head = el("button", { type: "button", "aria-expanded": "false" },
-      el("span", { class: "age" + (c.age_label ? "" : " none") }, c.age_label || "wiek nie podany"),
+      el("span", { class: "age" + (c.age_label ? "" : " none") }, c.age_label || "brak wieku"),
       el("span", {},
         el("span", { class: "title", style: "display:block" }, c.title),
         place ? el("span", { class: "meta", style: "display:block" }, place) : null,
@@ -264,18 +267,44 @@ window.Zajecia = (() => {
     if (multi) text += " Zajęcia na kilka dni stoją pod każdym z nich.";
     $("co-count").textContent = text;
 
-    const { days, none } = byDay([...res.yes, ...res.unknown]);
+    // Bez filtrów lista ma kilkaset zajęć, więc dni są zwinięte; po wybraniu dni, rodzaju albo szukania rozwijamy je same.
+    const sig = JSON.stringify([state.days && [...state.days], state.cats && [...state.cats], state.q, state.ms, state.city, state.price, state.adults, a]);
+    if (sig !== lastSig) { lastSig = sig; flipped = new Set(); }
+    const narrowed = state.days.size > 0 || state.cats.size > 0 || !!state.q || state.ms || a != null || limit != null;
+    const isOpen = (key) => narrowed !== flipped.has(key);
+    const toggle = (key) => { flipped.has(key) ? flipped.delete(key) : flipped.add(key); render(); };
     const now = todayIdx();
-    days.forEach((rows, d) => {
+
+    // Gdy podano wiek dziecka, zajęcia bez podanego wieku idą do osobnej, zwiniętej grupy na końcu.
+    const separate = a != null && res.unknown.length > 0;
+    const main = byDay(separate ? res.yes : [...res.yes, ...res.unknown]);
+    main.days.forEach((rows, d) => {
       if (!rows.length) return;
-      root.append(el("h2", { class: "day" + (d === now ? " now" : "") },
-        DAY_FULL[d].charAt(0).toUpperCase() + DAY_FULL[d].slice(1),
-        el("small", {}, `${d === now ? "dziś, " : ""}${rows.length} ${pluralCourses(rows.length)}`)));
-      rows.forEach((c) => root.append(courseRow(c, d)));
+      const open = isOpen(d);
+      root.append(foldHeader(DAY_FULL[d].charAt(0).toUpperCase() + DAY_FULL[d].slice(1), `${d === now ? "dziś, " : ""}${rows.length} ${pluralCourses(rows.length)}`, open, () => toggle(d), d === now ? " now" : ""));
+      if (open) rows.forEach((c) => root.append(courseRow(c, d)));
     });
-    if (none.length) {
-      root.append(el("h2", { class: "day" }, "Dzień nie podany", el("small", {}, "organizator nie podał dnia")));
-      none.forEach((c) => root.append(courseRow(c, null)));
+    if (main.none.length) {
+      const open = isOpen("none");
+      root.append(foldHeader("Dzień nie podany", `${main.none.length} ${pluralCourses(main.none.length)}`, open, () => toggle("none")));
+      if (open) main.none.forEach((c) => root.append(courseRow(c, null)));
+    }
+    if (separate) {
+      const rest = byDay(res.unknown);
+      const box = el("details", { class: "unk" }, el("summary", {}, `Bez podanego wieku lub ceny (${res.unknown.length})`),
+        el("p", { class: "meta" }, "Organizator nie podał, dla kogo są te zajęcia. Zapytaj go, zanim się zapiszesz."));
+      if (unkOpen) box.open = true;
+      box.addEventListener("toggle", () => { unkOpen = box.open; });
+      rest.days.forEach((rows, d) => {
+        if (!rows.length) return;
+        box.append(el("h3", { class: "sub" }, DAY_FULL[d].charAt(0).toUpperCase() + DAY_FULL[d].slice(1)));
+        rows.forEach((c) => box.append(courseRow(c, d)));
+      });
+      if (rest.none.length) {
+        box.append(el("h3", { class: "sub" }, "Dzień nie podany"));
+        rest.none.forEach((c) => box.append(courseRow(c, null)));
+      }
+      root.append(box);
     }
   }
 

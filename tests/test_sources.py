@@ -646,3 +646,9 @@ def test_http_get_json_explains_a_non_json_answer():
         http.PAUSE = old_pause
         server.shutdown()
     assert "nie jest JSON-em" in str(err.value) and "HTTP 200" in str(err.value) and "Just a moment" in str(err.value)
+
+
+def test_clean_drops_the_replacement_character_left_by_broken_emoji():
+    from scraper.textutil import clean
+
+    assert clean("dołącz do naszej rodziny! \ufffd Rybnicka Akademia") == "dołącz do naszej rodziny! Rybnicka Akademia"

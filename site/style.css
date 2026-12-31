@@ -224,3 +224,29 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
 .mslist a { font-weight: 600; color: var(--link); overflow-wrap: anywhere; }
 .mspl .meta a { color: var(--link); }
 @media (min-width: 40rem) { .mspl { margin-left: 1.25rem; margin-right: 1.25rem; } }
+
+/* Zwijane dni, kolejne dni na życzenie, zakładka „Preferowane” */
+.day.fold { cursor: pointer; }
+.day.fold:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }
+.more-days { padding: 1rem; background: var(--paper); }
+.badge { margin-left: .35rem; background: var(--accent); color: var(--ink); border-radius: 999px; font: 700 .8rem/1 var(--body); padding: .15rem .45rem; vertical-align: .15rem; }
+.fav { color: var(--link); font-size: 1rem; line-height: 1; }
+#fv-form { display: flex; gap: .5rem; align-items: stretch; }
+#fv-form .toggle { flex: none; }
+.unk { margin-top: 1.1rem; }
+.unk > summary { cursor: pointer; font-weight: 600; padding: .65rem .85rem; }
+.unk > .meta { margin: 0; padding: 0 .85rem .6rem; }
+.unk h3.sub { margin: 0; padding: .6rem 1rem .25rem; font: 700 1.1rem/1.2 var(--board); background: var(--paper); border-bottom: 1px solid var(--ink); }
+.tabs button.star { font-size: 1.3rem; padding-left: .7rem; padding-right: .7rem; }
+.badge { font-size: .75rem; margin-left: .25rem; }
+.fvh { margin: 0 0 .3rem; font: 700 1.1rem/1.2 var(--board); color: #fff; }
+@media (max-width: 26rem) {
+  .tabs { padding-left: .25rem; padding-right: .25rem; gap: 0; }
+  .tabs button { font-size: 1.05rem; padding-left: .45rem; padding-right: .45rem; }
+  .tabs button.star { font-size: 1.2rem; padding-left: .5rem; padding-right: .5rem; }
+}
+#fv-chips { flex-wrap: wrap; overflow: visible; }
+@media (max-width: 23rem) {
+  .tabs button { font-size: 1rem; padding-left: .35rem; padding-right: .35rem; }
+  .tabs button.star { padding-left: .45rem; padding-right: .45rem; }
+}

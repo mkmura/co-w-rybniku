@@ -7,7 +7,9 @@ const MONTHS_GEN = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca"
 const RANGES = [["today", "Dziś"], ["weekend", "Weekend"], ["week", "7 dni"], ["all", "Wszystko"]];
 
 const $ = (id) => document.getElementById(id);
-const state = { tab: "events", range: "all", free: false, q: "", city: "all", district: "all", cats: new Set(), view: "list", day: null, month: null };
+const state = { tab: "events", range: "all", free: false, q: "", city: "all", district: "all", cats: new Set(), view: "list", day: null, month: null, pages: 1, ongoingOpen: false };
+const DAY_PAGE = 7; // tyle dni z wydarzeniami pokazujemy naraz, resztę na życzenie
+let lastSig = "";
 let DATA = { events: [], sources: [] };
 let EVENTS = [];
 let TODAY = warsawToday();
@@ -97,6 +99,9 @@ function renderList() {
   $("empty").hidden = events.length > 0;
   const [from] = rangeBounds();
 
+  const sig = JSON.stringify([state.range, state.free, state.q, state.city, state.district, [...state.cats], state.day]);
+  if (sig !== lastSig) { lastSig = sig; state.pages = 1; } // nowy filtr zaczyna od pierwszych dni
+
   const ongoing = events.filter((ev) => span(ev)[0] < from);
   const groups = new Map();
   for (const ev of events) {
@@ -106,21 +111,41 @@ function renderList() {
     groups.get(s).push(ev);
   }
   if (ongoing.length) {
-    root.append(el("h2", { class: "day" }, "Trwa w tym czasie", el("small", {}, `${ongoing.length}`)));
-    ongoing.forEach((ev) => root.append(eventRow(ev)));
+    // wystawy i inne długie wydarzenia: zwinięte, bo inaczej zajmują pierwszy ekran
+    root.append(foldHeader("Trwa w tym czasie", String(ongoing.length), state.ongoingOpen, () => { state.ongoingOpen = !state.ongoingOpen; renderList(); }));
+    if (state.ongoingOpen) ongoing.forEach((ev) => root.append(eventRow(ev)));
   }
-  for (const key of [...groups.keys()].sort()) {
+  const keys = [...groups.keys()].sort();
+  const shown = state.day ? keys : keys.slice(0, state.pages * DAY_PAGE);
+  for (const key of shown) {
     const rel = key === TODAY ? "Dziś" : key === addDays(TODAY, 1) ? "Jutro" : "";
     root.append(el("h2", { class: "day" + (key === TODAY ? " now" : "") }, dayTitle(key), el("small", {}, rel)));
     groups.get(key).forEach((ev) => root.append(eventRow(ev)));
   }
+  if (shown.length < keys.length) {
+    const rest = keys.slice(shown.length).reduce((n, k) => n + groups.get(k).length, 0);
+    root.append(el("div", { class: "more-days" },
+      el("button", { type: "button", class: "btn", onclick: () => { state.pages++; renderList(); } },
+        `Pokaż kolejne dni (jeszcze ${rest} ${Shared.plural(rest, "wydarzenie", "wydarzenia", "wydarzeń")})`)));
+  }
+}
+
+/** Nagłówek dnia, który zwija i rozwija listę pod sobą (klawiatura: Enter i spacja). */
+function foldHeader(title, label, open, onToggle, extra = "") {
+  return el("h2", {
+    class: "day fold" + extra, role: "button", tabindex: "0", "aria-expanded": String(open),
+    onclick: onToggle,
+    onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onToggle(); } },
+  }, title, el("small", {}, `${label} ${open ? "▾" : "▸"}`));
 }
 
 function eventRow(ev) {
   const [s, e] = span(ev);
   const time = ev.has_time ? ev.start.slice(11, 16) : "";
   const place = [ev.venue, ev.district && !(ev.venue || "").includes(ev.district) ? ev.district : null].filter(Boolean).join(", ");
+  const favMark = el("span", { class: "fav", title: "Obserwujesz takie wydarzenia", hidden: !Preferowane.isFollowed(ev) }, "★");
   const tags = el("div", { class: "tags" },
+    favMark,
     ev.free === true ? el("span", { class: "plate" }, "za darmo") : null,
     e > s ? el("span", { class: "until" }, `do ${longDate(e)}`) : null,
     ev.city !== "Rybnik" ? el("span", { class: "tag" }, ev.city) : null,
@@ -139,13 +164,13 @@ function eventRow(ev) {
     const open = row.dataset.open !== "true";
     row.dataset.open = String(open);
     head.setAttribute("aria-expanded", String(open));
-    if (open && !more.childElementCount) fillMore(more, ev);
+    if (open && !more.childElementCount) fillMore(more, ev, favMark);
   });
   row.append(head, more);
   return row;
 }
 
-function fillMore(box, ev) {
+function fillMore(box, ev, favMark) {
   const src = ev.sources.map((x) => labels[x.key] || x.key);
   const price = ev.free === false && ev.price ? `Cena: ${ev.price}. ` : "";
   const parts = [
@@ -155,10 +180,25 @@ function fillMore(box, ev) {
       ev.url ? el("a", { class: "btn alt", href: ev.url, target: "_blank", rel: "noopener" }, "Strona wydarzenia") : null,
       ev.ticket_url ? el("a", { class: "btn", href: ev.ticket_url, target: "_blank", rel: "noopener" }, "Bilety") : null,
       calendarMenu(ev),
+      followButton(ev, favMark),
     ),
     el("p", { class: "meta" }, `Źródło: ${src.join(", ")}`),
   ];
   box.append(...parts.filter(Boolean));  // append(null) dopisałoby tekst „null”
+}
+
+/** „Obserwuj takie wydarzenia”: zapamiętuje tytuł, więc kolejne terminy trafią do zakładki „Preferowane” same. */
+function followButton(ev, favMark) {
+  const label = (on) => (on ? "★ Obserwujesz takie wydarzenia" : "☆ Obserwuj takie wydarzenia");
+  const btn = el("button", { type: "button", class: "btn alt", "aria-pressed": String(Preferowane.isFollowed(ev)) }, label(Preferowane.isFollowed(ev)));
+  btn.addEventListener("click", () => {
+    const on = Preferowane.toggle(ev);
+    btn.setAttribute("aria-pressed", String(on));
+    btn.textContent = label(on);
+    if (favMark) favMark.hidden = !on;
+    Preferowane.updateBadge();
+  });
+  return btn;
 }
 
 // --- Kalendarz: Google i .ics ------------------------------------------------------------------
@@ -340,6 +380,10 @@ function writeHash() {
     history.replaceState(null, "", "#" + p);
     return;
   }
+  if (state.tab === "favs") {
+    history.replaceState(null, "", "#tab=preferowane");
+    return;
+  }
   if (state.range !== "all") p.set("zakres", state.range);
   if (state.free) p.set("darmo", "1");
   if (state.q) p.set("q", state.q);
@@ -354,7 +398,7 @@ function writeHash() {
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   const tab = p.get("tab");
-  state.tab = tab === "zajecia" && HAS_COURSES ? "courses" : tab === "polkolonie" && HAS_CAMPS ? "camps" : tab === "urodzinki" && HAS_BDAYS ? "birthdays" : "events";
+  state.tab = tab === "zajecia" && HAS_COURSES ? "courses" : tab === "polkolonie" && HAS_CAMPS ? "camps" : tab === "urodzinki" && HAS_BDAYS ? "birthdays" : tab === "preferowane" ? "favs" : "events";
   Shared.readAge(p); // wiek dziecka jest wspólny, resztę filtrów czyta tylko aktywna zakładka
   if (state.tab === "courses") Zajecia.read(p);
   if (state.tab === "camps") Polkolonie.read(p);
@@ -372,13 +416,19 @@ function readHash() {
 
 function syncTabs() {
   // każda zakładka ma swój pasek filtrów i swój obszar listy
-  const panels = { events: ["ev-controls", "lista"], courses: ["co-controls", "zajecia"], camps: ["pk-controls", "polkolonie"], birthdays: ["ur-controls", "urodziny"] };
+  const panels = { events: ["ev-controls", "lista"], courses: ["co-controls", "zajecia"], camps: ["pk-controls", "polkolonie"], birthdays: ["ur-controls", "urodziny"], favs: ["fv-controls", "preferowane"] };
   Object.entries(panels).forEach(([tab, ids]) => ids.forEach((id) => { $(id).hidden = tab !== state.tab; }));
   document.querySelectorAll("[data-tab]").forEach((b) => b.dataset.tab === state.tab ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
 }
 
 function render() {
   syncTabs();
+  Preferowane.updateBadge();
+  if (state.tab === "favs") {
+    Preferowane.render();
+    writeHash();
+    return;
+  }
   const tabModule = { courses: Zajecia, camps: Polkolonie, birthdays: Urodziny }[state.tab];
   if (tabModule) {
     tabModule.render();
