@@ -4819,47 +4819,6 @@
  {
   "title": "ZAJĘCIA TANECZNO - RUCHOWE",
   "source": "strefa_zajec",
-  "url": "https://www.strefazajec.pl/course/view/id/93580",
-  "provider": "Miejski Ośrodek Kultury w Pszowie",
-  "city": "Pszów",
-  "venue": "MOK Pszów",
-  "address": null,
-  "district": null,
-  "categories": [
-   "Taniec"
-  ],
-  "age_min": 48,
-  "age_max": 60,
-  "age_label": "4–5 lat",
-  "schedule": [
-   {
-    "day": 1,
-    "start": "17:00",
-    "end": null,
-    "note": "17:45"
-   }
-  ],
-  "schedule_text": null,
-  "price": "100 zł miesięcznie (4 zajęcia, raz w tygodniu) Termin: każdy wtorek, godz. 17:00–17:45",
-  "free": false,
-  "starts": "2026-09-01",
-  "ends": "2027-06-30",
-  "kind": "zajęcia",
-  "turns": [],
-  "description": "MaLi Akademia Ruchu i Zabawy",
-  "instructor": "Liwia Łękawska",
-  "spots_left": 1,
-  "signup_url": "https://www.strefazajec.pl/course/go/course_id/93580",
-  "note": null,
-  "manual": false,
-  "multisport": null,
-  "id": "aaf3807cad46",
-  "price_min": 100.0,
-  "price_unit": "miesiąc"
- },
- {
-  "title": "ZAJĘCIA TANECZNO - RUCHOWE",
-  "source": "strefa_zajec",
   "url": "https://www.strefazajec.pl/course/view/id/93566",
   "provider": "Miejski Ośrodek Kultury w Pszowie",
   "city": "Pszów",
@@ -4891,6 +4850,47 @@
   "instructor": "Liwia Łękawska",
   "spots_left": 1,
   "signup_url": "https://www.strefazajec.pl/course/go/course_id/93566",
+  "note": null,
+  "manual": false,
+  "multisport": null,
+  "id": "aaf3807cad46",
+  "price_min": 100.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "ZAJĘCIA TANECZNO - RUCHOWE",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/93580",
+  "provider": "Miejski Ośrodek Kultury w Pszowie",
+  "city": "Pszów",
+  "venue": "MOK Pszów",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 48,
+  "age_max": 60,
+  "age_label": "4–5 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "17:00",
+    "end": null,
+    "note": "17:45"
+   }
+  ],
+  "schedule_text": null,
+  "price": "100 zł miesięcznie (4 zajęcia, raz w tygodniu) Termin: każdy wtorek, godz. 17:00–17:45",
+  "free": false,
+  "starts": "2026-09-01",
+  "ends": "2027-06-30",
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "MaLi Akademia Ruchu i Zabawy",
+  "instructor": "Liwia Łękawska",
+  "spots_left": 1,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/93580",
   "note": null,
   "manual": false,
   "multisport": null,
@@ -5206,47 +5206,6 @@
  {
   "title": "RYSUNEK I MALARSTWO",
   "source": "strefa_zajec",
-  "url": "https://www.strefazajec.pl/course/view/id/94065",
-  "provider": "Miejski Ośrodek Kultury w Pszowie",
-  "city": "Pszów",
-  "venue": "MOK Pszów",
-  "address": null,
-  "district": null,
-  "categories": [
-   "Sztuka i rękodzieło"
-  ],
-  "age_min": 96,
-  "age_max": 108,
-  "age_label": "8–9 lat",
-  "schedule": [
-   {
-    "day": 1,
-    "start": "15:30",
-    "end": "16:30",
-    "note": "Czas trwania: 60 minut Częstotliwość: 1 raz w tygodniu, 4 zajęcia w miesiącu Sta"
-   }
-  ],
-  "schedule_text": null,
-  "price": "140 zł / miesiąc (4 zajęcia w miesiącu)",
-  "free": false,
-  "starts": "2026-10-06",
-  "ends": "2027-06-30",
-  "kind": "zajęcia",
-  "turns": [],
-  "description": "",
-  "instructor": "Joanna Pawełek",
-  "spots_left": 7,
-  "signup_url": "https://www.strefazajec.pl/course/go/course_id/94065",
-  "note": null,
-  "manual": false,
-  "multisport": null,
-  "id": "844a02efbf97",
-  "price_min": 140.0,
-  "price_unit": "miesiąc"
- },
- {
-  "title": "RYSUNEK I MALARSTWO",
-  "source": "strefa_zajec",
   "url": "https://www.strefazajec.pl/course/view/id/94043",
   "provider": "Miejski Ośrodek Kultury w Pszowie",
   "city": "Pszów",
@@ -5278,6 +5237,47 @@
   "instructor": "Joanna Pawełek",
   "spots_left": 6,
   "signup_url": "https://www.strefazajec.pl/course/go/course_id/94043",
+  "note": null,
+  "manual": false,
+  "multisport": null,
+  "id": "844a02efbf97",
+  "price_min": 140.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "RYSUNEK I MALARSTWO",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/94065",
+  "provider": "Miejski Ośrodek Kultury w Pszowie",
+  "city": "Pszów",
+  "venue": "MOK Pszów",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 96,
+  "age_max": 108,
+  "age_label": "8–9 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "15:30",
+    "end": "16:30",
+    "note": "Czas trwania: 60 minut Częstotliwość: 1 raz w tygodniu, 4 zajęcia w miesiącu Sta"
+   }
+  ],
+  "schedule_text": null,
+  "price": "140 zł / miesiąc (4 zajęcia w miesiącu)",
+  "free": false,
+  "starts": "2026-10-06",
+  "ends": "2027-06-30",
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": "Joanna Pawełek",
+  "spots_left": 7,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/94065",
   "note": null,
   "manual": false,
   "multisport": null,

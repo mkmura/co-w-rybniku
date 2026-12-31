@@ -14,8 +14,21 @@
   "age_min": 8,
   "age_max": 59,
   "age_label": "8 mies.–4 lata",
-  "schedule": [],
-  "schedule_text": "Terminy zmieniają się co miesiąc, patrz grafik na stronie",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "09:30",
+    "end": "10:30",
+    "note": "w styczniu 2027: 7.01"
+   },
+   {
+    "day": 5,
+    "start": "09:30",
+    "end": "10:30",
+    "note": "w styczniu 2027: 23.01"
+   }
+  ],
+  "schedule_text": "W styczniu 2027: czwartek 7.01 i sobota 23.01, 9:30–10:30. Terminy zmieniają się co miesiąc",
   "price": "od 60 zł",
   "free": null,
   "starts": null,
@@ -26,7 +39,7 @@
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://twojklubrodzica.pl/#grafik",
-  "note": "W grudniu zajęcia były w MOK Radlin. Sprawdź aktualny grafik u organizatora.",
+  "note": "Grafik na styczeń 2027 odczytany ze zdjęcia posta Klubu Rodzica 31.12.2026: zajęcia w MOK Radlin. Sprawdź aktualny grafik u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "c36a91448172",
@@ -87,13 +100,13 @@
     "day": 1,
     "start": "17:30",
     "end": "18:30",
-    "note": "wg grafiku na grudzień"
+    "note": "styczeń 2027: 12, 19 i 26.01"
    },
    {
     "day": 2,
     "start": "10:00",
     "end": "11:00",
-    "note": "wg grafiku na grudzień"
+    "note": "styczeń 2027: 13, 20 i 27.01"
    }
   ],
   "schedule_text": "Cykliczne zajęcia co tydzień, około godziny. Terminy zmieniają się co miesiąc",
@@ -107,7 +120,7 @@
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://twojklubrodzica.pl/#grafik",
-  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Grafik na styczeń 2027 odczytany ze zdjęcia posta Klubu Rodzica 31.12.2026: w dniach 5–6.01 i 21.01 jest urlop, bez zajęć. Terminy zmieniają się co miesiąc. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "88c83dc1d96d",
@@ -1110,31 +1123,43 @@
   "provider": "MOSiR Rybnik",
   "city": "Rybnik",
   "venue": "Pływalnia Yntka",
-  "address": null,
+  "address": "ul. Powstańców Śl. 40/42",
   "district": null,
   "categories": [
    "Ruch i sport"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 84,
+  "age_max": 167,
+  "age_label": "7–13 lat",
   "schedule": [],
-  "schedule_text": "Terminy turnusów, wiek i cena: na stronie MOSiR",
-  "price": null,
+  "schedule_text": "Codziennie 8:00–16:00",
+  "price": "600 zł (480 zł z Kartą Rybka)",
   "free": null,
   "starts": "2027-01-18",
-  "ends": "2027-01-31",
+  "ends": "2027-01-22",
   "kind": "półkolonie",
-  "turns": [],
-  "description": "Półkolonie MOSiR w czasie ferii zimowych. Zapisy ruszyły w grudniu 2026. Strona nie podaje jeszcze terminów turnusów, wieku ani ceny.",
+  "turns": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "18–22.01",
+    "age_min": null,
+    "age_max": null,
+    "age_label": null,
+    "price": null,
+    "note": null,
+    "price_min": null
+   }
+  ],
+  "description": "Półkolonie MOSiR na krytej pływalni Yntka w czasie ferii zimowych. Jeden turnus, dwie grupy po 15 osób (30 miejsc), o miejscu decyduje kolejność wpłat przy zapisach internetowych.",
   "instructor": null,
   "spots_left": null,
-  "signup_url": null,
-  "note": "Telefon do MOSiR 32 422 78 39. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "signup_url": "https://mosir.rybnik.pl/o-nas/wypoczynek-dzieci-1/polkolonie-2027",
+  "note": "Zapisy internetowe od 11.12.2026. Do 14.01.2027 trzeba dostarczyć kartę kwalifikacji uczestnika do Kompleksu Akwarium albo na pływalnię Yntka. Cena 480 zł dotyczy posiadaczy Karty Rybka. Telefon do MOSiR 32 422 78 39. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "077a543cec9b",
-  "price_min": null,
+  "price_min": 600.0,
   "price_unit": null
  },
  {
@@ -1144,31 +1169,43 @@
   "provider": "MOSiR Rybnik",
   "city": "Rybnik",
   "venue": "Centrum Rekreacji i Rehabilitacji Bushido",
-  "address": null,
+  "address": "ul. Floriańska 1",
   "district": "Maroko-Nowiny",
   "categories": [
    "Ruch i sport"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 84,
+  "age_max": 167,
+  "age_label": "7–13 lat",
   "schedule": [],
-  "schedule_text": "Terminy turnusów, wiek i cena: na stronie MOSiR",
-  "price": null,
+  "schedule_text": "Codziennie 8:00–16:00",
+  "price": "600 zł (480 zł z Kartą Rybka)",
   "free": null,
-  "starts": "2027-01-18",
-  "ends": "2027-01-31",
+  "starts": "2027-01-25",
+  "ends": "2027-01-29",
   "kind": "półkolonie",
-  "turns": [],
-  "description": "Półkolonie MOSiR w czasie ferii zimowych. Zapisy ruszyły w grudniu 2026. Strona nie podaje jeszcze terminów turnusów, wieku ani ceny.",
+  "turns": [
+   {
+    "start": "2027-01-25",
+    "end": "2027-01-29",
+    "label": "25–29.01",
+    "age_min": null,
+    "age_max": null,
+    "age_label": null,
+    "price": null,
+    "note": null,
+    "price_min": null
+   }
+  ],
+  "description": "Półkolonie MOSiR w Centrum Rekreacji i Rehabilitacji Bushido w czasie ferii zimowych. Jeden turnus, dwie grupy po 15 osób (30 miejsc), o miejscu decyduje kolejność wpłat przy zapisach internetowych.",
   "instructor": null,
   "spots_left": null,
-  "signup_url": null,
-  "note": "Telefon do MOSiR 32 422 78 39. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "signup_url": "https://mosir.rybnik.pl/o-nas/wypoczynek-dzieci-1/polkolonie-2027",
+  "note": "Zapisy internetowe od 11.12.2026. Do 14.01.2027 trzeba dostarczyć kartę kwalifikacji uczestnika do sekretariatu obiektu. Cena 480 zł dotyczy posiadaczy Karty Rybka. Telefon do MOSiR 32 422 78 39. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "1f65339ba5d9",
-  "price_min": null,
+  "price_min": 600.0,
   "price_unit": null
  },
  {
@@ -1769,9 +1806,9 @@
   "categories": [
    "Sztuka i rękodzieło"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 72,
+  "age_max": 191,
+  "age_label": "6–15 lat",
   "schedule": [
    {
     "day": 0,
@@ -1793,11 +1830,11 @@
   "ends": null,
   "kind": "zajęcia",
   "turns": [],
-  "description": "Kraina Wyobraźni. Plan nie podaje wieku grupy.",
+  "description": "Kraina Wyobraźni, dwie grupy wiekowe.",
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
-  "note": "Plan nie podaje wieku grupy, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Wiek z planu na rok 2025/2026 (Kogucik 6–9 lat i 9–15 lat), planu na ten rok bez wieku, więc zapytaj w sekretariacie, czy grupy się nie zmieniły. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "5a8b36c0cdec",
@@ -1816,9 +1853,9 @@
   "categories": [
    "Sztuka i rękodzieło"
   ],
-  "age_min": null,
+  "age_min": 48,
   "age_max": null,
-  "age_label": null,
+  "age_label": "od 4 lat",
   "schedule": [
    {
     "day": 1,
@@ -1840,11 +1877,11 @@
   "ends": null,
   "kind": "zajęcia",
   "turns": [],
-  "description": "Pracownia Abstrakcja. Plan nie podaje wieku grup.",
+  "description": "Pracownia Abstrakcja, grupa dla dzieci w wieku przedszkolnym.",
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
-  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Wiek ze strony Przygody (zakładka plastyka): dzieci w wieku przedszkolnym od 4 lat. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "6d52c6dff485",
@@ -1863,9 +1900,9 @@
   "categories": [
    "Sztuka i rękodzieło"
   ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
+  "age_min": 84,
+  "age_max": 227,
+  "age_label": "7–18 lat",
   "schedule": [
    {
     "day": 1,
@@ -1905,11 +1942,11 @@
   "ends": null,
   "kind": "zajęcia",
   "turns": [],
-  "description": "Pracownia Abstrakcja, pięć grup. Plan nie podaje wieku grup.",
+  "description": "Pracownia Abstrakcja, pięć grup dla dzieci w wieku szkolnym i młodzieży.",
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
-  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Wiek ze strony Przygody (zakładka plastyka): dzieci w wieku szkolnym od 7 do 18 lat. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "ca79178316d3",
@@ -1928,9 +1965,9 @@
   "categories": [
    "Sztuka i rękodzieło"
   ],
-  "age_min": null,
+  "age_min": 84,
   "age_max": null,
-  "age_label": null,
+  "age_label": "od 7 lat",
   "schedule": [
    {
     "day": 0,
@@ -1952,11 +1989,11 @@
   "ends": null,
   "kind": "zajęcia",
   "turns": [],
-  "description": "Pracownia Abstrakcja, dwie grupy w poniedziałek. Plan nie podaje wieku grup.",
+  "description": "Pracownia Abstrakcja, dwie grupy w poniedziałek.",
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
-  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Wiek z planu na rok 2025/2026 (Tkanina 7–9 lat i powyżej 10 lat), planu na ten rok bez wieku, więc zapytaj w sekretariacie, czy grupy się nie zmieniły. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "00bdb65f5493",
@@ -1975,9 +2012,9 @@
   "categories": [
    "Sztuka i rękodzieło"
   ],
-  "age_min": null,
+  "age_min": 108,
   "age_max": null,
-  "age_label": null,
+  "age_label": "od 9 lat",
   "schedule": [
    {
     "day": 0,
@@ -2017,11 +2054,11 @@
   "ends": null,
   "kind": "zajęcia",
   "turns": [],
-  "description": "Pracownia krawiecka, pięć grup. Plan nie podaje wieku grup.",
+  "description": "Pracownia krawiecka, pięć grup. Część grup jest od 12 lat (Niteczka 2).",
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
-  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Wiek ze strony Przygody (zakładka krawiectwo): Pętelka 2, Niteczka 1 i Niteczka 3 od 9 lat, Niteczka 2 od 12 lat. Pętelka 1 to grupa zamknięta bez podanego wieku. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "manual": true,
   "multisport": null,
   "id": "956e3687eff8",
@@ -3045,9 +3082,9 @@
   "categories": [
    "Ruch i sport"
   ],
-  "age_min": null,
+  "age_min": 60,
   "age_max": null,
-  "age_label": null,
+  "age_label": "od 5 lat",
   "schedule": [
    {
     "day": 0,
@@ -3147,7 +3184,7 @@
   "ends": null,
   "kind": "zajęcia",
   "turns": [],
-  "description": "Grupy dla dzieci i młodzieży po pierwszym roku treningów. Klub nie podaje wieku poszczególnych grup, o przydziale decyduje trener.",
+  "description": "Grupy dla dzieci i młodzieży po pierwszym roku treningów. Klub zapisuje dzieci od 5. roku życia, ale nie podaje wieku poszczególnych grup, o przydziale decyduje trener.",
   "instructor": null,
   "spots_left": null,
   "signup_url": "https://kejzateam.rybnik.pl/zapisy-i-platnosc",
