@@ -16,7 +16,7 @@ from datetime import date, datetime
 from bs4 import BeautifulSoup, Tag
 
 from .. import http
-from ..ages import parse_age
+from ..ages import Age, age_from_text, parse_age
 from ..model import Course
 from ..textutil import clean, detect_district, detect_free, norm
 from .base import CourseSource
@@ -209,6 +209,15 @@ def parse_price(blocks: list[Tag]) -> str | None:
     return None
 
 
+def _age_from_page(detail: dict) -> Age | None:
+    """Wiek, gdy pola „wiek od/do” są puste: „Wiek uczestników: 30+” albo zdanie w opisie zajęć."""
+    hint = clean(detail.get("age_hint"))
+    plus = re.fullmatch(r"(\d{1,2})\s*\+", hint)
+    if plus:
+        return parse_age(f"od {plus.group(1)} lat")
+    return age_from_text(detail.get("all_text"))
+
+
 def parse_detail(html: str) -> dict:
     soup = BeautifulSoup(html, "html.parser")
     facts: dict[str, str] = {}
@@ -240,6 +249,9 @@ def parse_detail(html: str) -> dict:
             intro.append(text)
 
     spots = facts.get("wolnych miejsc", "")
+    # Wiek bywa tylko w dalszej części opisu („grupa dla dzieci od 8 do 11 lat”) albo w polu „Wiek uczestników: 30+”;
+    # krótki opis na liście ucina to po 320 znakach, więc czytamy cały tekst opisu.
+    all_text = clean(" ".join(clean(b.get_text(" ")) for b in blocks))
     age_from, age_to = facts.get("wiek od"), facts.get("wiek do")
     return {
         "groups": groups,
@@ -249,6 +261,8 @@ def parse_detail(html: str) -> dict:
         "description": clean(" ".join(intro))[:320],
         "spots_left": int(spots) if spots.isdigit() else None,
         "age_text": f"od {age_from} do {age_to}" if age_from and age_to else None,
+        "age_hint": facts.get("wiek uczestników") or (re.search(r"wiek uczestnik\w*\s*:?\s*(\d{1,2}\s*\+)", soup.get_text(" "), re.I) or [None, None])[1],
+        "all_text": all_text,
     }
 
 
@@ -370,6 +384,8 @@ def build_courses(row: dict, detail: dict | None, company: Company, today: date)
         return []  # jednorazowy warsztat lub turnus, który już był
 
     age = parse_age(row["age_text"] or (detail or {}).get("age_text"), strict=True)
+    if age is None and detail:
+        age = _age_from_page(detail)
     city = row["city"] or company.city
     base = dict(
         source="strefa_zajec",

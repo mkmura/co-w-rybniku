@@ -537,3 +537,46 @@ def test_merge_keeps_a_course_confirmed_when_any_source_confirms_it():
     b = Course(title="Judo", source="strefa_zajec", url="u", provider="Klub")
     assert merge_courses([a, b], {"strefa_zajec": 50, "manual_courses": 30})[0]["unconfirmed"] is False
     assert merge_courses([a], {"manual_courses": 30})[0]["unconfirmed"] is True
+
+
+def test_age_rounds_years_and_months_like_a_parent_counts():
+    from scraper.ages import parse_age
+
+    # „3 lata i 5 miesięcy” to dla rodzica „od 4 lat”, górna granica „5 lat i 7 miesięcy” to „do 5 lat”
+    a = parse_age("od 3 lat i 5 miesięcy do 5 lat i 7 miesięcy", strict=True)
+    assert (a.min_m, a.max_m, a.label) == (48, 71, "4–5 lat")
+    b = parse_age("od 7 lat i 5 miesięcy do 11 lat i 7 miesięcy", strict=True)
+    assert (b.min_m, b.max_m, b.label) == (96, 143, "8–11 lat")
+    c = parse_age("od 11 lat i 5 miesięcy +", strict=True)
+    assert (c.min_m, c.max_m, c.label) == (144, None, "od 12 lat")
+    # maluchy zostają w miesiącach, tam liczy się każdy miesiąc
+    d = parse_age("od 1 roku i 3 miesięcy do 2 lat i 6 miesięcy", strict=True)
+    assert (d.min_m, d.max_m) == (15, 30)
+
+
+def test_age_from_polish_endings_and_school_grades():
+    from scraper.ages import age_from_text
+
+    a = age_from_text("wieku (od 18-tu do 90-ciu lat)")
+    assert (a.min_m, a.max_m) == (216, None)
+    assert age_from_text("w wieku od 7-miu do 12-tu lat").label == "7–12 lat"
+    g = age_from_text("Dzieciaki na 5! (klasy 2–4)")
+    assert (g.min_m, g.max_m, g.label) == (96, 143, "kl. 2–4 (8–11 lat)")
+    assert age_from_text("kl. I-III").label == "kl. 1–3 (7–10 lat)"
+    assert age_from_text("Sala 3, klasyczna gitara") is None
+    assert age_from_text("25-ciu lat doświadczenia w prowadzeniu zajęć") is None
+
+
+def test_strefa_age_from_late_description_and_plus_field():
+    from scraper.sources import strefa_zajec
+
+    html = """<html><body><dl><dt>Wiek uczestników</dt><dd>30+</dd></dl>
+    <h2>Opis</h2><p>Zamknięta grupa średnio zaawansowana.</p><p>Zajęcia 2 razy w tygodniu.</p>
+    <p>Prowadzi instruktor z wieloletnim stażem.</p><p>Grupa dla dzieci od 8 do 11 lat (roczniki 2019-2014).</p>
+    <h2>Inne</h2></body></html>"""
+    detail = strefa_zajec.parse_detail(html)
+    assert "od 8 do 11 lat" in detail["all_text"] and "od 8 do 11 lat" not in detail["description"]
+    page = strefa_zajec._age_from_page({**detail, "age_hint": None})
+    assert (page.min_m, page.max_m) == (96, 143)
+    plus = strefa_zajec._age_from_page({"age_hint": "30+", "all_text": ""})
+    assert (plus.min_m, plus.max_m, plus.label) == (360, None, "od 30 lat")

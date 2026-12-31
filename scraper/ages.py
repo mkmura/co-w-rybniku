@@ -14,11 +14,17 @@ ADULT_FROM = 18 * 12  # miesięcy
 NO_LIMIT_FROM = 90 * 12  # „do 99 lat” i podobne znaczą brak górnej granicy
 
 _UNIT = r"(?:lat\w*|letni\w*|latk\w*|rok\w*|miesi\w*|mies\b\.?|m-c\w*|m-cy)"
-_TOKEN = re.compile(rf"(?<![\d:.,])(\d{{1,3}})(?!\d)(?![:.,]\d)(?:\s*-?\s*({_UNIT}))?", re.I)
+_MONTHS_WORD = r"(?:miesi\w*|mies\b\.?|m-c\w*|m-cy)"
+# liczba z jednostką, opcjonalnie z dopiskiem „i 5 miesięcy” („3 lata i 5 miesięcy”): grupa 3 to te dodatkowe miesiące
+_TOKEN = re.compile(
+    rf"(?<![\d:.,])(\d{{1,3}})(?:-(?:tu|ciu|miu|ch))?(?!\d)(?![:.,]\d)(?:\s*-?\s*({_UNIT})(?:\s+(?:i\s+)?(\d{{1,2}})\s*{_MONTHS_WORD})?)?",
+    re.I,
+)
 _PRICE_OR_TIME = re.compile(r"\d{1,2}[:.]\d{2}|\d+(?:[ \u00a0]\d{3})*\s*(?:zł|pln)", re.I)
 _SEP_RANGE = re.compile(r"^\s*(?:-|/|–|—)\s*$")
 _SEP_DO = re.compile(r"^\s*do\s*$", re.I)
 _EXTRA_MONTHS = re.compile(r"^\s+i\s+(\d{1,2})\s*mies\w*", re.I)
+ROUND_FROM_YEARS = 3  # od tylu lat zaokrąglamy „3 lata i 5 miesięcy” do całych lat; maluchy zostają w miesiącach
 _ADULTS = re.compile(r"doros[łl]\w*|senior\w*", re.I)
 
 
@@ -105,6 +111,20 @@ def parse_age(text: str | None, *, strict: bool = False) -> Age | None:
         kinds.reverse()
         values = [int(m.group(1)) for m in chain]
         before = t[:chain[0].start()].rstrip().lower()
+        # „3 lata i 5 miesięcy” to dla rodzica „od 4 lat” (dolna granica w górę), a „do 5 lat i 7 miesięcy” to „do 5 lat”.
+        # Maluchy (poniżej 3 lat) zostają w miesiącach, bo tam liczy się każdy miesiąc.
+        full_year_hi: set[int] = set()
+        for i, tok in enumerate(chain):
+            extra_here = int(tok.group(3)) if tok.group(3) else 0
+            if not extra_here or kinds[i] != "y":
+                continue
+            is_lower = i == 0 and not (before.endswith("do") and len(chain) == 1)
+            if values[i] < ROUND_FROM_YEARS:
+                values[i], kinds[i] = values[i] * 12 + extra_here, "m"
+            elif is_lower:
+                values[i] += 1
+            else:
+                full_year_hi.add(i)
         after = t[chain[-1].end():]
         is_od = before.endswith("od")
         is_do = before.endswith("do") and len(chain) == 1
@@ -116,14 +136,15 @@ def parse_age(text: str | None, *, strict: bool = False) -> Age | None:
         lo = (values[0], kinds[0])
         hi = (values[-1], kinds[-1]) if len(chain) > 1 else None
 
-        def upper(value: int, kind: str) -> int:
+        def upper(value: int, kind: str, full_year: bool = False) -> int:
             months = _to_months(value, kind)
-            if kind == "y" and not strict and not extra_m:
+            if full_year or (kind == "y" and not strict and not extra_m):
                 return months + 11
             return months + extra_m
 
+        last = len(chain) - 1
         if is_do:
-            max_m = upper(*lo)
+            max_m = upper(*lo, full_year=0 in full_year_hi)
             return Age(None, None if max_m >= NO_LIMIT_FROM else max_m, _label(None, lo))
         if len(chain) == 1:
             if is_od or plus or life:
@@ -131,17 +152,44 @@ def parse_age(text: str | None, *, strict: bool = False) -> Age | None:
                 return Age(min_m, None, _label(lo, None))
             # pojedyncza liczba z jednostką: „dla 2 latków”, „6 lat”
             single = f"{lo[0]} {_year_word(lo[0])}" if lo[1] == "y" else f"{lo[0]} mies."
-            return Age(_to_months(*lo), upper(*lo), single)
+            return Age(_to_months(*lo), upper(*lo, full_year=0 in full_year_hi), single)
         if is_od and not strict and life:
             return Age(_to_months(*lo), None, _label(lo, None))
         min_m = _to_months(*lo)
-        max_m = upper(*hi)
+        max_m = upper(*hi, full_year=last in full_year_hi)
         if max_m >= NO_LIMIT_FROM:
             return Age(min_m, None, _label(lo, None))
         return Age(min_m, max_m, _label(lo, hi))
 
+    grades = parse_grades(text)
+    if grades:
+        return grades
     if _ADULTS.search(text):
         return Age(ADULT_FROM, None, "dorośli")
+    return None
+
+
+_ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8}
+_GRADE = re.compile(
+    r"\bkl(?:as\w*|\.)\s*(?P<a>(?-i:[IVX]{1,4})|\d{1,2})(?:\s*[-–—]\s*(?P<b>(?-i:[IVX]{1,4})|\d{1,2}))?(?![\d\w])", re.I
+)
+
+
+def _grade_number(token: str) -> int | None:
+    n = int(token) if token.isdigit() else _ROMAN.get(token.upper())
+    return n if n and 1 <= n <= 8 else None
+
+
+def parse_grades(text: str | None) -> Age | None:
+    """Wiek z klasy w szkole podstawowej („klasy 2–4”, „kl. I–III”): uczeń klasy N ma zwykle od N+6 do N+7 lat."""
+    for m in _GRADE.finditer(text or ""):
+        first = _grade_number(m.group("a"))
+        last = _grade_number(m.group("b")) if m.group("b") else first
+        if first is None or last is None or last < first:
+            continue
+        lo, hi = first + 6, last + 7
+        label = f"kl. {first}–{last}" if last != first else f"kl. {first}"
+        return Age(lo * 12, hi * 12 + 11, f"{label} ({lo}–{hi} lat)")
     return None
 
 
@@ -150,11 +198,11 @@ def matches(age_months: int, min_m: int | None, max_m: int | None) -> bool:
 
 
 _NOT_AGE = re.compile(
-    rf"(?:\bod\s+)?\d{{1,3}}\s*-?\s*{_UNIT}\s+(?:doświadcz\w*|na\s+rynku|istnieje\w*|tradycji|działa\w*|pracy|temu)"
+    rf"(?:\bod\s+)?\d{{1,3}}(?:-(?:tu|ciu|miu|ch))?\s*-?\s*{_UNIT}\s+(?:doświadcz\w*|na\s+rynku|istnieje\w*|tradycji|działa\w*|pracy|temu)"
     rf"|(?:działamy|istniejemy|jesteśmy)\s+(?:\w+\s+){{0,2}}od\s+\d{{1,3}}\s*{_UNIT}",
     re.I,
 )
-_NUM_WITH_UNIT = re.compile(rf"\d{{1,3}}\s*-?\s*{_UNIT}", re.I)
+_NUM_WITH_UNIT = re.compile(rf"\d{{1,3}}(?:-(?:tu|ciu|miu|ch))?\s*-?\s*{_UNIT}", re.I)
 
 
 def age_from_text(*texts: str | None) -> Age | None:
@@ -165,6 +213,9 @@ def age_from_text(*texts: str | None) -> Age | None:
     """
     text = " ".join(t for t in texts if t)
     text = _NOT_AGE.sub(" ", text)  # „10 lat doświadczenia”, „działamy od 5 lat” to nie wiek uczestników
+    grades = parse_grades(text)
+    if grades:
+        return grades
     if not _NUM_WITH_UNIT.search(re.sub(_PRICE_OR_TIME, " ", text)):
         return None
     age = parse_age(text, strict=False)
