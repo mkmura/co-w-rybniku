@@ -250,3 +250,4 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
   .tabs button { font-size: 1rem; padding-left: .35rem; padding-right: .35rem; }
   .tabs button.star { padding-left: .45rem; padding-right: .45rem; }
 }
+.nodays { margin: 0; padding: .6rem 1rem; background: var(--sheet); border-bottom: 1px solid var(--rule); }

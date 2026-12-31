@@ -139,6 +139,7 @@ def merge_courses(courses: list[Course], priorities: dict[str, int]) -> list[dic
             out["schedule"] = next((c.schedule for c in g[1:] if c.schedule), [])
         if any(c.multisport for c in g):
             out["multisport"] = True
+        out["unconfirmed"] = all(c.unconfirmed for c in g)  # wystarczy jedno źródło, które potwierdza zajęcia
         if not out["turns"]:  # terminy turnusów ze źródła dopisanego ręcznie uzupełniają pojedynczą datę z serwisu zapisów
             donor = next((c for c in g[1:] if c.turns), None)
             if donor:

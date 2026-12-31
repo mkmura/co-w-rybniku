@@ -172,6 +172,7 @@ def parse_manual_courses(rows: list[dict]) -> list[Course]:
             signup_url=row.get("signup_url"),
             note=row.get("note"),
             multisport=True if row.get("multisport") is True else None,
+            unconfirmed=row.get("unconfirmed") is True,
             manual=True,
         ))
     return out

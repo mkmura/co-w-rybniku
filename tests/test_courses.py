@@ -519,3 +519,21 @@ def test_ages_found_on_organizers_pages_are_filled_in_and_unknown_ones_stay_empt
     assert przygoda["Kogucik (plastyka)"].age_min == 72 and "2025/2026" in przygoda["Kogucik (plastyka)"].note  # wiek z planu poprzedniego roku jest opisany jako taki
     assert _manual("KS Kejza Team Rybnik")["Judo: grupy 1–6 (kontynuacja)"].age_min == 60
     assert _manual("Magma Fitness")["Aerial Kids (akrobatyka na chuście)"].age_min is None  # klub nie podaje wieku, nie zgadujemy
+
+
+def test_courses_missing_from_the_current_schedule_are_marked_unconfirmed():
+    rows = json.loads(manual_courses.PATH.read_text(encoding="utf-8"))
+    by_title = {c.title: c for c in manual_courses.parse_manual_courses(rows)}
+    assert by_title["Bungee Kids"].unconfirmed is True  # w grafiku z 21-25.12.2026 nie ma grupy dziecięcej
+    assert by_title["Kreatywne Rączki"].unconfirmed is True
+    assert by_title["Rytmika i taniec ludowy od 3 lat"].unconfirmed is False
+
+
+def test_merge_keeps_a_course_confirmed_when_any_source_confirms_it():
+    from scraper.model import Course
+    from scraper.pipeline import merge_courses
+
+    a = Course(title="Judo", source="manual_courses", url="u", provider="Klub", unconfirmed=True)
+    b = Course(title="Judo", source="strefa_zajec", url="u", provider="Klub")
+    assert merge_courses([a, b], {"strefa_zajec": 50, "manual_courses": 30})[0]["unconfirmed"] is False
+    assert merge_courses([a], {"manual_courses": 30})[0]["unconfirmed"] is True

@@ -116,6 +116,7 @@ class Course:
     signup_url: str | None = None
     note: str | None = None  # np. "Zapisy ruszają 04.01.2027"
     manual: bool = False  # dane wpisane ręcznie: pokazujemy prośbę o sprawdzenie u organizatora
+    unconfirmed: bool = False  # True = z aktualnych źródeł wynika, że zajęć może teraz nie być (brak w grafiku, stary wpis); strona pokazuje je osobno
     multisport: bool | None = None  # True = organizator albo oficjalna wyszukiwarka Multisport podaje, że przyjmuje kartę (szczegóły w note); None = nie wiadomo
 
     @property
