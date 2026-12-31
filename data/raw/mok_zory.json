@@ -1,25 +1,5 @@
 [
  {
-  "title": "Sylwester z Teatrem Żelaznym",
-  "start": "2026-12-31T22:00:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3935-sylwester_z_teatrem_zelaznym-szczegoly-782611.html",
-  "venue": "Miejski Ośrodek Kultury w Żorach",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Teatr i kabaret"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
   "title": "Potem i Hrabi na bis",
   "start": "2027-01-06T16:00:00+01:00",
   "end": null,
