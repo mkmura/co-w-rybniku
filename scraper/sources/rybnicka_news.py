@@ -43,6 +43,8 @@ DATE_RE = re.compile(
 TIME_RANGE = re.compile(r"(?<![\d.:])(\d{1,2})[:.](\d{2})\s*(?:[-–]|do)\s*(\d{1,2})[:.](\d{2})(?![\d.])")
 TIME_KEYWORD = re.compile(
     r"godz(?:ina|inach|\.)?\s*(?:od\s*)?(\d{1,2})(?:[:.](\d{2}))?(?:\s*(?:[-–]|do)\s*(\d{1,2})(?:[:.](\d{2}))?)?", re.I)
+# „po mszy o 17.00”, „o godz. 18.00”, „o 11.30”: godzina bez słowa „godzina” przy dacie
+TIME_AT = re.compile(r"(?<![\d.:])\bo\s+(?:godz(?:ina|\.)?\s*)?(\d{1,2})[:.](\d{2})(?![\d.:])", re.I)
 EVENT_RE = re.compile(
     r"zaprasz|event|koncert|kiermasz|jarmark|festyn|warsztat|spotkani|wystaw|spektakl|premier|turniej|bieg\b|"
     r"imprez|mikołaj|pokaz|otwarci|dzie[ńn] otwart|kolęd|rodzin|dla dzieci|atrakcj|konkurs", re.I)
@@ -164,6 +166,27 @@ def find_times(text: str) -> tuple[tuple[int, int], tuple[int, int] | None] | No
     return None
 
 
+def find_times_near_date(text: str, today: date) -> tuple[tuple[int, int], tuple[int, int] | None] | None:
+    """Godzina z tego samego zdania co pierwsza przyszła data („3 stycznia, po mszy o 17.00”): artykuł o kilku
+    koncertach podaje godzinę przy każdej dacie, a nie jedną na początku. Okno kończy się przed następną datą."""
+    text = text or ""
+    matches = list(DATE_RE.finditer(text))
+    for i, m in enumerate(matches):
+        dates = find_dates(m.group(0), today)
+        if not dates or dates[0][1] < today:
+            continue
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        window = text[m.start(): min(end, m.end() + 140)]
+        found = find_times(window)
+        if found:
+            return found
+        at = TIME_AT.search(window)
+        if at and 5 <= int(at.group(1)) < 24:
+            return (int(at.group(1)), int(at.group(2))), None
+        return None  # tylko pierwsza przyszła data wyznacza początek wydarzenia
+    return None
+
+
 def _headline(title: str) -> str:
     t = clean(title)
     if len(t) > 80 and ". " in t:
@@ -181,7 +204,7 @@ def build_event(article: Article, body: dict, today: date) -> Event | None:
     if not dates:
         return None
     first, last = dates[0]
-    times = find_times(lead)
+    times = find_times_near_date(f"{title}. {lead}", today) or find_times(lead)
     start_hm = times[0] if times else (0, 0)
     start = datetime(first.year, first.month, first.day, *start_hm, tzinfo=TZ)
     end = None

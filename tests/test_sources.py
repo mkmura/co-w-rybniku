@@ -737,3 +737,24 @@ def test_mok_zory_ignores_pager_row_and_kind_cell_is_not_a_venue():
     assert len(rows) == 1
     assert rows[0].place is None
     assert mok_zory.build_event(rows[0]).venue == "Miejski Ośrodek Kultury w Żorach"
+
+
+def test_rybnicka_news_takes_time_from_the_sentence_with_the_first_date():
+    from datetime import date
+
+    from scraper.sources import rybnicka_news as rn
+
+    para = [
+        "Przed nami świąteczno-noworoczne koncerty w rybnickich kościołach z udziałem orkiestry i gości.",
+        "Pierwszy koncert zaplanowano na niedzielę 3 stycznia, po mszy o 17.00 w kościele w Niedobczycach.",
+        "Drugi koncert odbędzie się 6 stycznia po mszy o 16.00 w Rybnickiej Kuźni.",
+    ]
+    art = rn.Article("Koncerty z orkiestrą dętą", "https://www.rybnicka.eu/x/idn:4806")
+    ev = rn.build_event(art, {"title": "Koncerty z orkiestrą dętą", "paragraphs": para}, date(2026, 12, 31))
+    assert ev is not None
+    assert (ev.start.day, ev.start.hour, ev.start.minute, ev.has_time) == (3, 17, 0, True)
+
+    # godzina z następnego terminu nie może przejść na pierwszy, który jej nie ma
+    para2 = ["Zapraszamy na koncert w niedzielę 3 stycznia. Kolejny odbędzie się 6 stycznia o 16.00."]
+    ev2 = rn.build_event(art, {"title": "Koncerty z orkiestrą dętą", "paragraphs": para2}, date(2026, 12, 31))
+    assert ev2 is not None and ev2.has_time is False
