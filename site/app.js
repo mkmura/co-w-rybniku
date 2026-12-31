@@ -143,7 +143,7 @@ function eventRow(ev) {
   const [s, e] = span(ev);
   const time = ev.has_time ? ev.start.slice(11, 16) : "";
   const place = [ev.venue, ev.district && !(ev.venue || "").includes(ev.district) ? ev.district : null].filter(Boolean).join(", ");
-  const favMark = el("span", { class: "fav", title: "Obserwujesz takie wydarzenia", hidden: !Preferowane.isFollowed(ev) }, "★");
+  const favMark = Preferowane.mark("e", ev.id);
   const tags = el("div", { class: "tags" },
     favMark,
     ev.free === true ? el("span", { class: "plate" }, "za darmo") : null,
@@ -164,39 +164,38 @@ function eventRow(ev) {
     const open = row.dataset.open !== "true";
     row.dataset.open = String(open);
     head.setAttribute("aria-expanded", String(open));
-    if (open && !more.childElementCount) fillMore(more, ev, favMark);
+    if (open && !more.childElementCount) fillMore(more, ev);
   });
   row.append(head, more);
   return row;
 }
 
-function fillMore(box, ev, favMark) {
+function fillMore(box, ev) {
   const src = ev.sources.map((x) => labels[x.key] || x.key);
   const price = ev.free === false && ev.price ? `Cena: ${ev.price}. ` : "";
   const parts = [
     ev.description ? el("p", {}, ev.description + (ev.description.length >= 400 ? "…" : "")) : null,
     ev.address || ev.venue || price ? el("p", { class: "meta" }, price + [ev.venue, ev.address].filter(Boolean).join(", ")) : null,
+    Preferowane.eventPlanner(ev),
     el("div", { class: "actions" },
       ev.url ? el("a", { class: "btn alt", href: ev.url, target: "_blank", rel: "noopener" }, "Strona wydarzenia") : null,
       ev.ticket_url ? el("a", { class: "btn", href: ev.ticket_url, target: "_blank", rel: "noopener" }, "Bilety") : null,
       calendarMenu(ev),
-      followButton(ev, favMark),
+      followButton(ev),
     ),
     el("p", { class: "meta" }, `Źródło: ${src.join(", ")}`),
   ];
   box.append(...parts.filter(Boolean));  // append(null) dopisałoby tekst „null”
 }
 
-/** „Obserwuj takie wydarzenia”: zapamiętuje tytuł, więc kolejne terminy trafią do zakładki „Preferowane” same. */
-function followButton(ev, favMark) {
+/** „Obserwuj takie wydarzenia”: zapamiętuje tytuł, więc kolejne terminy trafią do planu w zakładce „Preferowane” jako propozycje. */
+function followButton(ev) {
   const label = (on) => (on ? "★ Obserwujesz takie wydarzenia" : "☆ Obserwuj takie wydarzenia");
   const btn = el("button", { type: "button", class: "btn alt", "aria-pressed": String(Preferowane.isFollowed(ev)) }, label(Preferowane.isFollowed(ev)));
   btn.addEventListener("click", () => {
-    const on = Preferowane.toggle(ev);
+    const on = Preferowane.toggleFollow(ev);
     btn.setAttribute("aria-pressed", String(on));
     btn.textContent = label(on);
-    if (favMark) favMark.hidden = !on;
-    Preferowane.updateBadge();
   });
   return btn;
 }
@@ -423,7 +422,6 @@ function syncTabs() {
 
 function render() {
   syncTabs();
-  Preferowane.updateBadge();
   if (state.tab === "favs") {
     Preferowane.render();
     writeHash();
