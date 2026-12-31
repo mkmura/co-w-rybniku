@@ -79,12 +79,12 @@ window.Zajecia = (() => {
   const DAY_SHORT = ["pn", "wt", "śr", "cz", "pt", "sb", "nd"]; // 0 = poniedziałek, tak jak w danych
   const DAY_FULL = ["poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota", "niedziela"];
   const ADULT_FROM = 216; // miesięcy
-  // Kolory kategorii: bez fioletu i limonki (te dwa kolory należą do strony).
+  // Kolory kategorii leżą w style.css (--k-*), bo motyw strony decyduje, których barw unikać.
   const CAT_COLOR = {
-    "Ruch i sport": "#2468a8", "Taniec": "#d94f8a", "Edukacja": "#1a8a8f",
-    "Sztuka i rękodzieło": "#c9680f", "Muzyka": "#5a5fc7", "Teatr": "#c0392b",
+    "Ruch i sport": "var(--k-sport)", "Taniec": "var(--k-taniec)", "Edukacja": "var(--k-edu)",
+    "Sztuka i rękodzieło": "var(--k-sztuka)", "Muzyka": "var(--k-muzyka)", "Teatr": "var(--k-teatr)",
   };
-  const CAT_OTHER = "#7a6a88";
+  const CAT_OTHER = "var(--k-inne)";
   const CAT_PARENT = { "Pływanie": "Ruch i sport", "Piłka nożna": "Ruch i sport" }; // podkategorie mają kolor rodzica
   const catColor = (name) => CAT_COLOR[CAT_PARENT[name] || name] || CAT_OTHER;
   /** Kategoria pokazana przy zajęciach: najbardziej szczegółowa (Pływanie zamiast Ruch i sport). */
