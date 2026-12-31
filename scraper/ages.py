@@ -180,15 +180,25 @@ def _grade_number(token: str) -> int | None:
     return n if n and 1 <= n <= 8 else None
 
 
+_SECONDARY = re.compile(r"ponadpodstaw|ponadgimnaz|licea|liceum|technik|szko\w+\s+średni\w*|\bLO\b|maturaln", re.I)
+
+
 def parse_grades(text: str | None) -> Age | None:
-    """Wiek z klasy w szkole podstawowej („klasy 2–4”, „kl. I–III”): uczeń klasy N ma zwykle od N+6 do N+7 lat."""
-    for m in _GRADE.finditer(text or ""):
+    """Wiek z klasy („klasy 2–4”, „kl. I–III”): w podstawówce uczeń klasy N ma zwykle N+6 do N+7 lat,
+    w szkole ponadpodstawowej (liceum, technikum) N+14 do N+15 lat."""
+    text = text or ""
+    for m in _GRADE.finditer(text):
         first = _grade_number(m.group("a"))
         last = _grade_number(m.group("b")) if m.group("b") else first
         if first is None or last is None or last < first:
             continue
-        lo, hi = first + 6, last + 7
+        around = text[max(0, m.start() - 30):m.end() + 45]
+        secondary = bool(_SECONDARY.search(around))
+        base = 14 if secondary else 6
+        lo, hi = first + base, last + base + 1
         label = f"kl. {first}–{last}" if last != first else f"kl. {first}"
+        if secondary:
+            label += " liceum"
         return Age(lo * 12, hi * 12 + 11, f"{label} ({lo}–{hi} lat)")
     return None
 
@@ -199,6 +209,7 @@ def matches(age_months: int, min_m: int | None, max_m: int | None) -> bool:
 
 _NOT_AGE = re.compile(
     rf"(?:\bod\s+)?\d{{1,3}}(?:-(?:tu|ciu|miu|ch))?\s*-?\s*{_UNIT}\s+(?:doświadcz\w*|na\s+rynku|istnieje\w*|tradycji|działa\w*|pracy|temu)"
+    rf"|(?:w\s+ciągu|przez|od)\s+\d{{1,3}}(?:-(?:tu|ciu|miu|ch))?\s*-?\s*{_UNIT}\s+(?:swojej\s+|naszej\s+|jej\s+|istnienia\s+|działalności\s+)?(?:działalno\w*|istnieni\w*|historii|obecności|pracy)"
     rf"|(?:działamy|istniejemy|jesteśmy)\s+(?:\w+\s+){{0,2}}od\s+\d{{1,3}}\s*{_UNIT}",
     re.I,
 )

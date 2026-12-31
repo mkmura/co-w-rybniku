@@ -588,3 +588,23 @@ def test_adults_recognised_in_both_spellings():
     for text in ("dorośli", "dla dorosłych", "Grupa dla mam i kobiet"):
         a = parse_age(text)
         assert (a.min_m, a.max_m, a.label) == (216, None, "dorośli"), text
+
+
+def test_grades_in_secondary_school_are_older_than_in_primary():
+    from scraper.ages import parse_age, age_from_text
+
+    a = parse_age("GRUPA ŚREDNIA – klasy 4–6")
+    assert (a.min_m, a.max_m) == (120, 167)  # 10–13 lat, „średnia” to nazwa grupy, nie szkoła
+    b = parse_age("GRUPA DOBRY START – klasa 1 szkoły ponadpodstawowej")
+    assert (b.min_m, b.max_m) == (180, 203)
+    c = parse_age("GRUPA „Z GÓRKI DO MATURY” – klasy 2–4 szkoły ponadpodstawowej")
+    assert (c.min_m, c.max_m) == (192, 239)
+
+
+def test_years_of_activity_are_not_an_age():
+    from scraper.ages import age_from_text
+
+    text = ('Grupa istnieje od września 1980 r. W ciągu 25-ciu lat swojej działalności zespół skupił '
+            'miłośników malarstwa o różnym wieku (od 18-tu do 90-ciu lat).')
+    a = age_from_text(text)
+    assert (a.min_m, a.max_m) == (216, None)
