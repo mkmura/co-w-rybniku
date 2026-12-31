@@ -34,7 +34,6 @@ PROVIDER = "MOK Żory"
 RECURRING_FROM = 3  # tyle różnych dni z tym samym tytułem = zajęcia stałe
 
 DATE = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4})")
-SHORT_DATE = re.compile(r"\b(\d{1,2})\.(\d{1,2})\b")
 HOURS = re.compile(r"^(?:godzina\s*)?(\d{1,2}):(\d{2})(?:\s*-\s*(\d{1,2}):(\d{2}))?$", re.I)
 LABEL = re.compile(r"^(?:data|godzina|tytu[łl]|miejsce|kategori\w+)\s*:?\s+", re.I)
 HREF = re.compile(r"location\.href\s*=\s*\(?\s*['\"]([^'\"]+)['\"]")
@@ -73,36 +72,42 @@ def _infer_year(day: int, month: int, today: date) -> date | None:
     return best
 
 
+SHORT_DAY = re.compile(r"^\d{1,2}\.\d{1,2}\.?(?:\s*\S{2,3}\.?)?$")  # „31.12 Czw”
+
+
 def parse_rows(html: str, today: date) -> list[Row]:
+    """Komórki rozpoznajemy po zawartości, nie po miejscu: w prawdziwej stronie data bywa w dwóch komórkach
+    (z pełną datą w title i widoczna „31.12 Czw”), a godziny czasem brakuje."""
     soup = BeautifulSoup(html, "html.parser")
     rows: list[Row] = []
+    last_day: date | None = None
     for tr in soup.find_all("tr"):
         if tr.find("a", href=re.compile(r"^/?wydarzenia-\d{4}-\d{2}-\d{2}")):
             continue  # pasek wyboru dnia na górze strony
         cells = tr.find_all("td", recursive=False)
         if len(cells) < 2:
             continue
-        m = DATE.search(str(cells[0]))
-        if m:
-            day = date(int(m[3]), int(m[2]), int(m[1]))
-        else:
-            s = SHORT_DATE.search(_text(cells[0]))
-            day = _infer_year(int(s[1]), int(s[2]), today) if s else None
-        if day is None:
-            continue
 
+        m = DATE.search(" ".join(str(c) for c in cells))
+        day = date(int(m[3]), int(m[2]), int(m[1])) if m else None
         start = end = None
         parts: list[str] = []
-        for c in cells[1:]:
+        for c in cells:
             txt = _text(c)
             h = HOURS.match(txt)
             if h:
                 start = (int(h[1]), int(h[2]))
                 end = (int(h[3]), int(h[4])) if h[3] else None
+            elif SHORT_DAY.match(txt):
+                if day is None:
+                    short = re.match(r"(\d{1,2})\.(\d{1,2})", txt)
+                    day = _infer_year(int(short[1]), int(short[2]), today)
             elif txt and txt.lower() not in ("bilet", "kup bilet"):
                 parts.append(txt)
-        if not parts:
+        day = day or last_day
+        if day is None or not parts:
             continue
+        last_day = day
 
         onclick = HREF.search(tr.get("onclick", "") or "")
         link = tr.find("a", href=re.compile(r"wydarzenie-\d+"))
