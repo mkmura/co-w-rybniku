@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-31",
  "statuses": {
   "auto": "Pobierane automatycznie",
   "reczne": "Wpisane ręcznie (strażnik pilnuje zmian)",
@@ -321,9 +321,9 @@
    "status": "obrazki",
    "how": "Mają tylko profil społecznościowy. Wydarzenia pojawiają się jako posty na Facebooku, które nie dają się czytać automatycznie.",
    "urls": [],
-   "notes": "Najprościej: oznaczaj ich wydarzenia na Facebooku jako „Interesuje mnie”, a trafią do kanału iCal. Przesypywanki 21.12 możemy dopisać ręcznie.",
+   "notes": "Mają tylko profil społecznościowy. Styczeń 2027 (Przesypywanki 5.01 o 11:00 i/lub 17:30 oraz 28.01 o 17:30, Klub Rodzica 11 i 25.01) wpisany ręcznie ze zdjęcia grafiku, które przesłała użytkowniczka 31.12.2026. Każdy kolejny miesiąc wymaga nowego zdjęcia. Oznaczenie ich wydarzeń na Facebooku jako „Interesuje mnie” wpuści do kanału iCal tylko te, które mają osobne wydarzenie, a nie grafik w postaci obrazka.",
    "watch": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-31"
   },
   {
    "id": "instagram",
@@ -382,14 +382,14 @@
    "urls": [
     "https://twojklubrodzica.pl/#grafik"
    ],
-   "notes": "Zajęcia są wpisane ręcznie. Strażnik sprawdzi raz w tygodniu, czy grafik na stronie zmienił się w tekst.",
+   "notes": "Zajęcia są wpisane ręcznie. Grafik na styczeń 2027 (Smyko Multisensoryka, Sensoplastyka w MOK Radlin, Klub Rodzica i Przesypywanki w BazaLab) wpisany 31.12.2026 ze zdjęcia posta. Co miesiąc grafik pojawia się jako obrazek, więc wymaga nowego zdjęcia. Strażnik sprawdzi raz w tygodniu, czy grafik na stronie zmienił się w tekst.",
    "watch": [
     {
      "url": "https://twojklubrodzica.pl/",
      "why": "czy grafik jest tekstem"
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-31"
   },
   {
    "id": "kreatywne_dzieci",

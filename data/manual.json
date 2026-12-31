@@ -19,5 +19,72 @@
    "Dla dzieci"
   ],
   "description": "Drugi koncert jubileuszowy. Cena biletu jest na stronie ucięta, a miejsce nie jest podane, więc sprawdź je u organizatora. Bilety w sekretariacie ZEA Przygoda, ul. Świerklańska 42a, tel. 32 422 63 76. Rok wnioskujemy z daty ogłoszenia."
+ },
+ {
+  "title": "Przesypywanki w BazaLab",
+  "start": "2027-01-05T11:00",
+  "url": "https://twojklubrodzica.pl/#grafik",
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "description": "Przesypywanki dla maluchów. W grafiku jest zapis „11.00 i/lub 17.30”, więc nie wiadomo, czy odbędą się oba terminy tego dnia. Grafik styczniowy z Klubu Rodzica, odczytany ze zdjęcia posta 31.12.2026. Sprawdź aktualność u organizatora.",
+  "venue": "BazaLab",
+  "address": "ul. Hallera 12D",
+  "city": "Rybnik"
+ },
+ {
+  "title": "Przesypywanki w BazaLab",
+  "start": "2027-01-05T17:30",
+  "url": "https://twojklubrodzica.pl/#grafik",
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "description": "Przesypywanki dla maluchów. W grafiku jest zapis „11.00 i/lub 17.30”, więc nie wiadomo, czy odbędą się oba terminy tego dnia. Grafik styczniowy z Klubu Rodzica, odczytany ze zdjęcia posta 31.12.2026. Sprawdź aktualność u organizatora.",
+  "venue": "BazaLab",
+  "address": "ul. Hallera 12D",
+  "city": "Rybnik"
+ },
+ {
+  "title": "Przesypywanki w BazaLab",
+  "start": "2027-01-28T17:30",
+  "url": "https://twojklubrodzica.pl/#grafik",
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "description": "Przesypywanki dla maluchów. Grafik styczniowy z Klubu Rodzica, odczytany ze zdjęcia posta 31.12.2026. Sprawdź aktualność u organizatora.",
+  "venue": "BazaLab",
+  "address": "ul. Hallera 12D",
+  "city": "Rybnik"
+ },
+ {
+  "title": "Klub Rodzica w BazaLab",
+  "start": "2027-01-11T10:30",
+  "end": "2027-01-11T12:30",
+  "url": "https://twojklubrodzica.pl/#grafik",
+  "categories": [
+   "Dla dzieci",
+   "Spotkania i literatura"
+  ],
+  "description": "Spotkanie Klubu Rodzica w BazaLab. Grafik styczniowy z Klubu Rodzica, odczytany ze zdjęcia posta 31.12.2026. Sprawdź aktualność u organizatora.",
+  "venue": "BazaLab",
+  "address": "ul. Hallera 12D",
+  "city": "Rybnik"
+ },
+ {
+  "title": "Klub Rodzica w BazaLab",
+  "start": "2027-01-25T10:30",
+  "end": "2027-01-25T12:30",
+  "url": "https://twojklubrodzica.pl/#grafik",
+  "categories": [
+   "Dla dzieci",
+   "Spotkania i literatura"
+  ],
+  "description": "Spotkanie Klubu Rodzica w BazaLab. Grafik styczniowy z Klubu Rodzica, odczytany ze zdjęcia posta 31.12.2026. Sprawdź aktualność u organizatora.",
+  "venue": "BazaLab",
+  "address": "ul. Hallera 12D",
+  "city": "Rybnik"
  }
 ]

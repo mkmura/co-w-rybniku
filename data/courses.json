@@ -11,9 +11,23 @@
    "Sztuka i rękodzieło"
   ],
   "price": "od 60 zł",
-  "schedule_text": "Terminy zmieniają się co miesiąc, patrz grafik na stronie",
+  "schedule_text": "W styczniu 2027: czwartek 7.01 i sobota 23.01, 9:30–10:30. Terminy zmieniają się co miesiąc",
   "description": "Swobodna zabawa z jadalnymi masami i fakturami dla niemowląt i małych dzieci z rodzicem. Zajęcia trwają godzinę w sali albo 1–2 godziny w plenerze.",
-  "note": "W grudniu zajęcia były w MOK Radlin. Sprawdź aktualny grafik u organizatora."
+  "note": "Grafik na styczeń 2027 odczytany ze zdjęcia posta Klubu Rodzica 31.12.2026: zajęcia w MOK Radlin. Sprawdź aktualny grafik u organizatora.",
+  "schedule": [
+   {
+    "day": "cz",
+    "start": "09:30",
+    "end": "10:30",
+    "note": "w styczniu 2027: 7.01"
+   },
+   {
+    "day": "sb",
+    "start": "09:30",
+    "end": "10:30",
+    "note": "w styczniu 2027: 23.01"
+   }
+  ]
  },
  {
   "title": "Sensoplastyka®",
@@ -41,7 +55,7 @@
   ],
   "schedule_text": "Cykliczne zajęcia co tydzień, około godziny. Terminy zmieniają się co miesiąc",
   "description": "Wielozmysłowe zajęcia dla maluszków z rodzicem: stymulacja zmysłów, socjalizacja, nowe znajomości. Według strony zajęć odbywają się w każdą środę.",
-  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "note": "Grafik na styczeń 2027 odczytany ze zdjęcia posta Klubu Rodzica 31.12.2026: w dniach 5–6.01 i 21.01 jest urlop, bez zajęć. Terminy zmieniają się co miesiąc. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "age": "od 9 miesięcy do 3 lat",
   "city": "Rybnik",
   "venue": "Formini",
@@ -52,13 +66,13 @@
     "day": "wt",
     "start": "17:30",
     "end": "18:30",
-    "note": "wg grafiku na grudzień"
+    "note": "styczeń 2027: 12, 19 i 26.01"
    },
    {
     "day": "sr",
     "start": "10:00",
     "end": "11:00",
-    "note": "wg grafiku na grudzień"
+    "note": "styczeń 2027: 13, 20 i 27.01"
    }
   ]
  },

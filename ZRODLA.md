@@ -1,6 +1,6 @@
 # Źródła, które sprawdziliśmy
 
-Stan na 2026-12-19. Plik jest składany z `data/sources_registry.json` (`python tools/render_registry.py`), więc nowe źródło dopisuj w JSON-ie, a nie tutaj.
+Stan na 2026-12-31. Plik jest składany z `data/sources_registry.json` (`python tools/render_registry.py`), więc nowe źródło dopisuj w JSON-ie, a nie tutaj.
 
 Co znaczą statusy:
 
@@ -78,7 +78,7 @@ Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources
 ### Tylko obrazki albo posty społecznościowe (1)
 
 - **BazaLab (Przesypywanki)**. Mają tylko profil społecznościowy. Wydarzenia pojawiają się jako posty na Facebooku, które nie dają się czytać automatycznie.
-  Najprościej: oznaczaj ich wydarzenia na Facebooku jako „Interesuje mnie”, a trafią do kanału iCal. Przesypywanki 21.12 możemy dopisać ręcznie.
+  Mają tylko profil społecznościowy. Styczeń 2027 (Przesypywanki 5.01 o 11:00 i/lub 17:30 oraz 28.01 o 17:30, Klub Rodzica 11 i 25.01) wpisany ręcznie ze zdjęcia grafiku, które przesłała użytkowniczka 31.12.2026. Każdy kolejny miesiąc wymaga nowego zdjęcia. Oznaczenie ich wydarzeń na Facebooku jako „Interesuje mnie” wpuści do kanału iCal tylko te, które mają osobne wydarzenie, a nie grafik w postaci obrazka.
 
 ### Zamknięte dla programów, nie obchodzimy (4)
 
@@ -197,7 +197,7 @@ Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources
 ### Tylko obrazki albo posty społecznościowe (3)
 
 - **Klub Rodzica w Rybniku (Smyko, Sensoplastyka i inne)**. Grafik na Facebooku jest zdjęciem. Strona twojklubrodzica.pl ma sekcję „grafik”, ale moje narzędzia widziały ją pustą.  Obserwujemy.
-  Zajęcia są wpisane ręcznie. Strażnik sprawdzi raz w tygodniu, czy grafik na stronie zmienił się w tekst.
+  Zajęcia są wpisane ręcznie. Grafik na styczeń 2027 (Smyko Multisensoryka, Sensoplastyka w MOK Radlin, Klub Rodzica i Przesypywanki w BazaLab) wpisany 31.12.2026 ze zdjęcia posta. Co miesiąc grafik pojawia się jako obrazek, więc wymaga nowego zdjęcia. Strażnik sprawdzi raz w tygodniu, czy grafik na stronie zmienił się w tekst.
   https://twojklubrodzica.pl/#grafik
 - **Masterworks Dance Studio (Rybnik, Żory, Czerwionka-Leszczyny)**. Grafik Rybnika jest obrazkiem na podstronie masterworksds.com/rybnik (godziny rozpoczęcia i grupy wiekowe). Odczytałem go i wpisałem ręcznie. Cen na stronie nie ma, tylko telefon.  Obserwujemy.
   Obserwujemy też, czy ogłosili półkolonie na ferie i wakacje 2027.
