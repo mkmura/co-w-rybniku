@@ -722,3 +722,18 @@ def test_mok_zory_course_only_for_kids_with_weekday_and_time():
     assert [c.title for c in courses] == ["Zespół Pieśni i Tańca SARI – zajęcia dla dzieci i młodzieży"]  # joga dla dorosłych pominięta
     c = courses[0]
     assert c.city == "Żory" and c.schedule == [{"day": 4, "start": "17:30", "end": None, "note": None}]  # piątek
+
+
+def test_mok_zory_ignores_pager_row_and_kind_cell_is_not_a_venue():
+    from datetime import date
+
+    html = """<table>
+    <tr onclick="javascript:location.href=('/wydarzenie-3945-potem_i_hrabi_na_bis-szczegoly-783099.html')">
+      <td><span title="06-01-2027"></span></td><td>16:00</td><td>Potem i Hrabi na bis</td><td>Spektakl</td></tr>
+    <tr onclick="javascript:location.href=('/wydarzenie-3945-potem_i_hrabi_na_bis-szczegoly-783099.html')">
+      <td><span title="06-01-2027"></span></td><td>16:00</td><td>Potem i Hrabi na bis</td></tr>
+    <tr><td>1 2 3 4 5 Liczba wydarzeń: 1483</td><td>Następna strona ostatnia strona</td></tr></table>"""
+    rows = mok_zory.parse_rows(html, date(2026, 12, 31))
+    assert len(rows) == 1
+    assert rows[0].place is None
+    assert mok_zory.build_event(rows[0]).venue == "Miejski Ośrodek Kultury w Żorach"

@@ -72,6 +72,10 @@ def _infer_year(day: int, month: int, today: date) -> date | None:
     return best
 
 
+# Pasek stron pod listą („1 2 3 4 5 Liczba wydarzeń: 1483 Następna strona”) bywa wierszem tabeli.
+PAGER = re.compile(r"liczba wydarze|nast[ęe]pna strona|ostatnia strona|poprzednia strona", re.I)
+# Druga komórka wiersza wydarzenia to rodzaj („Spektakl”, „Koncert”), a nie miejsce.
+KIND_WORDS = {"spektakl", "koncert", "wystawa", "film", "kino", "warsztaty", "impreza", "zajęcia", "spotkanie", "konkurs", "turniej", "inne"}
 SHORT_DAY = re.compile(r"^\d{1,2}\.\d{1,2}\.?(?:\s*\S{2,3}\.?)?$")  # „31.12 Czw”
 
 
@@ -80,6 +84,7 @@ def parse_rows(html: str, today: date) -> list[Row]:
     (z pełną datą w title i widoczna „31.12 Czw”), a godziny czasem brakuje."""
     soup = BeautifulSoup(html, "html.parser")
     rows: list[Row] = []
+    seen: set[tuple] = set()
     last_day: date | None = None
     for tr in soup.find_all("tr"):
         if tr.find("a", href=re.compile(r"^/?wydarzenia-\d{4}-\d{2}-\d{2}")):
@@ -105,7 +110,7 @@ def parse_rows(html: str, today: date) -> list[Row]:
             elif txt and txt.lower() not in ("bilet", "kup bilet"):
                 parts.append(txt)
         day = day or last_day
-        if day is None or not parts:
+        if day is None or not parts or any(PAGER.search(p) for p in parts):
             continue
         last_day = day
 
@@ -113,7 +118,12 @@ def parse_rows(html: str, today: date) -> list[Row]:
         link = tr.find("a", href=re.compile(r"wydarzenie-\d+"))
         href = onclick[1] if onclick else (link["href"] if link else "")
         url = href if href.startswith("http") else (BASE + "/" + href.lstrip("/") if href else LIST_URL)
-        rows.append(Row(day, start, end, parts[0], url, parts[1] if len(parts) > 1 else None))
+        place = parts[1] if len(parts) > 1 and parts[1].lower() not in KIND_WORDS else None
+        key = (day, start, norm(parts[0]))
+        if key in seen:  # ten sam wpis bywa na stronie dwa razy
+            continue
+        seen.add(key)
+        rows.append(Row(day, start, end, parts[0], url, place))
     return rows
 
 
