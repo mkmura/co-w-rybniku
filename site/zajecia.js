@@ -96,6 +96,7 @@ window.Zajecia = (() => {
   let built = false;
   let flipped = new Set(); // dni, które użytkownik przełączył względem ustawienia domyślnego
   let unkOpen = false;
+  let unconfOpen = false;
   let lastSig = "";
 
   const { safeUrl, dmy, isCamp } = Shared;
@@ -126,12 +127,13 @@ window.Zajecia = (() => {
 
   function split() {
     const a = childMonths();
-    const out = { yes: [], unknown: [], noDay: 0, total: 0 };
+    const out = { yes: [], unknown: [], unconfirmed: [], noDay: 0, total: 0 };
     for (const c of COURSES) {
       if (!passesBase(c)) continue;
       let status = ageStatus(c, a);
       const price = Shared.priceStatus(c.price_min, c.free, Shared.parsePrice(state.price));
       if (status === "no" || price === "no") continue;
+      if (c.unconfirmed) { out.unconfirmed.push(c); continue; } // możliwe, że teraz nie działają: osobna grupa na dole
       if (price === "unknown") status = "unknown"; // bez ceny nie wiadomo, czy mieści się w limicie
       out.total++;
       if (state.days.size && !c.schedule.some((s) => state.days.has(s.day))) {
@@ -251,7 +253,7 @@ window.Zajecia = (() => {
     root.replaceChildren();
     const res = split();
     const a = childMonths();
-    const shown = res.yes.length + res.unknown.length;
+    const shown = res.yes.length + res.unknown.length + res.unconfirmed.length;
     $("co-empty").hidden = shown > 0;
 
     const limit = Shared.parsePrice(state.price);
@@ -286,8 +288,11 @@ window.Zajecia = (() => {
     });
     if (main.none.length) {
       const open = isOpen("none");
-      root.append(foldHeader("Dzień nie podany", `${main.none.length} ${pluralCourses(main.none.length)}`, open, () => toggle("none")));
-      if (open) main.none.forEach((c) => root.append(courseRow(c, null)));
+      root.append(foldHeader("Termin u organizatora", `${main.none.length} ${pluralCourses(main.none.length)}`, open, () => toggle("none")));
+      if (open) {
+        root.append(el("p", { class: "meta nodays" }, "Te zajęcia trwają, ale organizator nie podaje dni i godzin na stronie. Sprawdź je u niego albo zapytaj o termin."));
+        main.none.forEach((c) => root.append(courseRow(c, null)));
+      }
     }
     if (separate) {
       const rest = byDay(res.unknown);
@@ -301,9 +306,17 @@ window.Zajecia = (() => {
         rows.forEach((c) => box.append(courseRow(c, d)));
       });
       if (rest.none.length) {
-        box.append(el("h3", { class: "sub" }, "Dzień nie podany"));
+        box.append(el("h3", { class: "sub" }, "Termin u organizatora"));
         rest.none.forEach((c) => box.append(courseRow(c, null)));
       }
+      root.append(box);
+    }
+    if (res.unconfirmed.length) {
+      const box = el("details", { class: "unk" }, el("summary", {}, `Możliwe, że teraz nie są prowadzone (${res.unconfirmed.length})`),
+        el("p", { class: "meta" }, "Na stronie organizatora nie ma ich w aktualnym grafiku albo wpis jest stary. Zapytaj, czy ruszą."));
+      if (unconfOpen) box.open = true;
+      box.addEventListener("toggle", () => { unconfOpen = box.open; });
+      res.unconfirmed.sort((x, y) => x.title.localeCompare(y.title, "pl")).forEach((c) => box.append(courseRow(c, null)));
       root.append(box);
     }
   }

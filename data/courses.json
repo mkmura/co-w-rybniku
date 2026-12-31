@@ -43,7 +43,8 @@
   ],
   "schedule_text": "Terminy zmieniają się co miesiąc, patrz grafik na stronie",
   "description": "Swobodna zabawa z jadalnymi masami i fakturami dla niemowląt i małych dzieci z rodzicem. Starsze dzieci uczą się tu spontaniczności razem z maluchami.",
-  "note": "Według strony Klubu Rodzica zajęcia odbywają się w Formini (wpis z 2025 r.). Sprawdź aktualny grafik u organizatora."
+  "note": "Według strony Klubu Rodzica zajęcia odbywają się w Formini (wpis z 2025 r.). Sprawdź aktualny grafik u organizatora.",
+  "unconfirmed": true
  },
  {
   "title": "Smyko Multisensoryka",
@@ -120,9 +121,10 @@
   "categories": [
    "Edukacja"
   ],
-  "schedule_text": "Nie ma jej na liście zapisów na stronie, zapytaj organizatora o termin",
+  "schedule_text": "Nie ma ich na liście zapisów na stronie organizatora. Zapytaj, czy ruszą",
   "description": "Zajęcia ogólnorozwojowe i kreatywne z aktywnym udziałem rodzica. Zajęcia trwają 45 minut.",
-  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora."
+  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "unconfirmed": true
  },
  {
   "title": "Wesołe Nutki",
@@ -1264,7 +1266,8 @@
   "description": "Zajęcia na linach bungee. Strona klubu wymienia je w ofercie dla dzieci, ale w grafiku z systemu FITSSEY nie ma osobnej grupy dziecięcej.",
   "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
   "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
-  "multisport": true
+  "multisport": true,
+  "unconfirmed": true
  },
  {
   "title": "Pole Dance Kids",
