@@ -17,7 +17,40 @@ from .base import Source
 
 BASE = "https://www.biblioteka.rybnik.pl"
 API = BASE + "/wp-json/wp/v2"
-FIELDS = "id,link,title,excerpt,meta_box,kategoria_wydarzenia,date"
+FIELDS = "id,link,title,excerpt,content,meta_box,kategoria_wydarzenia,date"
+
+MONTHS = {
+    "stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6,
+    "lipca": 7, "sierpnia": 8, "września": 9, "wrzesnia": 9, "października": 10, "pazdziernika": 10,
+    "listopada": 11, "grudnia": 12,
+}
+# Pozycja listy w opisie: „7 stycznia 10.00 Tu Czytamy 0-2” albo „14 stycznia 17.00 – Tu Czytamy 3-6”.
+_SCHEDULE_ITEM = re.compile(
+    r"^(\d{1,2})\s+(" + "|".join(MONTHS) + r")(?:\s+(\d{4}))?[\s,:;–—-]*(?:godz\.?\s*)?(\d{1,2})[.:](\d{2})\s*[–—-]?\s*(.+)$",
+    re.IGNORECASE,
+)
+
+
+def parse_schedule(content_html: str, start: datetime) -> list[tuple[datetime, str]]:
+    """Harmonogram z listy w opisie wydarzenia (np. „Plan zajęć na styczeń”): lista (termin, nazwa).
+
+    Biblioteka wpisuje cykle takie jak „Tu czytamy” jako jedno wydarzenie z zakresem dat, a prawdziwe terminy
+    z godzinami siedzą w punktach listy. Zwraca pustą listę, gdy w opisie nie ma takiej listy."""
+    out: list[tuple[datetime, str]] = []
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", content_html or "", flags=re.DOTALL | re.IGNORECASE):
+        m = _SCHEDULE_ITEM.match(clean(re.sub(r"<[^>]+>", " ", li)))
+        if not m:
+            continue
+        month = MONTHS[m[2].lower()]
+        year = int(m[3]) if m[3] else start.year + (1 if month < start.month else 0)  # lista z grudnia na styczeń przechodzi na następny rok
+        try:
+            when = datetime(year, month, int(m[1]), int(m[4]), int(m[5]), tzinfo=TZ)
+        except ValueError:
+            continue
+        label = clean(m[6]).strip(" –—-:")
+        if label:
+            out.append((when, label))
+    return out
 
 
 def _dt(date: str | None, hour: str | None) -> tuple[datetime | None, bool]:
@@ -52,6 +85,29 @@ def parse_events(items: list[dict], branches: dict[int, str], categories: dict[i
         if free is None:
             free = detect_free(details or description)
         cat_names = [categories[c] for c in it.get("kategoria_wydarzenia", []) if c in categories]
+        schedule = parse_schedule((it.get("content") or {}).get("rendered", ""), start)
+        if len(schedule) >= 2:
+            # cykl z harmonogramem: każdy termin to osobne wydarzenie, a wpis z zakresem dat zastępujemy nimi
+            for when, label in schedule:
+                if when < now.replace(hour=0, minute=0):
+                    continue
+                events.append(
+                    Event(
+                        title=label,
+                        start=when,
+                        has_time=True,
+                        source="biblioteka",
+                        url=it.get("link", ""),
+                        venue=venue,
+                        address=address,
+                        district=detect_district(venue, address),
+                        categories=classify(f"{label} {title}", " ".join(cat_names)),
+                        free=free,
+                        price=details or None if free is False else None,
+                        description=description,
+                    )
+                )
+            continue
         events.append(
             Event(
                 title=title,

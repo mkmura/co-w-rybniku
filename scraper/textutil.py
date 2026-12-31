@@ -72,7 +72,7 @@ CATEGORIES = [
 ]
 
 _CATEGORY_RULES: list[tuple[str, re.Pattern[str]]] = [
-    ("Dla dzieci", re.compile(r"\bdzieci|najmlodsz|zefirek|bajk|polkolonie|\bferie|mikolaj|szopk|maluch|krasnolud|teatr lalek|poranek|rodzinn|mlodziez")),
+    ("Dla dzieci", re.compile(r"\bdzieci|najmlodsz|zefirek|bajk|polkolonie|\bferie|mikolaj|szopk|maluch|krasnolud|teatr lalek|poranek|rodzinn|mlodziez|\btu czytamy|\btu kino")),
     ("Koncerty", re.compile(r"koncert|recital|orkiestr|\bchor(?:y|u|em|ze)?\b|filharmon|\bjazz|\brock|\bgala\b|koled|przy swiecach|tribute|symfoni|festiwal piosenki|muzyka|\bband\b|akustyczn")),
     ("Teatr i kabaret", re.compile(r"spektakl|teatr|kabaret|stand ?up|komedi|monodram|przedstawieni|scena doroslego|jaselk")),
     ("Wystawy", re.compile(r"wystaw|galeri|wernisaz|vernissage|ekspozycj")),

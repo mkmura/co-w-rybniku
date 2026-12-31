@@ -88,10 +88,42 @@ def test_tribe_parser():
 def test_biblioteka_parser():
     items = json.loads(read("biblioteka_wydarzenie.json"))
     events = biblioteka.parse_events(items, {123: "Filia nr 2", 268: "Biblioteka Główna"}, {14: "Spotkania autorskie"}, NOW)
-    assert len(events) == 2  # stare wydarzenie odfiltrowane
-    first, second = events
+    assert len(events) == 2 + 6  # stare wydarzenie odfiltrowane, a cykl z harmonogramem rozbity na terminy
+    first = events[0]
+    second = next(e for e in events if e.venue == "Biblioteka Główna" and "Spotkania i literatura" in e.categories)
     assert first.venue == "Filia nr 2" and first.free is True and first.start.hour == 16
-    assert "Spotkania i literatura" in second.categories and second.venue == "Biblioteka Główna"
+    assert second.venue == "Biblioteka Główna"
+
+
+def test_biblioteka_cycle_with_schedule_is_split_into_dated_events():
+    """Fixture odtworzony z widoku strony „Tu czytamy w styczniu” (31.12.2026): jedno wydarzenie z zakresem dat 7-30.01.2027,
+    a terminy z godzinami są w punktach listy w opisie."""
+    items = json.loads(read("biblioteka_wydarzenie.json"))
+    events = biblioteka.parse_events(items, {123: "Filia nr 2", 268: "Biblioteka Główna"}, {14: "Spotkania autorskie"}, NOW)
+    cycle = sorted((e for e in events if e.title.startswith("Tu Czytamy")), key=lambda e: e.start)
+    assert [(e.start.day, e.start.hour, e.start.minute, e.title) for e in cycle] == [
+        (7, 10, 0, "Tu Czytamy 0-2"), (7, 17, 0, "Tu Czytamy 3-6"), (11, 17, 0, "Tu Czytamy 0-2"),
+        (14, 17, 0, "Tu Czytamy 3-6"), (30, 10, 0, "Tu Czytamy 3-6"), (30, 11, 30, "Tu Czytamy 6+"),
+    ]
+    assert all(e.start.year == 2027 and e.has_time and e.free is True and "Dla dzieci" in e.categories for e in cycle)
+    assert not any(e.title.startswith("Tu czytamy w styczniu") for e in events)  # wpis z zakresem dat zastąpiły terminy
+
+
+def test_biblioteka_schedule_wraps_to_next_year_and_ignores_plain_lists():
+    start = datetime(2026, 12, 20, tzinfo=TZ)
+    html = "<ul><li><strong>28 grudnia</strong> 10.00 Warsztaty</li><li>5 stycznia godz. 11:30 – Ferie w bibliotece</li><li>Przynieś kapcie</li></ul>"
+    assert biblioteka.parse_schedule(html, start) == [
+        (datetime(2026, 12, 28, 10, 0, tzinfo=TZ), "Warsztaty"),
+        (datetime(2027, 1, 5, 11, 30, tzinfo=TZ), "Ferie w bibliotece"),
+    ]
+    assert biblioteka.parse_schedule("<p>Bez listy</p>", start) == []
+
+
+def test_tu_czytamy_and_tu_kino_are_children_events():
+    from scraper.textutil import classify
+
+    assert "Dla dzieci" in classify("Tu czytamy w styczniu – ruszyły zapisy!")
+    assert "Dla dzieci" in classify("Styczniowy seans Tu Kino: „Basia cz. 3”")
 
 
 # --- MOK Radlin --------------------------------------------------------------
