@@ -106,6 +106,8 @@ def test_biblioteka_cycle_with_schedule_is_split_into_dated_events():
         (14, 17, 0, "Tu Czytamy 3-6"), (30, 10, 0, "Tu Czytamy 3-6"), (30, 11, 30, "Tu Czytamy 6+"),
     ]
     assert all(e.start.year == 2027 and e.has_time and e.free is True and "Dla dzieci" in e.categories for e in cycle)
+    assert "32 42 23 541 wew. 3" in cycle[0].description and "wypozyczalnia.dzieci@biblioteka.rybnik.pl" in cycle[0].description
+    assert cycle[0].description.startswith("„Tu czytamy” to rodzinne warsztaty")  # zajawka pusta, więc pierwszy akapit opisu
     assert not any(e.title.startswith("Tu czytamy w styczniu") for e in events)  # wpis z zakresem dat zastąpiły terminy
 
 

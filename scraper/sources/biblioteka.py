@@ -31,6 +31,10 @@ _SCHEDULE_ITEM = re.compile(
 )
 
 
+def _plain(html: str | None) -> str:
+    return clean(re.sub(r"<[^>]+>", " ", html or ""))
+
+
 def parse_schedule(content_html: str, start: datetime) -> list[tuple[datetime, str]]:
     """Harmonogram z listy w opisie wydarzenia (np. „Plan zajęć na styczeń”): lista (termin, nazwa).
 
@@ -73,19 +77,26 @@ def parse_events(items: list[dict], branches: dict[int, str], categories: dict[i
         if (end or start) < now.replace(hour=0, minute=0):
             continue
         title = clean(it.get("title", {}).get("rendered", ""))
-        description = clean(re.sub(r"<[^>]+>", " ", it.get("excerpt", {}).get("rendered", "")))[:400]
+        content_html = (it.get("content") or {}).get("rendered", "")
+        description = _plain(it.get("excerpt", {}).get("rendered", ""))[:400]
+        if not description:  # bez zajawki bierzemy pierwszy akapit opisu
+            first = re.search(r"<p[^>]*>(.*?)</p>", content_html, flags=re.DOTALL | re.IGNORECASE)
+            description = _plain(first[1])[:300] if first else ""
         branch_ids = [int(b) for b in meta.get("events_to_branches_to", []) if str(b).isdigit()]
         venue = clean(meta.get("pimbp_event_alternative_location_name")) or next(
             (branches[b] for b in branch_ids if b in branches), "Biblioteka"
         )
         address = clean(meta.get("pimbp_event_alternative_location_address")) or None
         admission = (meta.get("pimbp_event_admission_type") or "").lower()
-        details = clean(meta.get("pimbp_event_admission_details"))
-        free = {"free": True, "paid": False}.get(admission)
+        details = _plain(meta.get("pimbp_event_admission_details"))
+        # „limited”: wstęp wolny, ale z zapisami i ograniczoną liczbą miejsc (tak pisze strona wydarzenia)
+        free = {"free": True, "paid": False, "limited": True}.get(admission)
         if free is None:
             free = detect_free(details or description)
+        if admission == "limited" and details:
+            description = clean(f"{description} {details}")[:500]
         cat_names = [categories[c] for c in it.get("kategoria_wydarzenia", []) if c in categories]
-        schedule = parse_schedule((it.get("content") or {}).get("rendered", ""), start)
+        schedule = parse_schedule(content_html, start)
         if len(schedule) >= 2:
             # cykl z harmonogramem: każdy termin to osobne wydarzenie, a wpis z zakresem dat zastępujemy nimi
             for when, label in schedule:

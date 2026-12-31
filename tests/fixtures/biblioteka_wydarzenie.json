@@ -63,24 +63,24 @@
   }
  },
  {
-  "id": 3,
+  "id": 4,
   "link": "https://www.biblioteka.rybnik.pl/wydarzenia/tu-czytamy-w-styczniu-2/",
   "title": {
    "rendered": "Tu czytamy w styczniu – ruszyły zapisy!"
   },
   "excerpt": {
-   "rendered": "<p>„Tu czytamy” to rodzinne warsztaty literacko-plastyczne, podczas których książka jest główną inspiracją do zabawy.</p>"
+   "rendered": ""
   },
   "content": {
-   "rendered": "<p>„Tu czytamy” to rodzinne warsztaty literacko-plastyczne. Zajęcia skierowane są dla dzieci w wieku 0-2, 3-6, 6+ oraz ich opiekunów.</p>\n<h2>Plan zajęć na styczeń:</h2>\n<ul>\n<li><strong>7 stycznia</strong> 10.00 Tu Czytamy 0-2</li>\n<li><strong>7 stycznia</strong> 17.00 Tu Czytamy 3-6</li>\n<li><strong>11 stycznia</strong> 17.00 Tu Czytamy 0-2</li>\n<li><strong>14 stycznia</strong> 17.00 – Tu Czytamy 3-6</li>\n<li><strong>30 stycznia</strong> 10.00 Tu Czytamy 3-6</li>\n<li><strong>30 stycznia</strong> 11.30 Tu Czytamy 6+</li>\n</ul>"
+   "rendered": "<p>„Tu czytamy” to rodzinne warsztaty literacko-plastyczne, podczas których książka jest główną inspiracją do zabawy. Zajęcia skierowane są dla dzieci w wieku 0-2, 3-6, 6+ oraz ich opiekunów. Przygotowujemy je kilka razy w miesiącu w Oddziale dla dzieci.</p>\n<p>Zajęcia prowadzą wymiennie Magdalena Biedrończyk i Agnieszka Blazy.</p>\n<h2 class=\"h4-size\">Plan zajęć na styczeń:</h2>\n<ul>\n<li><strong>7 stycznia</strong> 10.00 Tu Czytamy 0-2</li>\n<li><strong>7 stycznia</strong> 17.00 Tu Czytamy 3-6</li>\n<li><strong>11 stycznia</strong> 17.00 Tu Czytamy 0-2</li>\n<li><strong>14 stycznia</strong> 17.00 &#8211; Tu Czytamy 3-6</li>\n<li><strong>30 stycznia</strong> 10.00 Tu Czytamy 3-6</li>\n<li><strong>30 stycznia</strong> 11.30 Tu Czytamy 6+</li>\n</ul>\n"
   },
   "kategoria_wydarzenia": [],
   "meta_box": {
    "events_to_branches_to": [
     "268"
    ],
-   "pimbp_event_admission_type": "free",
-   "pimbp_event_admission_details": "Obowiązują zapisy",
+   "pimbp_event_admission_type": "limited",
+   "pimbp_event_admission_details": "<p>Liczba miejsc jest ograniczona. Zapisy pod nr <span>tel. 32 42 23 541 wew. 3</span> lub mailowo: <a href=\"mailto:wypozyczalnia.dzieci@biblioteka.rybnik.pl\">wypozyczalnia.dzieci@biblioteka.rybnik.pl</a><span>.</span></p>\n",
    "pimbp_event_alternative_location_name": "",
    "pimbp_event_alternative_location_address": "",
    "pimbp_event_date": "2027-01-07",
