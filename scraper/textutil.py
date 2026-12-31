@@ -125,3 +125,58 @@ def detect_district(*texts: str | None) -> str | None:
 
 
 DISTRICT_NAMES = [name for name, _ in _DISTRICTS]
+
+
+# --- godziny zapisane w tekście -----------------------------------------------------------------------------
+_H = r"(\d{1,2})(?:[:.](\d{2}))?"
+_HM = r"(\d{1,2})[:.](\d{2})"
+_SEP = r"\s*(?:[-–—]|do)\s*"
+# „godz. 18”, „godzina 15.00-16.00”, „g. 17:30”: słowo „godzina” wystarcza, minuty są opcjonalne
+_TIME_WORD = re.compile(r"(?<![\w])(?:godz(?:ina|inie|inach|\.)?|g\.)\s*(?:od\s*)?" + _H + "(?:" + _SEP + _H + ")?", re.I)
+# „o 17.00”, „początek 18:30”, „rozpocznie się o 19.00”: bez słowa „godzina” wymagamy minut, żeby nie łapać liczb
+_TIME_AT = re.compile(r"(?<![\w])(?:o|start(?:uje|ujemy)?(?:\s+o)?|pocz[ąa]tek(?:\s+o)?|rozpocz[ęe]cie(?:\s+o)?|rozpocznie\s+si[ęe]\s+o)\s+" + _HM + "(?:" + _SEP + _HM + r")?(?![\d:.]\d)", re.I)
+# zakres z dwukropkiem, np. „18:00–20:00” (z kropką mógłby to być zakres dat „10.01–12.01”)
+_TIME_RANGE_COLON = re.compile(r"(?<![\d.:])(\d{1,2}):(\d{2})\s*[-–—]\s*(\d{1,2}):(\d{2})(?![\d:.])")
+# godziny otwarcia i zapisów to nie początek wydarzenia
+_NOT_START = re.compile(r"czynn|otwart|otwarci|kasa|kas[iy]|biuro|sekretariat|zapis|dy[żz]ur|infolini", re.I)
+
+
+def _hm(h: str | None, m: str | None, *, dotted: bool = False) -> tuple[int, int] | None:
+    hour, minute = int(h), int(m or 0)
+    if not (0 <= hour < 24 and 0 <= minute < 60):
+        return None
+    if dotted and 1 <= minute <= 12:
+        return None  # „6.10”, „10.01” wygląda jak data
+    return hour, minute
+
+
+def find_start_times(text: str | None) -> list[tuple[tuple[int, int], tuple[int, int] | None]]:
+    """Godziny rozpoczęcia wzmiankowane w tekście, w kolejności występowania: [(start, koniec lub None)].
+
+    Rozpoznaje „godz. 18”, „o 17.00”, „początek 19:30”, „18:00–20:00”. Pomija godziny otwarcia, kasy i zapisów.
+    Nie zgaduje z gołych liczb, bo „17.00” bywa też ceną albo numerem."""
+    text = clean(text)
+    found: list[tuple[int, tuple[tuple[int, int], tuple[int, int] | None]]] = []
+    for rx in (_TIME_WORD, _TIME_AT, _TIME_RANGE_COLON):
+        for m in rx.finditer(text):
+            if _NOT_START.search(text[max(0, m.start() - 45): m.start()]):
+                continue
+            g = m.groups()
+            dotted = "." in m.group(0) and ":" not in m.group(0)
+            start = _hm(g[0], g[1], dotted=dotted) if rx is not _TIME_RANGE_COLON else _hm(g[0], g[1])
+            if start is None:
+                continue
+            end = None
+            if rx is _TIME_RANGE_COLON:
+                end = _hm(g[2], g[3])
+            elif g[2] is not None:
+                end = _hm(g[2], g[3], dotted=dotted)
+            if end is not None and end <= start:
+                end = None
+            found.append((m.start(), (start, end)))
+    found.sort(key=lambda x: x[0])
+    out: list[tuple[tuple[int, int], tuple[int, int] | None]] = []
+    for _, item in found:
+        if item not in out:
+            out.append(item)
+    return out

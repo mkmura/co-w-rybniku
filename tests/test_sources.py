@@ -758,3 +758,37 @@ def test_rybnicka_news_takes_time_from_the_sentence_with_the_first_date():
     para2 = ["Zapraszamy na koncert w niedzielę 3 stycznia. Kolejny odbędzie się 6 stycznia o 16.00."]
     ev2 = rn.build_event(art, {"title": "Koncerty z orkiestrą dętą", "paragraphs": para2}, date(2026, 12, 31))
     assert ev2 is not None and ev2.has_time is False
+
+
+def test_start_times_are_read_from_text_but_not_from_opening_hours_prices_or_dates():
+    from scraper.textutil import find_start_times as f
+
+    assert f("Godz. 15.00-16.00 dla maluchów. Godz. 16:30 dla starszych.") == [((15, 0), (16, 0)), ((16, 30), None)]
+    assert f("Koncert po mszy o 17.00 w kościele") == [((17, 0), None)]
+    assert f("Początek o 19:30, wstęp wolny") == [((19, 30), None)]
+    assert f("Warsztaty 18:00–20:00") == [((18, 0), (20, 0))]
+    assert f("Galeria czynna wt–czw 9–17, od godz. 10") == []
+    assert f("Kasa czynna od godz. 16, zapisy od godz. 8.00") == []
+    assert f("Wystawa 10.01-12.01, bilet 17.00 zł, spotkanie o 6.10") == []
+
+
+def test_pipeline_fills_missing_time_from_description_only_for_single_day_events():
+    from datetime import datetime
+
+    from scraper.model import TZ, Event
+    from scraper.pipeline import fill_time
+
+    day = datetime(2027, 2, 6, tzinfo=TZ)
+    ev = Event(title="Karnawał dla dzieci", start=day, source="dk_chwalowice", url="u", has_time=False,
+               description="Godz. 15.00-16.00 - dla dzieci 2-4 lat. Godz. 16:30 - dla dzieci 5-8 lat.")
+    out = fill_time(ev)
+    assert out.has_time and (out.start.hour, out.start.minute) == (15, 0) and out.end is None  # kilka grup: najwcześniejsza godzina
+
+    single = fill_time(Event(title="Spotkanie", start=day, source="x", url="u", has_time=False, description="Zaczynamy o 18.30."))
+    assert (single.start.hour, single.start.minute, single.has_time) == (18, 30, True)
+
+    exhibition = Event(title="Wystawa", start=day, end=datetime(2027, 3, 6, 23, 59, tzinfo=TZ), source="x", url="u",
+                       has_time=False, description="Wernisaż o 18.00, galeria czynna do 19.00.")
+    assert fill_time(exhibition).has_time is False  # wystawa wielodniowa nie ma jednej godziny
+    already = Event(title="Koncert", start=day.replace(hour=20), source="x", url="u", description="Początek o 19:00")
+    assert fill_time(already).start.hour == 20  # godzina z pola ma pierwszeństwo

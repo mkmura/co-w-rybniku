@@ -1,13 +1,14 @@
 """Łączenie źródeł: usuwanie duplikatów, sortowanie, eksport JSON i kalendarza .ics."""
 from __future__ import annotations
 
+from dataclasses import replace
 from datetime import datetime, timezone
 import re
 from difflib import SequenceMatcher
 
 from .ages import age_from_text
 from .model import Course, Event, set_price_fields
-from .textutil import norm
+from .textutil import find_start_times, norm
 
 
 def _similar(a: str, b: str) -> bool:
@@ -22,10 +23,28 @@ def _similar(a: str, b: str) -> bool:
     return SequenceMatcher(None, na, nb).ratio() >= 0.85
 
 
+def fill_time(ev: Event) -> Event:
+    """Wydarzenie bez godziny, której organizator nie podał w polu, ale wpisał ją w opisie („godz. 18”, „o 17.00”).
+
+    Dotyczy tylko wydarzeń jednodniowych: wystawa trwająca miesiąc nie ma jednej godziny rozpoczęcia. Gdy w tekście
+    jest kilka różnych godzin (grupy wiekowe), bierzemy najwcześniejszą i nie zgadujemy końca."""
+    if ev.has_time or (ev.end and ev.end.date() != ev.start.date()):
+        return ev
+    times = find_start_times(f"{ev.title}. {ev.description}")
+    if not times:
+        return ev
+    (h, m), end = min(times, key=lambda t: t[0])
+    if len({t[0] for t in times}) > 1:
+        end = None
+    start = ev.start.replace(hour=h, minute=m, second=0, microsecond=0)
+    new_end = ev.start.replace(hour=end[0], minute=end[1]) if end else None
+    return replace(ev, start=start, end=new_end if new_end and new_end > start else None, has_time=True)
+
+
 def merge(events: list[Event], priorities: dict[str, int]) -> list[dict]:
     """Zwraca listę słowników (gotowych do JSON). To samo wydarzenie z kilku źródeł
     (ta sama data i godzina oraz podobny tytuł) łączymy w jedno, z linkami do wszystkich źródeł."""
-    ordered = sorted(events, key=lambda e: -priorities.get(e.source, 0))
+    ordered = sorted((fill_time(e) for e in events), key=lambda e: -priorities.get(e.source, 0))
     groups: list[list[Event]] = []
     for ev in ordered:
         for group in groups:
