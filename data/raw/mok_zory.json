@@ -6,72 +6,12 @@
   "has_time": true,
   "source": "mok_zory",
   "url": "https://mok.zory.pl/wydarzenie-3935-sylwester_z_teatrem_zelaznym-szczegoly-782611.html",
-  "venue": "Spektakl",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Teatr i kabaret"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "Sylwester z Teatrem Żelaznym",
-  "start": "2026-12-31T22:00:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3935-sylwester_z_teatrem_zelaznym-szczegoly-782611.html",
   "venue": "Miejski Ośrodek Kultury w Żorach",
   "address": null,
   "district": null,
   "city": "Żory",
   "categories": [
    "Teatr i kabaret"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "1 2 3 4 5 Liczba wydarzeń: 1483",
-  "start": "2027-01-01T00:00:00+01:00",
-  "end": null,
-  "has_time": false,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenia-harmonogram.html",
-  "venue": "Następna strona ostatnia strona",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Inne"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "Potem i Hrabi na bis",
-  "start": "2027-01-06T16:00:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3945-potem_i_hrabi_na_bis-szczegoly-783099.html",
-  "venue": "Spektakl",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Inne"
   ],
   "free": null,
   "price": null,
@@ -106,52 +46,12 @@
   "has_time": true,
   "source": "mok_zory",
   "url": "https://mok.zory.pl/wydarzenie-3936-noworoczna_gala_z_szampanem-szczegoly-782846.html",
-  "venue": "Koncert",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Koncerty"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "Noworoczna Gala z szampanem",
-  "start": "2027-01-08T18:00:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3936-noworoczna_gala_z_szampanem-szczegoly-782846.html",
   "venue": "Miejski Ośrodek Kultury w Żorach",
   "address": null,
   "district": null,
   "city": "Żory",
   "categories": [
    "Koncerty"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "Szlagierowe marzenia",
-  "start": "2027-01-24T16:00:00+01:00",
-  "end": null,
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3937-szlagierowe_marzenia-szczegoly-782847.html",
-  "venue": "Koncert",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Inne"
   ],
   "free": null,
   "price": null,
