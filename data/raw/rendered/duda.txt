@@ -1,13 +1,28 @@
-# pobrano: 2026-12-19T13:40+01:00 (harmonogram odczytany z działającej strony przeglądarką w chmurze, układ odtworzony z jej drzewa dostępności, kolejne wersje pobiera GitHub Actions)
+# pobrano: 2026-12-31T13:53+01:00
 === MIEJSCE: Rybnik Boguszowice ===
-Zapisy
-UKRYJ FILTRY
+Przejdź do treści
+ZAPISY
+
 Miejsce
+
+1
+Online
+Katowice Zadole
+Katowice Śródmieście SP10
+Rybnik Boguszowice
+Rybnik Elektrownia
+Rybnik Yntka
+Wodny Park Tychy
+
 Dyscyplina
+
 Poziom
+
 Dzień
+
 Miejsce: Rybnik Boguszowice
-Wyświetlono 2 z 48 kursów.
+WYCZYŚĆ FILTRY
+Wyświetlono 2 z 46 kursów.
 CZWARTEK
 Pływanie
 17:00 – 17:45
@@ -25,15 +40,31 @@ ZAPISZ SIĘ
 10.09.2026 – 17.01.2027 (w trakcie)
 Pozostały 2 lekcje
 900 zł za całość
+
 === MIEJSCE: Rybnik Elektrownia ===
-Zapisy
-UKRYJ FILTRY
+Przejdź do treści
+ZAPISY
+
 Miejsce
+
+1
+Online
+Katowice Zadole
+Katowice Śródmieście SP10
+Rybnik Boguszowice
+Rybnik Elektrownia
+Rybnik Yntka
+Wodny Park Tychy
+
 Dyscyplina
+
 Poziom
+
 Dzień
+
 Miejsce: Rybnik Elektrownia
-Wyświetlono 6 z 48 kursów.
+WYCZYŚĆ FILTRY
+Wyświetlono 6 z 46 kursów.
 PIĄTEK
 Pływanie
 15:30 – 16:00
@@ -83,15 +114,31 @@ ZAPISZ SIĘ
 20.11.2026 – 26.02.2027 (w trakcie)
 Pozostało 6 lekcji
 540 zł za całość
+
 === MIEJSCE: Rybnik Yntka ===
-Zapisy
-UKRYJ FILTRY
+Przejdź do treści
+ZAPISY
+
 Miejsce
+
+1
+Online
+Katowice Zadole
+Katowice Śródmieście SP10
+Rybnik Boguszowice
+Rybnik Elektrownia
+Rybnik Yntka
+Wodny Park Tychy
+
 Dyscyplina
+
 Poziom
+
 Dzień
+
 Miejsce: Rybnik Yntka
-Wyświetlono 9 z 48 kursów.
+WYCZYŚĆ FILTRY
+Wyświetlono 9 z 46 kursów.
 PONIEDZIAŁEK
 Pływanie
 18:00 – 18:45
@@ -99,7 +146,7 @@ poniedziałki
 Poniedziałek 18.00 DOSKONALENIE pływania
 ZAPISZ SIĘ
 07.09.2026 – 17.01.2027 (w trakcie)
-Pozostały 3 lekcje
+Pozostały 2 lekcje
 900 zł za całość
 WTOREK
 Pływanie
@@ -108,16 +155,15 @@ wtorki, czwartki
 Akademia plywania Żabki
 ZAPISZ SIĘ
 08.09.2026 – 17.01.2027 (w trakcie)
-Pozostało 5 lekcji
-grudzień 2026: 420 zł za miesiąc
-styczeń 2027: 240 zł za miesiąc
+Pozostały 4 lekcje
+240 zł za miesiąc
 Pływanie
 18:00 – 18:45
 wtorki
 Wtorek 18.00 doskonalenie PLYWANIA
 ZAPISZ SIĘ
 08.09.2026 – 17.01.2027 (w trakcie)
-Pozostały 3 lekcje
+Pozostały 2 lekcje
 950 zł za całość
 Pływanie
 19:00 – 19:45
@@ -125,7 +171,7 @@ wtorki
 Wtorek 19.00 doskonalenie PLYWANIA
 ZAPISZ SIĘ
 08.09.2026 – 17.01.2027 (w trakcie)
-Pozostały 3 lekcje
+Pozostały 2 lekcje
 950 zł za całość
 ŚRODA
 Pływanie
@@ -134,7 +180,7 @@ Pływanie
 DOROSLI Środa 20.00 doskonalenie PLYWANIA DOROSLI
 ZAPISZ SIĘ
 09.09.2026 – 17.01.2027 (w trakcie)
-Pozostały 2 lekcje
+Pozostała 1 lekcja
 1 000 zł za całość
 CZWARTEK
 Pływanie
@@ -143,9 +189,8 @@ wtorki, czwartki
 Akademia plywania Żabki
 ZAPISZ SIĘ
 08.09.2026 – 17.01.2027 (w trakcie)
-Pozostało 5 lekcji
-grudzień 2026: 420 zł za miesiąc
-styczeń 2027: 240 zł za miesiąc
+Pozostały 4 lekcje
+240 zł za miesiąc
 PIĄTEK
 Pływanie
 18:00 – 18:45

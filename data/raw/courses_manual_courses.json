@@ -1,0 +1,4762 @@
+[
+ {
+  "title": "Sensoplastyka®",
+  "source": "manual_courses",
+  "url": "https://twojklubrodzica.pl/sensoplastyka-2/",
+  "provider": "Klub Rodzica w Rybniku",
+  "city": "Radlin",
+  "venue": "MOK Radlin (albo plener)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 8,
+  "age_max": 59,
+  "age_label": "8 mies.–4 lata",
+  "schedule": [],
+  "schedule_text": "Terminy zmieniają się co miesiąc, patrz grafik na stronie",
+  "price": "od 60 zł",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Swobodna zabawa z jadalnymi masami i fakturami dla niemowląt i małych dzieci z rodzicem. Zajęcia trwają godzinę w sali albo 1–2 godziny w plenerze.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://twojklubrodzica.pl/#grafik",
+  "note": "W grudniu zajęcia były w MOK Radlin. Sprawdź aktualny grafik u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "c36a91448172",
+  "price_min": 60.0,
+  "price_unit": null
+ },
+ {
+  "title": "Sensoplastyka®",
+  "source": "manual_courses",
+  "url": "https://twojklubrodzica.pl/sensoplastyka-rybnik-blog/",
+  "provider": "Klub Rodzica w Rybniku",
+  "city": "Rybnik",
+  "venue": "Formini",
+  "address": "ul. Chrobrego 25A",
+  "district": "Śródmieście",
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 8,
+  "age_max": 59,
+  "age_label": "8 mies.–4 lata",
+  "schedule": [],
+  "schedule_text": "Terminy zmieniają się co miesiąc, patrz grafik na stronie",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Swobodna zabawa z jadalnymi masami i fakturami dla niemowląt i małych dzieci z rodzicem. Starsze dzieci uczą się tu spontaniczności razem z maluchami.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://twojklubrodzica.pl/#grafik",
+  "note": "Według strony Klubu Rodzica zajęcia odbywają się w Formini (wpis z 2025 r.). Sprawdź aktualny grafik u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "9922230ad1cd",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Smyko Multisensoryka",
+  "source": "manual_courses",
+  "url": "https://twojklubrodzica.pl/smyko-multisensoryka-rybnik/",
+  "provider": "Klub Rodzica w Rybniku",
+  "city": "Rybnik",
+  "venue": "Formini",
+  "address": "ul. Chrobrego 25A",
+  "district": "Śródmieście",
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 9,
+  "age_max": 47,
+  "age_label": "9 mies.–3 lata",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "17:30",
+    "end": "18:30",
+    "note": "wg grafiku na grudzień"
+   },
+   {
+    "day": 2,
+    "start": "10:00",
+    "end": "11:00",
+    "note": "wg grafiku na grudzień"
+   }
+  ],
+  "schedule_text": "Cykliczne zajęcia co tydzień, około godziny. Terminy zmieniają się co miesiąc",
+  "price": "60 zł (45 zł w karnecie)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Wielozmysłowe zajęcia dla maluszków z rodzicem: stymulacja zmysłów, socjalizacja, nowe znajomości. Według strony zajęć odbywają się w każdą środę.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://twojklubrodzica.pl/#grafik",
+  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "88c83dc1d96d",
+  "price_min": 60.0,
+  "price_unit": null
+ },
+ {
+  "title": "Kreatywne Dzieciaki",
+  "source": "manual_courses",
+  "url": "https://www.maluchy.pl/imprezy_zajecia_dzieci/zajecia/kreatywne-dzieciaki-dla-dzieci-od-5-lat,4508.html",
+  "provider": "MAMINKA",
+  "city": "Rybnik",
+  "venue": "MAMINKA",
+  "address": "ul. Wysoka 15/17",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 60,
+  "age_max": 131,
+  "age_label": "5–10 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "ulgowa 30 zł",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Dzieci projektują i robią maskotki, biżuterię i dekoracje. Grupa w czwartki, możliwe też zajęcia indywidualne.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "f2b8a380f820",
+  "price_min": 30.0,
+  "price_unit": null
+ },
+ {
+  "title": "Twórcze Maluchy",
+  "source": "manual_courses",
+  "url": "https://www.maluchy.pl/imprezy_zajecia_dzieci/miasto/rybnik.html",
+  "provider": "MAMINKA",
+  "city": "Rybnik",
+  "venue": "MAMINKA",
+  "address": "ul. Wysoka 15/17",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 24,
+  "age_max": 59,
+  "age_label": "2–4 lata",
+  "schedule": [],
+  "schedule_text": "Dzień i godzina u organizatora",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Kreatywne zajęcia plastyczne dla małych dzieci w kameralnej grupie.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "46f3e4d7af10",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Kreatywne Rączki",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 24,
+  "age_max": 71,
+  "age_label": "2–5 lat",
+  "schedule": [],
+  "schedule_text": "Nie ma jej na liście zapisów na stronie, zapytaj organizatora o termin",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia ogólnorozwojowe i kreatywne z aktywnym udziałem rodzica. Zajęcia trwają 45 minut.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "59eea5a114c5",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Wesołe Nutki",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Muzyka"
+  ],
+  "age_min": null,
+  "age_max": 59,
+  "age_label": "do 4 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "17:00",
+    "end": "17:45",
+    "note": "dzieci chodzące do 2,5 roku"
+   },
+   {
+    "day": 3,
+    "start": "18:00",
+    "end": "18:45",
+    "note": "dzieci 2,5–4 lat"
+   }
+  ],
+  "schedule_text": null,
+  "price": "od 45 zł za zajęcia",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia umuzykalniające dla najmłodszych. Zajęcia trwają 45 minut.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Sklep organizatora podaje ceny od 45 do 80 zł. Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "f9421b4cede8",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Sensoplastyka®",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 6,
+  "age_max": 95,
+  "age_label": "6 mies.–7 lat",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "16:30",
+    "note": "dzieci siedzące, raczkujące, słabo chodzące"
+   },
+   {
+    "day": 4,
+    "start": "17:00",
+    "end": "17:45",
+    "note": "dzieci chodzące do 3 lat"
+   },
+   {
+    "day": 4,
+    "start": "18:15",
+    "end": "19:00",
+    "note": "dzieci 3–7 lat"
+   }
+  ],
+  "schedule_text": null,
+  "price": "60 zł za zajęcia (110 zł dla rodzeństwa)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Swobodna zabawa naturalnymi produktami, które pobudzają wszystkie zmysły. Zajęcia trwają 45 minut, dzieci się brudzą.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "21ef2fce760e",
+  "price_min": 60.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Tęczowa Kraina",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 24,
+  "age_max": 59,
+  "age_label": "2–4 lata",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "08:30",
+    "end": "12:30",
+    "note": "dni do wyboru"
+   },
+   {
+    "day": 1,
+    "start": "08:30",
+    "end": "12:30",
+    "note": "dni do wyboru"
+   },
+   {
+    "day": 2,
+    "start": "08:30",
+    "end": "12:30",
+    "note": "dni do wyboru"
+   },
+   {
+    "day": 3,
+    "start": "08:30",
+    "end": "12:30",
+    "note": "dni do wyboru"
+   },
+   {
+    "day": 4,
+    "start": "08:30",
+    "end": "12:30",
+    "note": "dni do wyboru"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Warsztaty ogólnorozwojowe: proste prace plastyczne, elementy kodowania i gra na instrumentach. Dziecko przychodzi 2, 3, 4 lub 5 dni w tygodniu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "2bf1b04a510b",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Mały Artysta (4–6 lat)",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia plastyczne.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "fd0c4e5c7a7e",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Mały Artysta (7–10 lat)",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 84,
+  "age_max": 131,
+  "age_label": "7–10 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": "18:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia plastyczne.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "914a1ee948a9",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Ręką wyczarowane",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 96,
+  "age_max": 155,
+  "age_label": "8–12 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "18:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia dla starszych dzieci. Opis zajęć nie był w odczytanym fragmencie strony.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "098186464494",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Kodowanie na Dywanie",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 2,
+    "start": "16:00",
+    "end": "17:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Kodowanie dla przedszkolaków.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "188d0e826c4c",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Dzieciaki na 5! (klasy 2–4)",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": "17:45",
+    "note": "klasa 4"
+   },
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "18:45",
+    "note": "klasa 3"
+   },
+   {
+    "day": 1,
+    "start": "17:00",
+    "end": "17:45",
+    "note": "klasa 2"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Grupy według klasy w szkole podstawowej. Opis zajęć nie był w odczytanym fragmencie strony.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Wiek podany jako klasa, nie jako lata. Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "5635dc956da0",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Kreatywne Gry i Zabawy (świetlica)",
+  "source": "manual_courses",
+  "url": "https://kd-kreatywnedzieci.pl/plan-zajec/",
+  "provider": "Kreatywne Dzieci",
+  "city": "Rybnik",
+  "venue": "Kreatywne Dzieci",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "19:00",
+    "note": null
+   },
+   {
+    "day": 1,
+    "start": "16:00",
+    "end": "19:00",
+    "note": null
+   },
+   {
+    "day": 2,
+    "start": "16:00",
+    "end": "19:00",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "19:00",
+    "note": null
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "19:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia świetlicowe po szkole, od poniedziałku do piątku. Strona nie podaje wieku w odczytanym fragmencie.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny i wiek z listy „Zapisz się na zajęcia” na stronie organizatora, odczytane 19.12.2026. Sama strona planu to grafika z tytułem „Plan zajęć 2025/2026”, więc przed zapisem sprawdź, czy grupa działa w tym sezonie (tel. 505 991 289, Pawilon Handlowy, 1. piętro). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "0088484183c2",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Dance4Kids: Okruszki",
+  "source": "manual_courses",
+  "url": "https://www.formini.eu/oferta/zobacz/11",
+  "provider": "Formini / Dance4Kids",
+  "city": "Rybnik",
+  "venue": "Formini",
+  "address": "ul. Chrobrego 25A",
+  "district": "Śródmieście",
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 19,
+  "age_max": 30,
+  "age_label": "19–30 mies.",
+  "schedule": [],
+  "schedule_text": "Dni i godziny na stronie organizatora",
+  "price": "od 65 zł/miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia ruchowe do muzyki z aktywnym udziałem rodzica lub opiekuna: motoryka, koordynacja, praca w grupie.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Cena z cennika podstawowego Dance4Kids (1 dziecko, 1 raz w tygodniu po 60 minut, 65 zł miesięcznie; rodzeństwo 95 zł za dwoje; więcej zajęć w tygodniu taniej za zajęcie). Grafik jest plikiem na stronie z salami zieloną, żółtą i niebieską i nie udało się go odczytać, a opis oferty ma nagłówek „Oferta 2024/25”. Wiek z opisu oferty. Dni i godziny sprawdź na formini.eu albo pod tel. 605 996 747 (pon–pt 15:00–20:00). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "a3028d106f87",
+  "price_min": 65.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Dance4Kids: Maluszki",
+  "source": "manual_courses",
+  "url": "https://www.formini.eu/oferta/zobacz/11",
+  "provider": "Formini / Dance4Kids",
+  "city": "Rybnik",
+  "venue": "Formini",
+  "address": "ul. Chrobrego 25A",
+  "district": "Śródmieście",
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 18,
+  "age_max": 71,
+  "age_label": "18 mies.–5 lat",
+  "schedule": [],
+  "schedule_text": "Dni i godziny na stronie organizatora",
+  "price": "od 65 zł/miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zabawy ruchowe i muzyczne inspirowane metodą Montessori. Pierwszy kontakt z tańcem, ruchem i rówieśnikami. Grupy 1,5–3, 3–4 i 4–5 lat.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Cena z cennika podstawowego Dance4Kids (1 dziecko, 1 raz w tygodniu po 60 minut, 65 zł miesięcznie; rodzeństwo 95 zł za dwoje; więcej zajęć w tygodniu taniej za zajęcie). Grafik jest plikiem na stronie z salami zieloną, żółtą i niebieską i nie udało się go odczytać, a opis oferty ma nagłówek „Oferta 2024/25”. Wiek z opisu oferty. Dni i godziny sprawdź na formini.eu albo pod tel. 605 996 747 (pon–pt 15:00–20:00). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "ba4976778e60",
+  "price_min": 65.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Dance4Kids: Mini Latino",
+  "source": "manual_courses",
+  "url": "https://www.formini.eu/oferta/zobacz/11",
+  "provider": "Formini / Dance4Kids",
+  "city": "Rybnik",
+  "venue": "Formini",
+  "address": "ul. Chrobrego 25A",
+  "district": "Śródmieście",
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 60,
+  "age_max": 95,
+  "age_label": "5–7 lat",
+  "schedule": [],
+  "schedule_text": "Dni i godziny na stronie organizatora",
+  "price": "od 65 zł/miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia taneczne w rytmach karaibskich dla najmłodszych tancerzy.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Cena z cennika podstawowego Dance4Kids (1 dziecko, 1 raz w tygodniu po 60 minut, 65 zł miesięcznie; rodzeństwo 95 zł za dwoje; więcej zajęć w tygodniu taniej za zajęcie). Grafik jest plikiem na stronie z salami zieloną, żółtą i niebieską i nie udało się go odczytać, a opis oferty ma nagłówek „Oferta 2024/25”. Wiek z opisu oferty. Dni i godziny sprawdź na formini.eu albo pod tel. 605 996 747 (pon–pt 15:00–20:00). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "0f8ab30593cb",
+  "price_min": 65.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Judo",
+  "source": "manual_courses",
+  "url": "http://www.judorybnik.pl/info/29/Zapisy.html",
+  "provider": "KS Polonia Rybnik",
+  "city": "Rybnik",
+  "venue": "Pawilon judo i szermierki MOSiR",
+  "address": "ul. Powstańców Śląskich 42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 60,
+  "age_max": null,
+  "age_label": "od 5 lat",
+  "schedule": [],
+  "schedule_text": "Plan grup: zapytaj w klubie (tel. 515 100 603). Sekretariat w pawilonie judo: pn–pt 16:00–19:30",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Dzieci od 5 lat. Najmłodsi zaczynają od zajęć Zabawa Judo, potem judo sportowe. Treningi w czterech miejscach: pawilon judo (Powstańców Śl. 42), aula ZS nr 3 (Orzepowicka 15A, Nowiny), SP 22 (Boczna 17) i SP 36 (Sztolniowa 29B, Boguszowice). Członkowie klubu mogą bezpłatnie pływać w soboty o 14:00 na pływalni obok pawilonu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Godziny sekretariatu, lokalizacje i zasady naboru z judorybnik.pl, odczytane 19.12.2026 z wyszukiwarki, bo strona nie otwiera się moim narzędziom. Godzin treningów poszczególnych grup nie udało się odczytać. Zapisy przez cały rok szkolny. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "c9f1de7ba986",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Szachy",
+  "source": "manual_courses",
+  "url": "https://mosir.rybnik.pl/aktywny-rybnik/sport-i-rekreacja/dyscypliny-indywidualne",
+  "provider": "Miejski Klub Szachowy w Rybniku",
+  "city": "Rybnik",
+  "venue": "Salki MOSiR",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Klub: pn 16–19, pozostałe dni 17–19. Nabór na początku roku szkolnego i w ciągu roku",
+  "price": "50 zł/mies. (40 zł kolejny członek rodziny)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Klub szachowy z młodzieżowymi zawodnikami. Katalog MOSiR nie podaje przedziału wieku uczestników.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Dane z katalogu klubów MOSiR, mogą być nieaktualne. Strona klubu: mksz.rybnik.pl. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "872ea7c96b1a",
+  "price_min": 50.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Szachy",
+  "source": "manual_courses",
+  "url": "https://mosir.rybnik.pl/aktywny-rybnik/sport-i-rekreacja/dyscypliny-indywidualne",
+  "provider": "KS Zefir Boguszowice",
+  "city": "Rybnik",
+  "venue": "Salka szkoleniowa MOSiR",
+  "address": "ul. Jastrzębska",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Terminy w klubie",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Klub szachowy z Boguszowic. Katalog MOSiR nie podaje terminów ani wieku uczestników.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Strona klubu: ksz-zefir.pl, e-mail zefir.boguszowice@gmail.com. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "5e9e5018b6db",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Ferie Zimowe – Półkolonie Zimowe 2027",
+  "source": "manual_courses",
+  "url": "https://dkboguszowice.pl/wydarzenie/ferie-zimowe-2027-polkolonie-dla-dzieci/",
+  "provider": "Dom Kultury w Rybniku - Boguszowicach",
+  "city": "Rybnik",
+  "venue": "Dom Kultury Boguszowice",
+  "address": "Plac Pokoju 1",
+  "district": "Boguszowice",
+  "categories": [
+   "Sztuka i rękodzieło",
+   "Ruch i sport"
+  ],
+  "age_min": 84,
+  "age_max": 155,
+  "age_label": "7–12 lat",
+  "schedule": [],
+  "schedule_text": "Opieka 7:30–16:30, program zajęć 8:00–15:00",
+  "price": "690 zł za turnus, 50 zł mniej za drugie i kolejne dziecko z rodziny",
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-29",
+  "kind": "półkolonie",
+  "turns": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "I turnus",
+    "age_min": null,
+    "age_max": null,
+    "age_label": null,
+    "price": null,
+    "note": null,
+    "price_min": null
+   },
+   {
+    "start": "2027-01-25",
+    "end": "2027-01-29",
+    "label": "II turnus",
+    "age_min": null,
+    "age_max": null,
+    "age_label": null,
+    "price": null,
+    "note": null,
+    "price_min": null
+   }
+  ],
+  "description": "W cenie: opieka wychowawców, codzienny obiad, warsztaty i materiały, wycieczki, transport, bilety wstępu i ubezpieczenie. Drugie śniadanie dziecko przynosi samo. W programie m.in. Palmiarnia w Gliwicach, Sztolnia Luiza w Zabrzu, kino i warsztaty z czekolady.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://strefazajec.pl/course/view/id/98646",
+  "note": "Zapisy online przez Strefę Zajęć, liczba miejsc jest ograniczona. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "14c1cd4b926d",
+  "price_min": 690.0,
+  "price_unit": "turnus"
+ },
+ {
+  "title": "Półkolonie „Zima w kolorach”",
+  "source": "manual_courses",
+  "url": "https://mok.radlin.pl/wydarzenia-harmonogram.html",
+  "provider": "Miejski Ośrodek Kultury w Radlinie",
+  "city": "Radlin",
+  "venue": "MOK Radlin",
+  "address": "ul. Mariacka 9",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Zajęcia 8:00–15:00",
+  "price": "450 zł",
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-22",
+  "kind": "półkolonie",
+  "turns": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": null,
+    "age_min": null,
+    "age_max": null,
+    "age_label": null,
+    "price": null,
+    "note": null,
+    "price_min": null
+   }
+  ],
+  "description": "W cenie: warsztaty, materiały plastyczne, wycieczka, seanse filmowe, wyjście na basen, drugie śniadania i obiady. Wiek uczestników nie jest podany.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Zapisy internetowo i w kasie MOK (ul. Mariacka 9). Dane wpisane ręcznie z ogłoszenia w prasie. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "1c978221addb",
+  "price_min": 450.0,
+  "price_unit": null
+ },
+ {
+  "title": "Półkolonie robotyczne Bricks 4 Kidz",
+  "source": "manual_courses",
+  "url": "https://bricks4kidz.pl/rybnik/nasze-aktywnosci/polkolonie/",
+  "provider": "Bricks 4 Kidz Rybnik",
+  "city": "Rybnik",
+  "venue": "Centrum Kreatywności B4K",
+  "address": "ul. Św. Jana 3",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 60,
+  "age_max": 143,
+  "age_label": "5–11 lat",
+  "schedule": [],
+  "schedule_text": "Opieka 7:00–17:00, dwóch animatorów",
+  "price": "870 zł za turnus, zniżka za rodzeństwo lub dwa turnusy: 40 zł",
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-29",
+  "kind": "półkolonie",
+  "turns": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "Robotyka dla Juniora",
+    "age_min": 60,
+    "age_max": 95,
+    "age_label": "5–7 lat",
+    "price": null,
+    "note": null,
+    "price_min": null
+   },
+   {
+    "start": "2027-01-25",
+    "end": "2027-01-29",
+    "label": "Młody Robotyk",
+    "age_min": 84,
+    "age_max": 143,
+    "age_label": "7–11 lat",
+    "price": null,
+    "note": null,
+    "price_min": null
+   }
+  ],
+  "description": "Klocki LEGO, robotyka i programowanie, każdy turnus ma inny temat. Terminy wakacji 2027 nie są jeszcze na stronie.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Telefon 531 792 829. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "c4de5cd051af",
+  "price_min": 870.0,
+  "price_unit": "turnus"
+ },
+ {
+  "title": "Półkolonie Twój Robot",
+  "source": "manual_courses",
+  "url": "https://twojrobot.pl/miasto/rybnik/polkolonie/",
+  "provider": "Twój Robot Rybnik",
+  "city": "Rybnik",
+  "venue": "Zespół Szkolno-Przedszkolny nr 7",
+  "address": "ul. Borki 37 D",
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 60,
+  "age_max": 167,
+  "age_label": "5–13 lat",
+  "schedule": [],
+  "schedule_text": "Zajęcia 8:30–16:30, świetlica 7:45–17:00 (75 zł za tydzień)",
+  "price": "od 959 zł za turnus",
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-22",
+  "kind": "półkolonie",
+  "turns": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "Aktywny Bystrzak",
+    "age_min": 84,
+    "age_max": 143,
+    "age_label": "7–11 lat",
+    "price": "959 zł (promocja do 22.12.2026)",
+    "note": null,
+    "price_min": 959.0
+   },
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "Cyfrowy Konstruktor",
+    "age_min": 96,
+    "age_max": 167,
+    "age_label": "8–13 lat",
+    "price": "1089 zł (promocja do 22.12.2026)",
+    "note": null,
+    "price_min": 1089.0
+   },
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "Pomysłowy Bystrzak",
+    "age_min": 60,
+    "age_max": 131,
+    "age_label": "5–10 lat",
+    "price": "1019 zł (promocja do 22.12.2026)",
+    "note": null,
+    "price_min": 1019.0
+   }
+  ],
+  "description": "Robotyka, konstruowanie i zajęcia cyfrowe w grupach dobranych do wieku. W cenie: 5 dni zajęć, wyżywienie (obiad, podwieczorek, woda), opieka instruktorów, dyplom, koszulka i gadżety DIY. Ceny promocyjne obowiązują do 22.12.2026.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Zapisy przez formularz na stronie, e-mail sekretariat@twojrobot.pl albo telefon 600 380 780. Zaliczka 350 zł w ciągu 2 dni od zapisu. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "1b8946694757",
+  "price_min": 959.0,
+  "price_unit": "turnus"
+ },
+ {
+  "title": "Akcja Zima na Yntce 2027",
+  "source": "manual_courses",
+  "url": "https://mosir.rybnik.pl/o-nas/wypoczynek-dzieci-1/polkolonie-2027",
+  "provider": "MOSiR Rybnik",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Terminy turnusów, wiek i cena: na stronie MOSiR",
+  "price": null,
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-31",
+  "kind": "półkolonie",
+  "turns": [],
+  "description": "Półkolonie MOSiR w czasie ferii zimowych. Zapisy ruszyły w grudniu 2026. Strona nie podaje jeszcze terminów turnusów, wieku ani ceny.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Telefon do MOSiR 32 422 78 39. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "077a543cec9b",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Akcja Zima na Nowinach 2027",
+  "source": "manual_courses",
+  "url": "https://mosir.rybnik.pl/o-nas/wypoczynek-dzieci-1/polkolonie-2027",
+  "provider": "MOSiR Rybnik",
+  "city": "Rybnik",
+  "venue": "Centrum Rekreacji i Rehabilitacji Bushido",
+  "address": null,
+  "district": "Maroko-Nowiny",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Terminy turnusów, wiek i cena: na stronie MOSiR",
+  "price": null,
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-31",
+  "kind": "półkolonie",
+  "turns": [],
+  "description": "Półkolonie MOSiR w czasie ferii zimowych. Zapisy ruszyły w grudniu 2026. Strona nie podaje jeszcze terminów turnusów, wieku ani ceny.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Telefon do MOSiR 32 422 78 39. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "1f65339ba5d9",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Rytmika i taniec ludowy od 3 lat",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Taniec",
+   "Muzyka"
+  ],
+  "age_min": 36,
+  "age_max": null,
+  "age_label": "od 3 lat",
+  "schedule": [],
+  "schedule_text": "Plan w PDF: grupy od poniedziałku do piątku od 15:30 i w soboty rano. Grupy mają nazwy bez wieku",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zespół Tańca Ludowego Przygoda działa od 1972 roku. Zajęcia rytmiki i tańca ludowego od 3 lat, dalej grupy dziecięce i młodzieżowe, także zespoły reprezentacyjne od 8 lat.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan zajęć jest w pliku PDF: przygoda-rybnik.pl/wp-content/uploads/2026/09/PLAN-ZAJEC-2026-taniec-wokal-instrumental.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "7af23a0ccf8d",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Taniec nowoczesny, śpiew i instrumenty",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Taniec",
+   "Muzyka"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Plan w PDF: grupy od poniedziałku do piątku od 15:30 i w soboty rano. Grupy mają nazwy bez wieku",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia wokalne, instrumentalne (m.in. gitara), chór oraz taniec nowoczesny i współczesny. Plan zajęć ma kilkadziesiąt grup, a wiek jest podany tylko w nazwach grup. W tym samym pliku jest też grupa Fotografia (wtorek).",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan zajęć jest w pliku PDF: przygoda-rybnik.pl/wp-content/uploads/2026/09/PLAN-ZAJEC-2026-taniec-wokal-instrumental.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "6fab10f84cf9",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Plamki 1 (plastyka)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 60,
+  "age_max": null,
+  "age_label": "od 5 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "15:30",
+    "end": "17:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Plastyka, pracownia Impresje.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "7189dcb87b23",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Plamki 2 (plastyka, 4–6 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "15:30",
+    "end": "16:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Plastyka, pracownia Impresje. W planie grupa Plamki 2 ma dwie godziny: ta dla 4–6 lat i druga od 5 lat.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "b6201e13fabd",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Plamki 2 (plastyka, od 5 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 60,
+  "age_max": null,
+  "age_label": "od 5 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "18:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Plastyka, pracownia Impresje. W planie grupa Plamki 2 ma dwie godziny: ta od 5 lat i druga dla 4–6 lat.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "9d851ea06606",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Małe Impresje (plastyka)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "17:15",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia plastyczne dla najmłodszych, pracownia Impresje.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "9398db134730",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Impresje 1 i 2 (plastyka, od 7 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 84,
+  "age_max": null,
+  "age_label": "od 7 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:15",
+    "end": "19:30",
+    "note": "grupa 1"
+   },
+   {
+    "day": 3,
+    "start": "17:30",
+    "end": "19:15",
+    "note": "grupa 2"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Plastyka, pracownia Impresje. Dwie osobne grupy.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "e6caf0730b4e",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Impresje 3 (plastyka, od 9 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 108,
+  "age_max": null,
+  "age_label": "od 9 lat",
+  "schedule": [
+   {
+    "day": 2,
+    "start": "17:00",
+    "end": "19:15",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Plastyka, pracownia Impresje.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "d0a06c3f4234",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Toczynki (ceramika, 4–5 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 48,
+  "age_max": 71,
+  "age_label": "4–5 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:30",
+    "note": null
+   },
+   {
+    "day": 2,
+    "start": "16:00",
+    "end": "17:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Ceramika, pracownia ceramiczna. W planie dwa terminy w tygodniu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "042f85df5cd3",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Porcelanki (ceramika, 6–8 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 72,
+  "age_max": 107,
+  "age_label": "6–8 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:30",
+    "end": "19:00",
+    "note": null
+   },
+   {
+    "day": 2,
+    "start": "17:30",
+    "end": "19:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Ceramika, pracownia ceramiczna. W planie dwa terminy w tygodniu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "568305f57ca3",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Ceramika 1 (od 8 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 96,
+  "age_max": null,
+  "age_label": "od 8 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "17:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Ceramika, pracownia ceramiczna.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "3fae70fad146",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Ceramika 2 (od 12 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 144,
+  "age_max": null,
+  "age_label": "od 12 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "17:30",
+    "end": "19:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Ceramika, pracownia ceramiczna.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "90cdd795644c",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Flora (od 6 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 72,
+  "age_max": null,
+  "age_label": "od 6 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "17:30",
+    "end": "19:45",
+    "note": "Flora 1"
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "17:30",
+    "note": "Flora 2"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Plastyka, Kraina Wyobraźni. W planie wiek podany jako „pow. 6 lat”.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "75d584eb2020",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Grafika (od 11 lat)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 132,
+  "age_max": null,
+  "age_label": "od 11 lat",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": "19:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Grafika, Kraina Wyobraźni. W planie wiek podany jako „pow. 11 lat”.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "a664c59a3af9",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Kogucik (plastyka)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": "19:15",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "17:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Kraina Wyobraźni. Plan nie podaje wieku grupy.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan nie podaje wieku grupy, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "5a8b36c0cdec",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Mała Abstrakcja (plastyka)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:00",
+    "end": "17:30",
+    "note": "grupa 1"
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "17:30",
+    "note": "grupa 2"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Pracownia Abstrakcja. Plan nie podaje wieku grup.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "6d52c6dff485",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Abstrakcja (plastyka)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "17:30",
+    "end": "19:45",
+    "note": "grupa 1"
+   },
+   {
+    "day": 2,
+    "start": "16:00",
+    "end": "19:45",
+    "note": "grupa 2"
+   },
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "19:00",
+    "note": "grupa 3"
+   },
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": "19:45",
+    "note": "grupa 4"
+   },
+   {
+    "day": 5,
+    "start": "09:00",
+    "end": "12:45",
+    "note": "grupa VIP"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Pracownia Abstrakcja, pięć grup. Plan nie podaje wieku grup.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "ca79178316d3",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Tkanina",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:30",
+    "note": null
+   },
+   {
+    "day": 0,
+    "start": "17:30",
+    "end": "19:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Pracownia Abstrakcja, dwie grupy w poniedziałek. Plan nie podaje wieku grup.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "00bdb65f5493",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Pętelka i Niteczka (pracownia krawiecka)",
+  "source": "manual_courses",
+  "url": "https://przygoda-rybnik.pl/zajecia/",
+  "provider": "Zespół Edukacyjno-Artystyczny Przygoda",
+  "city": "Rybnik",
+  "venue": null,
+  "address": "ul. Świerklańska 42a",
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:15",
+    "end": "18:30",
+    "note": "Pętelka 1"
+   },
+   {
+    "day": 0,
+    "start": "18:30",
+    "end": "20:00",
+    "note": "Niteczka 1"
+   },
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "17:30",
+    "note": "Pętelka 2"
+   },
+   {
+    "day": 1,
+    "start": "17:30",
+    "end": "19:00",
+    "note": "Niteczka 2"
+   },
+   {
+    "day": 3,
+    "start": "16:30",
+    "end": "18:00",
+    "note": "Niteczka 3"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Pracownia krawiecka, pięć grup. Plan nie podaje wieku grup.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://przygoda-rybnik.pl/rekrutacja-na-zajecia-na-rok-szkolny-2026-2027/",
+  "note": "Plan nie podaje wieku grup, zapytaj w sekretariacie. Godziny i wiek z planu na rok szkolny 2026/2027 (PDF), odczytane ze zrzutu tabeli 19.12.2026: przygoda-rybnik.pl/wp-content/uploads/2026/09/plan-2026-plastyka-ceramika.pdf. Przyjęcie wymaga wniosku złożonego w sekretariacie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "956e3687eff8",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Aerial Kids (akrobatyka na chuście)",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "16:50",
+    "note": "początkujący, duża sala"
+   },
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "18:50",
+    "note": "średni, duża sala"
+   },
+   {
+    "day": 1,
+    "start": "16:00",
+    "end": "16:50",
+    "note": "początkujący, duża sala"
+   },
+   {
+    "day": 1,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "zaawansowani, duża sala"
+   },
+   {
+    "day": 1,
+    "start": "18:00",
+    "end": "18:50",
+    "note": "średni, duża sala"
+   },
+   {
+    "day": 2,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "początkujący, duża sala"
+   },
+   {
+    "day": 3,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "początkujący, duża sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Akrobatyka w hamaku (chuście) dla początkujących. Wiek nie jest podany na stronie klubu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "b946bf423409",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Aerial Hoop Kids (koło cyrkowe)",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 96,
+  "age_max": null,
+  "age_label": "od 8 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "wszystkie poziomy, duża sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Ćwiczenia na kole cyrkowym od 8. roku życia, bo praca na kole wymaga lepszej kontroli chwytu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "2eef2cf2ef49",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Aerial Silk Kids (szarfa akrobatyczna)",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 4,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "początkujący, duża sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Szarfa akrobatyczna, trudniejsza od hamaka i koła. Polecana dzieciom, które już ćwiczyły. Wiek nie jest podany.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "aa0c8b070168",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Bungee Kids",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "W grafiku z 21–25.12.2026 nie ma zajęć „Bungee Kids”, jest tylko piątkowe Bungee 18:15 dla wszystkich poziomów",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia na linach bungee. Strona klubu wymienia je w ofercie dla dzieci, ale w grafiku z systemu FITSSEY nie ma osobnej grupy dziecięcej.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "c8e4fb60e562",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Pole Dance Kids",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Taniec"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:00",
+    "end": "16:50",
+    "note": "początkujący, mała sala"
+   },
+   {
+    "day": 2,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "początkujący, mała sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Ćwiczenia na drążku pionowym dla dzieci i nastolatków. Wiek nie jest podany na stronie klubu.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "2ccba7c64cec",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Akrobatyka sportowa dla dzieci",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:50",
+    "end": "17:40",
+    "note": "średni, mała sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Przewroty, mostki, stanie na rękach i skoki na materacach. Wiek nie jest podany.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "e0962eb1e85a",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Aerial Rodzic i Dziecko",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 3,
+    "start": "18:10",
+    "end": "19:00",
+    "note": "początkujący, duża sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia w duecie: rodzic i dziecko ćwiczą razem. Akceptowane karty Multisport, Medicover i FitProfit (wg artykułu o klubie).",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "ecff1aa810f6",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Piłka nożna: Piłkarskie przedszkole",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 48,
+  "age_max": 95,
+  "age_label": "4–7 lat",
+  "schedule": [],
+  "schedule_text": "Terminy: zapytaj klub, tel. 789 467 822",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zabawy z piłką dla najmłodszych w Rybnickiej Akademii Piłkarskiej. Nabór trwa cały rok, pierwszy trening próbny kosztuje 20 zł. Kontakt: 789 467 822.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Strona klubu nie podaje terminów przedszkola, tylko wiek (4–7 lat). Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "033ef21655e2",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Piłka nożna: Skrzat U6–U7",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:00",
+    "note": "U6 · Hala ILO, ul. Kościuszki 41"
+   },
+   {
+    "day": 0,
+    "start": "16:30",
+    "end": "17:30",
+    "note": "U7A · Hala SP3, ul. Wolna 17"
+   },
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "17:00",
+    "note": "U7B · Hala IILO, ul. Mikołowska 19"
+   },
+   {
+    "day": 2,
+    "start": "16:30",
+    "end": "17:30",
+    "note": "U7B · Hala SP5, ul. Różańskiego"
+   },
+   {
+    "day": 4,
+    "start": "18:00",
+    "end": "19:00",
+    "note": "U7A · Hala SP4, ul. Miarki 74"
+   }
+  ],
+  "schedule_text": null,
+  "price": "160 zł/m-c",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Skrzat U6 to rocznik 2021 i młodsi, U7 to rocznik 2020 i młodsi. Każde dziecko jest w jednej grupie (U6, U7A albo U7B) i trenuje w jej dwóch terminach. Nabór przez cały rok.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Grafik z tygodnia 4–8.01.2027 wg strony klubu. Druga sesja U6 jest niepewna: strona podaje „6.01 piątek”, a 6.01.2027 to środa, więc tu jej nie ma. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "33dbae22ce29",
+  "price_min": 160.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Piłka nożna: Żak U8",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 72,
+  "age_max": 95,
+  "age_label": "6–7 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:30",
+    "end": "17:45",
+    "note": "Hala Boguszowice, ul. Jastrzębska 3B"
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "17:15",
+    "note": "Hala SP2, ul. Wodzisławska 46"
+   }
+  ],
+  "schedule_text": null,
+  "price": "200 zł/m-c",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Rocznik 2019 i 2020. Składka 200 zł za miesiąc, rodzeństwo taniej: 290 zł za dwoje, 350 zł za troje.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Grafik z tygodnia 4–8.01.2027 wg strony klubu. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "9d833be45f08",
+  "price_min": 200.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Piłka nożna: Żak U9",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 84,
+  "age_max": 107,
+  "age_label": "7–8 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "18:30",
+    "end": "19:45",
+    "note": "U9A · Hala SP36, ul. Sztolniowa 29B"
+   },
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": "18:15",
+    "note": "U9B · Hala ILO, ul. Kościuszki 41"
+   },
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": "18:30",
+    "note": "U9C · Hala IILO, ul. Mikołowska 19"
+   },
+   {
+    "day": 2,
+    "start": "17:30",
+    "end": "19:00",
+    "note": "U9C · Hala SP5, ul. Różańskiego"
+   },
+   {
+    "day": 4,
+    "start": "16:15",
+    "end": "17:30",
+    "note": "U9A · Hala SP3, ul. Wolna 17"
+   },
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": "18:45",
+    "note": "U9B · Hala ILO, ul. Kościuszki 41"
+   }
+  ],
+  "schedule_text": null,
+  "price": "200 zł/m-c",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Rocznik 2018 i 2019, trzy grupy (A, B, C). Dziecko trenuje w jednej z nich, w dwóch terminach w tygodniu. Składka 200 zł za miesiąc.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Grafik z tygodnia 4–8.01.2027 wg strony klubu. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "7467d30f2635",
+  "price_min": 200.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Piłka nożna: Orlik U10–U11",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 108,
+  "age_max": 131,
+  "age_label": "9–10 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "15:45",
+    "end": "17:15",
+    "note": "U10A · Orlik SP10, ul. Grunwaldzka 18"
+   },
+   {
+    "day": 0,
+    "start": "17:30",
+    "end": "19:00",
+    "note": "U11 · Hala Niedobczyce, ul. Górnośląska 108"
+   },
+   {
+    "day": 1,
+    "start": "16:00",
+    "end": "17:30",
+    "note": "U10B · Orlik SP10, ul. Grunwaldzka 18"
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "17:30",
+    "note": "U10A · Hala SP5, ul. Różańskiego"
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "17:30",
+    "note": "U10B · Orlik SP10, ul. Grunwaldzka 18"
+   },
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": "19:00",
+    "note": "U11 · Hala Niedobczyce, ul. Górnośląska 108"
+   }
+  ],
+  "schedule_text": null,
+  "price": "200 zł/m-c",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Orlik U10 to rocznik 2017 (grupy A i B), Orlik U11 to rocznik 2016. Składka 200 zł za miesiąc.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Grafik z tygodnia 4–8.01.2027 wg strony klubu. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "f0a927d1e559",
+  "price_min": 200.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Piłka nożna: Młodzik U12–U13",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": "Kamień",
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 132,
+  "age_max": 155,
+  "age_label": "11–12 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "18:30",
+    "end": "20:00",
+    "note": "U12 · Boisko sztuczne Kamień, ul. Jodłowa 75G"
+   },
+   {
+    "day": 0,
+    "start": "19:00",
+    "end": "20:30",
+    "note": "U13A i U13B · Orlik Niedobczyce, ul. Górnośląska 112"
+   },
+   {
+    "day": 1,
+    "start": "18:30",
+    "end": "20:00",
+    "note": "U13A i U13B · Boisko sztuczne Kamień, ul. Jodłowa 75G"
+   },
+   {
+    "day": 3,
+    "start": "18:00",
+    "end": "19:30",
+    "note": "U13A i U13B · Boisko sztuczne Kamień, ul. Jodłowa 75G"
+   },
+   {
+    "day": 4,
+    "start": "17:00",
+    "end": "18:30",
+    "note": "U12 · Boisko sztuczne Kamień, ul. Jodłowa 75G"
+   }
+  ],
+  "schedule_text": null,
+  "price": "200 zł/m-c",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Młodzik U12 to rocznik 2015, U13 (grupy A i B) to rocznik 2014. Składka 200 zł za miesiąc.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Grafik z tygodnia 4–8.01.2027 wg strony klubu. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "e3586137150f",
+  "price_min": 200.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Piłka nożna: treningi bramkarskie",
+  "source": "manual_courses",
+  "url": "https://www.raprybnik.com/harmonogram",
+  "provider": "UKS RAP Rybnik",
+  "city": "Rybnik",
+  "venue": "Hale i boiska w Rybniku (adresy przy terminach)",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "17:30",
+    "note": "Orlik ILO, ul. Kościuszki 41"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Dodatkowe treningi dla bramkarzy akademii.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.raprybnik.com/nabory",
+  "note": "Strona klubu nie podaje wieku ani osobnej ceny. Grafik z tygodnia 4–8.01.2027 wg strony klubu. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "cd1f000c7c13",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Akademia piłkarska MTS Rybnik",
+  "source": "manual_courses",
+  "url": "https://mtsrybnik.pl/",
+  "provider": "MTS Rybnik",
+  "city": "Rybnik",
+  "venue": "Boisko treningowe",
+  "address": "ul. Za Torem 17",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Piłka nożna"
+  ],
+  "age_min": 60,
+  "age_max": 191,
+  "age_label": "5–15 lat",
+  "schedule": [],
+  "schedule_text": "Dni i godziny ustala trener przy zapisie. Dwa pierwsze treningi bezpłatnie",
+  "price": "150 zł/m-c",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Małe grupy: Debiutanci 5–8 lat (rocznik 2018–2021), grupa dziecięca 9–11 lat (2015–2017), młodzieżowa 12–15 lat (2011–2014). W składce ubezpieczenie NNW. Kontakt: 791 966 215 (telefon i WhatsApp).",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://mtsrybnik.pl/",
+  "note": "Wiek grup liczony wg rocznika. Nabór uzupełniający trwa. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "cb17a77d4713",
+  "price_min": 150.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Nauka pływania: Akademia Dobrej Formy",
+  "source": "manual_courses",
+  "url": "https://www.akademia.rybnik.pl/",
+  "provider": "Akademia Dobrej Formy",
+  "city": "Rybnik",
+  "venue": "Pływalnia Akwarium (MOSiR Boguszowice)",
+  "address": null,
+  "district": "Boguszowice",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 60,
+  "age_max": null,
+  "age_label": "od 5 lat",
+  "schedule": [],
+  "schedule_text": "Grupy w tygodniu i w weekendy, godziny przy zapisie",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Szkoła pływania na basenie: grupy początkujące i zaawansowane, od 5 lat. Zapisy tel. 509 418 601 albo przez formularz na stronie.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://akademia.rybnik.pl/zgloszenie/",
+  "note": "Strona nie podaje aktualnych cen ani godzin. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "b8a1097fa0d0",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Pozostałe szkoły pływania na pływalni Akwarium",
+  "source": "manual_courses",
+  "url": "https://mosir.rybnik.pl/obiekty/kompleks-akwarium-plywalnia/opis-obiektu",
+  "provider": "MOSiR Rybnik",
+  "city": "Rybnik",
+  "venue": "Pływalnia Akwarium (MOSiR Boguszowice)",
+  "address": null,
+  "district": "Boguszowice",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [],
+  "schedule_text": "Dni i godziny podają same firmy",
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Basen: naukę pływania prowadzą też firmy Nauczymy pływać (516 130 101), Skoczowski Sport (502 170 996), Swimmer (512 479 588) i KSR TKKF „Sokół” (601 878 959).",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "MOSiR podaje tylko listę firm z telefonami, bez wieku, dni i cen. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "9046ac9b6f8d",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Akrobatyka Mini (4–6 lat)",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "16:50",
+    "note": "początkujący, mała sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia akrobatyczne dla najmłodszych, początkujący.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "784722d04092",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Aerial Mini (4–6 lat)",
+  "source": "manual_courses",
+  "url": "https://magmafitness.pl/oferta/zajecia-dla-dzieci",
+  "provider": "Magma Fitness & Kids",
+  "city": "Rybnik",
+  "venue": "Magma Fitness & Kids",
+  "address": "ul. 3 Maja 7 (wejście od ul. Szarfanka)",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 48,
+  "age_max": 83,
+  "age_label": "4–6 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "16:40",
+    "note": "początkujący, duża sala"
+   }
+  ],
+  "schedule_text": "Grafik z systemu FITSSEY",
+  "price": "45 zł za zajęcia, 160 zł za 4 wejścia, 260 zł za 8 wejść",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Akrobatyka powietrzna dla najmłodszych, początkujący.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://app.fitssey.com/magmafitness/frontoffice",
+  "note": "Telefon 882 181 863. Grafik i cennik odczytane z publicznego systemu FITSSEY (tydzień 21–25.12.2026), w święta i ferie bywają zmiany. Karta Multisport (Plus, Senior, Student, Kids) jest obsługiwana w systemie zapisów. Na zajęcia z kategorii Fly (Aerial Hoop, Bungee, Aerial Stretching) klub każe dopłacić 15 zł za wejście albo 85 zł za miesiąc, a czy dopłata dotyczy zajęć dziecięcych, trzeba zapytać w klubie. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "1cebf5615a45",
+  "price_min": 45.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Judo: grupa naborowa maluchy (5–7 lat)",
+  "source": "manual_courses",
+  "url": "https://kejzateam.rybnik.pl/harmonogram-zajec",
+  "provider": "KS Kejza Team Rybnik",
+  "city": "Rybnik",
+  "venue": "Pawilon judo, 1. piętro",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 60,
+  "age_max": 95,
+  "age_label": "5–7 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "17:15",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "16:30",
+    "end": "17:15",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "150 zł za miesiąc (drugie dziecko 100 zł, kolejne za darmo)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Judo dla najmłodszych, grupa naborowa roku 2026/2027. Nabór trwa przez cały rok.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://kejzateam.rybnik.pl/zapisy-i-platnosc",
+  "note": "Grafik odczytany z obrazka na stronie klubu (wrzesień 2026/2027). Składka do 10. dnia miesiąca, przy zapisie deklaracja członkowska. Telefon 575 510 005. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "30eabf067a04",
+  "price_min": 150.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Judo: grupa naborowa starsza (8–11 lat)",
+  "source": "manual_courses",
+  "url": "https://kejzateam.rybnik.pl/harmonogram-zajec",
+  "provider": "KS Kejza Team Rybnik",
+  "city": "Rybnik",
+  "venue": "Pawilon judo, 1. piętro",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 96,
+  "age_max": 143,
+  "age_label": "8–11 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "17:30",
+    "end": "18:15",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "17:30",
+    "end": "18:15",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "150 zł za miesiąc (drugie dziecko 100 zł, kolejne za darmo)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Judo dla starszych dzieci, grupa naborowa roku 2026/2027. Nabór trwa przez cały rok.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://kejzateam.rybnik.pl/zapisy-i-platnosc",
+  "note": "Grafik odczytany z obrazka na stronie klubu (wrzesień 2026/2027). Składka do 10. dnia miesiąca, przy zapisie deklaracja członkowska. Telefon 575 510 005. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "0b9bc64bf5e7",
+  "price_min": 150.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Judo: grupy 1–6 (kontynuacja)",
+  "source": "manual_courses",
+  "url": "https://kejzateam.rybnik.pl/harmonogram-zajec",
+  "provider": "KS Kejza Team Rybnik",
+  "city": "Rybnik",
+  "venue": "Pawilon judo, 1. piętro",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:30",
+    "end": "17:45",
+    "note": "GR 4 i GR 5"
+   },
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "19:30",
+    "note": "GR 2"
+   },
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "20:00",
+    "note": "GR 1"
+   },
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "17:15",
+    "note": "GR 6"
+   },
+   {
+    "day": 1,
+    "start": "17:30",
+    "end": "18:45",
+    "note": "GR 3"
+   },
+   {
+    "day": 1,
+    "start": "19:00",
+    "end": "20:30",
+    "note": "GR 1"
+   },
+   {
+    "day": 2,
+    "start": "16:30",
+    "end": "17:45",
+    "note": "GR 4 i GR 5"
+   },
+   {
+    "day": 2,
+    "start": "18:00",
+    "end": "19:30",
+    "note": "GR 2"
+   },
+   {
+    "day": 2,
+    "start": "18:00",
+    "end": "20:00",
+    "note": "GR 1"
+   },
+   {
+    "day": 3,
+    "start": "16:30",
+    "end": "17:15",
+    "note": "GR 6"
+   },
+   {
+    "day": 3,
+    "start": "17:30",
+    "end": "18:45",
+    "note": "GR 3"
+   },
+   {
+    "day": 3,
+    "start": "19:00",
+    "end": "20:30",
+    "note": "GR 1"
+   },
+   {
+    "day": 4,
+    "start": "16:30",
+    "end": "18:00",
+    "note": "GR 2"
+   },
+   {
+    "day": 4,
+    "start": "18:00",
+    "end": "20:00",
+    "note": "GR 1"
+   },
+   {
+    "day": 5,
+    "start": "10:00",
+    "end": "12:00",
+    "note": "GR 1, po ustaleniu z trenerem"
+   }
+  ],
+  "schedule_text": null,
+  "price": "150 zł za miesiąc (drugie dziecko 100 zł, kolejne za darmo)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Grupy dla dzieci i młodzieży po pierwszym roku treningów. Klub nie podaje wieku poszczególnych grup, o przydziale decyduje trener.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://kejzateam.rybnik.pl/zapisy-i-platnosc",
+  "note": "Grafik odczytany z obrazka na stronie klubu (wrzesień 2026/2027). Składka do 10. dnia miesiąca, przy zapisie deklaracja członkowska. Telefon 575 510 005. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "a68cc1c4ff84",
+  "price_min": 150.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Judo: mamy i kobiety",
+  "source": "manual_courses",
+  "url": "https://kejzateam.rybnik.pl/harmonogram-zajec",
+  "provider": "KS Kejza Team Rybnik",
+  "city": "Rybnik",
+  "venue": "Pawilon judo, 1. piętro",
+  "address": "ul. Grunwaldzka 46",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "18:45",
+    "end": "19:45",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "18:45",
+    "end": "19:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Grupa dla mam i kobiet. Klub nie podaje wieku ani osobnej składki.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://kejzateam.rybnik.pl/zapisy-i-platnosc",
+  "note": "Grafik odczytany z obrazka na stronie klubu (wrzesień 2026/2027). Składka do 10. dnia miesiąca, przy zapisie deklaracja członkowska. Telefon 575 510 005. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "1143838dfd56",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Taniec nowoczesny / hip-hop (dzieci 7–9 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 84,
+  "age_max": 119,
+  "age_label": "7–9 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:00",
+    "end": null,
+    "note": null
+   },
+   {
+    "day": 2,
+    "start": "17:00",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "f319bbf3c86f",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Hip-hop / commercial dance (juniorzy 10–13 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 120,
+  "age_max": 167,
+  "age_label": "10–13 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": null,
+    "note": null
+   },
+   {
+    "day": 2,
+    "start": "18:00",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "9a307bbd5822",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Akrobatyka i gimnastyka (maluszki 3–6 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 36,
+  "age_max": 83,
+  "age_label": "3–6 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:15",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "1240f7645cae",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Taniec nowoczesny (maluszki 3–6 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 36,
+  "age_max": 83,
+  "age_label": "3–6 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "17:00",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "a0862028591a",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Akrobatyka i gimnastyka (dzieci 7–11 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 84,
+  "age_max": 143,
+  "age_label": "7–11 lat",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "17:30",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "b63154f40a9b",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Akrobatyka i gimnastyka (3–7 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Ruch i sport"
+  ],
+  "age_min": 36,
+  "age_max": 95,
+  "age_label": "3–7 lat",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "513534f917ff",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Taniec współczesny (7–11 lat)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 84,
+  "age_max": 143,
+  "age_label": "7–11 lat",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "18:30",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "4fae02264a75",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Mastersquad: grupy turniejowe (Kids i Junior)",
+  "source": "manual_courses",
+  "url": "https://www.masterworksds.com/rybnik",
+  "provider": "Masterworks Dance Studio",
+  "city": "Rybnik",
+  "venue": "Masterworks Dance Studio",
+  "address": "ul. Zebrzydowicka 24",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "19:00",
+    "end": null,
+    "note": "Mastersquad Junior"
+   },
+   {
+    "day": 1,
+    "start": "17:45",
+    "end": null,
+    "note": "Mastersquad Kids"
+   },
+   {
+    "day": 1,
+    "start": "18:45",
+    "end": null,
+    "note": "Mastersquad Junior"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zespoły turniejowe studia. Studio nie podaje wieku, o przyjęciu decyduje trener.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik odczytany ze strony studia (Rybnik), podane są tylko godziny rozpoczęcia. Ceny nie ma na stronie, zapisy i cennik: tel. 791 182 014. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "552073e60d62",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Nauka pływania: Lionki, Elektrownia Rybnik",
+  "source": "manual_courses",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "provider": "Lionki Strefa Aktywności",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:10",
+    "end": "18:00",
+    "note": "duży basen"
+   },
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "18:50",
+    "note": "duży basen"
+   },
+   {
+    "day": 0,
+    "start": "19:00",
+    "end": "19:50",
+    "note": "duży basen"
+   },
+   {
+    "day": 2,
+    "start": "16:00",
+    "end": "16:45",
+    "note": "duży basen"
+   },
+   {
+    "day": 2,
+    "start": "16:00",
+    "end": "16:50",
+    "note": "duży basen"
+   },
+   {
+    "day": 2,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "duży basen, 2 grupy"
+   },
+   {
+    "day": 2,
+    "start": "18:00",
+    "end": "18:50",
+    "note": "duży basen, 2 grupy"
+   },
+   {
+    "day": 2,
+    "start": "19:00",
+    "end": "19:50",
+    "note": "duży basen, 2 grupy"
+   },
+   {
+    "day": 3,
+    "start": "16:00",
+    "end": "16:45",
+    "note": "mały basen"
+   },
+   {
+    "day": 3,
+    "start": "17:00",
+    "end": "17:50",
+    "note": "duży basen, 2 grupy"
+   },
+   {
+    "day": 3,
+    "start": "18:00",
+    "end": "18:50",
+    "note": "duży basen, 2 grupy"
+   },
+   {
+    "day": 3,
+    "start": "19:00",
+    "end": "19:50",
+    "note": "duży basen, 2 grupy"
+   }
+  ],
+  "schedule_text": null,
+  "price": "420 zł za 10 lekcji",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pn 14.12.2026–08.03.2027 (w trakcie); śr 25.11.2026–03.03.2027 (w trakcie); cz 19.11.2026–18.02.2027 (w trakcie). Kurs 10 lekcji w grupach wg poziomu, od oswajania z wodą po doskonalenie techniki. Zapisy przez cały rok w systemie ActiveNow, tel. 883 160 848. Lekcje indywidualne: 140 zł za 45 min, 100 zł za 30 min.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Wiek grup nie jest podany, dzieci dobierane są wg umiejętności. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Przy części grup jest lista rezerwowa. Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "72fbc2ebb033",
+  "price_min": 420.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Nauka pływania: Lionki, pływalnia Akwarium",
+  "source": "manual_courses",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "provider": "Lionki Strefa Aktywności",
+  "city": "Rybnik",
+  "venue": "Pływalnia Akwarium (MOSiR Boguszowice)",
+  "address": null,
+  "district": "Boguszowice",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 4,
+    "start": "16:10",
+    "end": "17:00",
+    "note": "duży basen"
+   },
+   {
+    "day": 4,
+    "start": "17:10",
+    "end": "18:00",
+    "note": "duży basen"
+   }
+  ],
+  "schedule_text": null,
+  "price": "410 zł za 10 lekcji (duży basen)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 13.11.2026–29.01.2027 (w trakcie); pt 08.01–02.04.2027. Kurs 10 lekcji w grupach wg poziomu. Zapisy przez cały rok w systemie ActiveNow, tel. 883 160 848. Lekcje indywidualne: 140 zł za 45 min, 100 zł za 30 min.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Wiek grup nie jest podany, dzieci dobierane są wg umiejętności. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Przy części grup jest lista rezerwowa. Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "22fa90703ef3",
+  "price_min": 410.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Pływanie od 3 lat z rodzicem: Lionki, Elektrownia Rybnik",
+  "source": "manual_courses",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "provider": "Lionki Strefa Aktywności",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 36,
+  "age_max": null,
+  "age_label": "od 3 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:00",
+    "end": "16:30",
+    "note": "mały basen, rodzic w wodzie"
+   }
+  ],
+  "schedule_text": null,
+  "price": "510 zł za 10 lekcji z rodzicem",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pn 21.12.2026–15.03.2027 (w trakcie). Mały basen, rodzic jest w wodzie z dzieckiem. Kurs 10 lekcji. Zapisy w systemie ActiveNow, tel. 883 160 848.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Wiek: organizator pisze „od 3 r.ż.”, górnej granicy nie podaje. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Przy części grup jest lista rezerwowa. Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "ef7b0ac0ec20",
+  "price_min": 510.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Pływanie od 3 lat, mały basen: Lionki, pływalnia Akwarium",
+  "source": "manual_courses",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "provider": "Lionki Strefa Aktywności",
+  "city": "Rybnik",
+  "venue": "Pływalnia Akwarium (MOSiR Boguszowice)",
+  "address": null,
+  "district": "Boguszowice",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 36,
+  "age_max": null,
+  "age_label": "od 3 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "15:20",
+    "end": "16:00",
+    "note": "mały basen, z rodzicem w wodzie lub bez"
+   },
+   {
+    "day": 4,
+    "start": "15:20",
+    "end": "16:00",
+    "note": "mały basen, z rodzicem w wodzie lub bez"
+   }
+  ],
+  "schedule_text": null,
+  "price": "420 zł za 10 lekcji (z rodzicem w wodzie 490 zł)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: wt 05.01–23.03.2027; pt 08.01–26.03.2027. Mały basen, dziecko z rodzicem w wodzie albo samo. Kurs 10 lekcji. Zapisy w systemie ActiveNow, tel. 883 160 848.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Wiek: organizator pisze „od 3 r.ż.”, górnej granicy nie podaje. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Przy części grup jest lista rezerwowa. Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "80948a34ebb9",
+  "price_min": 420.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Pływanie maluchów 9–24 mies. z rodzicem: Lionki, Elektrownia Rybnik",
+  "source": "manual_courses",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "provider": "Lionki Strefa Aktywności",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 9,
+  "age_max": 24,
+  "age_label": "9–24 mies.",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "16:30",
+    "end": "17:00",
+    "note": "mały basen"
+   }
+  ],
+  "schedule_text": null,
+  "price": "510 zł za 10 lekcji z rodzicem",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pn 21.12.2026–15.03.2027 (w trakcie). Mały basen, rodzic w wodzie. Kurs 10 lekcji. Zapisy w systemie ActiveNow, tel. 883 160 848.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Wiek podany przez organizatora (9–24 m.ż.). Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Przy części grup jest lista rezerwowa. Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "5fd9eef5f425",
+  "price_min": 510.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Pływanie niemowląt Simby: Lionki, Elektrownia Rybnik",
+  "source": "manual_courses",
+  "url": "https://lionki-rybnik.pl/nauka-plywania/",
+  "provider": "Lionki Strefa Aktywności",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 3,
+  "age_max": 24,
+  "age_label": "3–24 mies.",
+  "schedule": [
+   {
+    "day": 3,
+    "start": "15:00",
+    "end": "15:30",
+    "note": "mały basen, od 3 mies."
+   },
+   {
+    "day": 3,
+    "start": "15:30",
+    "end": "16:00",
+    "note": "mały basen, od 6 mies., kontynuacja"
+   }
+  ],
+  "schedule_text": null,
+  "price": "510 zł za 10 lekcji z rodzicem",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: cz 19.11.2026–18.02.2027 (w trakcie). Niemowlęta z rodzicem w wodzie, mały basen. Zapisy w systemie ActiveNow, tel. 883 160 848.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Organizator podaje tylko dolną granicę (od 3 i od 6 m.ż.), górną granicę ustawiono na 24 mies., bo starsze maluchy mają osobną grupę. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Przy części grup jest lista rezerwowa. Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "efd79adc9ca2",
+  "price_min": 510.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Nauka pływania od 6 lat, poziom podstawowy: Szkoła Pływania Misiek",
+  "source": "manual_courses",
+  "url": "https://szkolamisiek.pl/kursy-plywania/",
+  "provider": "Szkoła Pływania Misiek",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 72,
+  "age_max": null,
+  "age_label": "od 6 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "18:45",
+    "note": "GR.1, nauka podstawowa, 2x w tygodniu"
+   },
+   {
+    "day": 1,
+    "start": "18:00",
+    "end": "18:45",
+    "note": "GR.2, nauka podstawowa, 2x w tygodniu"
+   },
+   {
+    "day": 2,
+    "start": "19:00",
+    "end": "19:45",
+    "note": "GR.1, nauka podstawowa, 2x w tygodniu"
+   },
+   {
+    "day": 4,
+    "start": "18:00",
+    "end": "18:45",
+    "note": "GR.2, nauka podstawowa, 2x w tygodniu"
+   },
+   {
+    "day": 5,
+    "start": "12:00",
+    "end": "12:45",
+    "note": "GR.3, nauka podstawowa, 2x w weekend"
+   },
+   {
+    "day": 6,
+    "start": "11:00",
+    "end": "11:45",
+    "note": "GR.3, nauka podstawowa, 2x w weekend"
+   }
+  ],
+  "schedule_text": null,
+  "price": "43 zł za lekcję (45 min, wstęp na pływalnię w cenie)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Poziom 1: oswajanie z wodą, oddychanie, pływanie na plecach i kraulem. Małe grupy, lekcje po 45 minut, część kursów 2 razy w tygodniu. Zapis w systemie ActiveNow lub tel. 507 746 167. Dla dorosłych 50 zł za lekcję.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://szkolamisiek.pl/kursy-plywania/",
+  "note": "Strona szkoły podaje tylko „Rybnik”, pływalnię Yntka podaje MOSiR na swojej stronie. Harmonogram nie rozdziela grup dziecięcych i dla dorosłych, zapytaj telefonicznie, które godziny są dla dzieci. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "58c968d0031f",
+  "price_min": 43.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Doskonalenie pływania od 6 lat: Szkoła Pływania Misiek",
+  "source": "manual_courses",
+  "url": "https://szkolamisiek.pl/kursy-plywania/",
+  "provider": "Szkoła Pływania Misiek",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 72,
+  "age_max": null,
+  "age_label": "od 6 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "19:00",
+    "end": "19:45",
+    "note": "doskonalenie"
+   },
+   {
+    "day": 4,
+    "start": "19:00",
+    "end": "19:45",
+    "note": "doskonalenie"
+   }
+  ],
+  "schedule_text": null,
+  "price": "43 zł za lekcję (45 min, wstęp na pływalnię w cenie)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Poziom 2: dla dzieci, które już pływają i chcą poprawić technikę oraz poznać nowe style. Zapis w systemie ActiveNow lub tel. 507 746 167. Dla dorosłych 50 zł za lekcję.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://szkolamisiek.pl/kursy-plywania/",
+  "note": "Strona szkoły podaje tylko „Rybnik”, pływalnię Yntka podaje MOSiR na swojej stronie. Harmonogram nie rozdziela grup dziecięcych i dla dorosłych, zapytaj telefonicznie, które godziny są dla dzieci. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "652abaf74d90",
+  "price_min": 43.0,
+  "price_unit": "zajęcia"
+ },
+ {
+  "title": "Amatorska sekcja pływacka: Szkoła Pływania Misiek",
+  "source": "manual_courses",
+  "url": "https://szkolamisiek.pl/kursy-plywania/",
+  "provider": "Szkoła Pływania Misiek",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "19:00",
+    "end": "19:45",
+    "note": "amatorska sekcja"
+   },
+   {
+    "day": 3,
+    "start": "19:00",
+    "end": "19:45",
+    "note": "amatorska sekcja"
+   },
+   {
+    "day": 5,
+    "start": "11:00",
+    "end": "11:45",
+    "note": "amatorska sekcja"
+   },
+   {
+    "day": 6,
+    "start": "10:00",
+    "end": "10:45",
+    "note": "amatorska sekcja"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Amatorska sekcja pływacka. Strona nie podaje wieku ani osobnej ceny (kurs dla dzieci od 6 lat to 43 zł za lekcję, dla dorosłych 50 zł). Zapis w systemie ActiveNow lub tel. 507 746 167.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://szkolamisiek.pl/kursy-plywania/",
+  "note": "Wiek i cenę sekcji trzeba sprawdzić u organizatora. Strona szkoły podaje tylko „Rybnik”, pływalnię Yntka podaje MOSiR na swojej stronie. Harmonogram nie rozdziela grup dziecięcych i dla dorosłych, zapytaj telefonicznie, które godziny są dla dzieci. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cenę i wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "1fe4b04ce147",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Pływanie niemowląt do 8 mies. z rodzicem: Duda Sport, Elektrownia",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/niemowleta",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 3,
+  "age_max": 8,
+  "age_label": "3–8 mies.",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "15:30",
+    "end": "16:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "540 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 20.11.2026–26.02.2027 (w trakcie). Zajęcia w płytkiej wodzie z instruktorem i jednym rodzicem w wodzie, od 3. miesiąca życia (po zagojeniu pępka). Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Dolną granicę (3 mies.) podaje strona szkoły, górną nazwa grupy („niemowlaki do 8 miesięcy”). Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "04a604e07151",
+  "price_min": 540.0,
+  "price_unit": null
+ },
+ {
+  "title": "Pływanie niemowląt 8–18 mies. z rodzicem: Duda Sport, Elektrownia",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/niemowleta",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 8,
+  "age_max": 18,
+  "age_label": "8–18 mies.",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": "16:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "540 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 20.11.2026–26.02.2027 (w trakcie). Zajęcia w płytkiej wodzie z instruktorem i jednym rodzicem w wodzie. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Wiek wzięty z nazwy grupy w systemie zapisów. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "65a1cad541bb",
+  "price_min": 540.0,
+  "price_unit": null
+ },
+ {
+  "title": "Pływanie dzieci 1,5–2,5 lat: Duda Sport, Elektrownia",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/niemowleta",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 18,
+  "age_max": 30,
+  "age_label": "18–30 mies.",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "16:30",
+    "end": "17:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "540 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 20.11.2026–26.02.2027 (w trakcie). Grupa dla najmłodszych, 30 minut w wodzie. Szkoła prowadzi zajęcia dla niemowląt i małych dzieci z jednym rodzicem w wodzie, w tej grupie zapytaj o to przy zapisie. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Wiek wzięty z nazwy grupy w systemie zapisów. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "b3e2e6b5c995",
+  "price_min": 540.0,
+  "price_unit": null
+ },
+ {
+  "title": "Pływanie dzieci 2,5–3,5 lat: Duda Sport, Elektrownia",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/niemowleta",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 30,
+  "age_max": 42,
+  "age_label": "30–42 mies.",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "17:00",
+    "end": "17:30",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "540 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 20.11.2026–26.02.2027 (w trakcie). Grupa dla małych dzieci, 30 minut w wodzie. Szkoła prowadzi zajęcia dla niemowląt i małych dzieci z jednym rodzicem w wodzie, w tej grupie zapytaj o to przy zapisie. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Wiek wzięty z nazwy grupy w systemie zapisów. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "74c4040bc574",
+  "price_min": 540.0,
+  "price_unit": null
+ },
+ {
+  "title": "Pływanie dzieci 3,5–5 lat: Duda Sport, Elektrownia",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/dzieci",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 42,
+  "age_max": 60,
+  "age_label": "42–60 mies.",
+  "schedule": [
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": "18:00",
+    "note": "z rodzicem w wodzie"
+   },
+   {
+    "day": 4,
+    "start": "18:00",
+    "end": "18:30",
+    "note": "bez rodzica w wodzie"
+   }
+  ],
+  "schedule_text": null,
+  "price": "540 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 20.11.2026–26.02.2027 (w trakcie). Dwie grupy po 30 minut: z rodzicem w wodzie i bez rodzica w wodzie. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Wiek wzięty z nazwy grupy w systemie zapisów. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "2a32b0264cc8",
+  "price_min": 540.0,
+  "price_unit": null
+ },
+ {
+  "title": "Akademia pływania Żabki 5–8 lat: Duda Sport, Yntka",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/dzieci",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 60,
+  "age_max": 107,
+  "age_label": "5–8 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "15:00",
+    "end": "16:00",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "15:00",
+    "end": "16:00",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "240 zł za miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: wt 08.09.2026–17.01.2027 (w trakcie); cz 08.09.2026–17.01.2027 (w trakcie). Zajęcia po 60 minut we wtorki i czwartki po południu. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Wiek podaje strona MOSiR, w systemie zapisów go nie ma. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "505ee219f6ae",
+  "price_min": 240.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Nauka pływania: Duda Sport, Yntka",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/dzieci",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 4,
+    "start": "18:00",
+    "end": "18:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "900 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pt 11.09.2026–17.01.2027 (w trakcie). Grupa nauki pływania, 45 minut. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "System zapisów nie podaje wieku grupy (strona szkoły: dzieci zwykle od 4–5 lat, są też grupy młodzieży i dorosłych), zapytaj przy zapisie. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "8d3249c84d52",
+  "price_min": 900.0,
+  "price_unit": null
+ },
+ {
+  "title": "Doskonalenie pływania: Duda Sport, Yntka",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/dzieci",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 0,
+    "start": "18:00",
+    "end": "18:45",
+    "note": null
+   },
+   {
+    "day": 1,
+    "start": "18:00",
+    "end": "18:45",
+    "note": null
+   },
+   {
+    "day": 1,
+    "start": "19:00",
+    "end": "19:45",
+    "note": null
+   },
+   {
+    "day": 4,
+    "start": "19:00",
+    "end": "19:45",
+    "note": null
+   },
+   {
+    "day": 5,
+    "start": "12:00",
+    "end": "12:45",
+    "note": null
+   },
+   {
+    "day": 5,
+    "start": "13:00",
+    "end": "13:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "900 zł za całość (w innych grupach do 950 zł)",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: pn 07.09.2026–17.01.2027 (w trakcie); wt 08.09.2026–17.01.2027 (w trakcie); pt 11.09.2026–17.01.2027 (w trakcie); sb 12.09.2026–17.01.2027 (w trakcie). Grupy doskonalenia techniki, 45 minut, w kilku terminach w tygodniu. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "System zapisów nie podaje wieku grup (strona szkoły: dzieci zwykle od 4–5 lat, są też grupy młodzieży i dorosłych), zapytaj przy zapisie. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "11854b3a4a3c",
+  "price_min": 900.0,
+  "price_unit": null
+ },
+ {
+  "title": "Doskonalenie pływania dla dorosłych: Duda Sport, Yntka",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/dzieci",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Yntka (MOSiR)",
+  "address": "ul. Powstańców Śląskich 40/42",
+  "district": "Śródmieście",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 216,
+  "age_max": null,
+  "age_label": "od 18 lat",
+  "schedule": [
+   {
+    "day": 2,
+    "start": "20:00",
+    "end": "20:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "1 000 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: śr 09.09.2026–17.01.2027 (w trakcie). Grupa doskonalenia dla dorosłych, 45 minut. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "Grupa dorosłych według nazwy w systemie zapisów. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "2bd697d9bfa7",
+  "price_min": 1000.0,
+  "price_unit": null
+ },
+ {
+  "title": "Nauka pływania: Duda Sport, pływalnia Akwarium",
+  "source": "manual_courses",
+  "url": "https://dudasport.com.pl/dzieci",
+  "provider": "Duda Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Akwarium (MOSiR Boguszowice)",
+  "address": null,
+  "district": "Boguszowice",
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 3,
+    "start": "17:00",
+    "end": "17:45",
+    "note": null
+   },
+   {
+    "day": 3,
+    "start": "18:00",
+    "end": "18:45",
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": "900 zł za całość",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Terminy kursów: cz 10.09.2026–17.01.2027 (w trakcie). Dwie grupy nauki pływania w czwartki, 45 minut. Zapisy w systemie ActiveNow albo tel. 792 666 159, 660 465 531.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://zapisy.activenow.pl/dudasport/",
+  "note": "System zapisów nie podaje wieku grup (strona szkoły: dzieci zwykle od 4–5 lat, są też grupy młodzieży i dorosłych), zapytaj przy zapisie. Harmonogram czytany automatycznie z systemu zapisów ActiveNow (stan z 31.12.2026). Cena z systemu zapisów zależy od kursu i liczby lekcji, wiek wpisano ręcznie, sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "599d645dddf6",
+  "price_min": 900.0,
+  "price_unit": null
+ },
+ {
+  "title": "Pływanie dzieci: Skoczowski Sport, Elektrownia",
+  "source": "manual_courses",
+  "url": "https://www.skoczowskisport.pl/oferta/nauka-plywania-dla-dzieci/",
+  "provider": "Skoczowski Sport",
+  "city": "Rybnik",
+  "venue": "Pływalnia Fundacji Elektrowni Rybnik",
+  "address": "ul. Podmiejska 47",
+  "district": null,
+  "categories": [
+   "Ruch i sport",
+   "Pływanie"
+  ],
+  "age_min": 48,
+  "age_max": null,
+  "age_label": "od 4 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "19:00",
+    "end": null,
+    "note": "mały basen, kurs dla dzieciaczków (zapisy z 10.11.2026)"
+   },
+   {
+    "day": 4,
+    "start": "16:00",
+    "end": null,
+    "note": "duży basen, doskonalenie dzieci (zapisy z 13.11.2026)"
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Nauka pływania dla dzieci od 4. roku życia na pływalni Fundacji Elektrowni Rybnik (firma uczy też na pływalni Akwarium). Zapisy i informacje: tel. 502 170 996.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": "https://www.skoczowskisport.pl/aktualnosci/",
+  "note": "Godziny wzięte z tytułów listopadowych ogłoszeń o zapisach, pełny harmonogram firma publikuje jako obrazek, a cen nie podaje. Wiek (od 4 lat) podaje strona firmy. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "59e6ceac4638",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Przedszkolaki (taniec)",
+  "source": "manual_courses",
+  "url": "https://szkolatancarondo.pl/grafiki-2/",
+  "provider": "Szkoła Tańca Rondo",
+  "city": "Rybnik",
+  "venue": "Szkoła Tańca Rondo",
+  "address": "ul. Wysoka 15",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 36,
+  "age_max": 83,
+  "age_label": "3–6 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:30",
+    "end": "17:15",
+    "note": "nabór, sala A"
+   }
+  ],
+  "schedule_text": null,
+  "price": "100 zł/miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia taneczne dla przedszkolaków, w grafiku z dopiskiem „nabór”. Strona szkoły pisze o dwóch grupach (od 3–4 i od 4–6 roku życia), a w grafiku jest jedna godzina.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik i cennik odczytane ze strony szkoły 19.12.2026; strona podaje też, że pierwsze zajęcia dla dzieci są za darmo. W grafiku są jeszcze grupy Juniorzy ST (pn 17:15–18:30) i Juniorzy LA (cz 17:15–18:30) bez podanego wieku i bez ceny w cenniku, o nie trzeba zapytać w szkole. Telefon 605 051 438. Karta Multisport: oficjalna wyszukiwarka Multisport (19.12.2026) pokazuje szkołę z kartami Kids, Classic KIDS i Light Kids oraz limitem „jedne zajęcia raz podczas jednej wizyty w obiekcie”. Strona szkoły nie pisze o Multisporcie, więc zapytaj, na które grupy dziecięce karta działa. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "a2052dffb2f1",
+  "price_min": 100.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Mix taneczny 7–12 lat",
+  "source": "manual_courses",
+  "url": "https://szkolatancarondo.pl/grafiki-2/",
+  "provider": "Szkoła Tańca Rondo",
+  "city": "Rybnik",
+  "venue": "Szkoła Tańca Rondo",
+  "address": "ul. Wysoka 15",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": 84,
+  "age_max": 155,
+  "age_label": "7–12 lat",
+  "schedule": [
+   {
+    "day": 0,
+    "start": "17:30",
+    "end": "18:30",
+    "note": "nabór, sala A"
+   }
+  ],
+  "schedule_text": null,
+  "price": "120 zł/miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Zajęcia taneczne dla dzieci 7–12 lat, w grafiku z dopiskiem „nabór”.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik i cennik odczytane ze strony szkoły 19.12.2026; strona podaje też, że pierwsze zajęcia dla dzieci są za darmo. W grafiku są jeszcze grupy Juniorzy ST (pn 17:15–18:30) i Juniorzy LA (cz 17:15–18:30) bez podanego wieku i bez ceny w cenniku, o nie trzeba zapytać w szkole. Telefon 605 051 438. Karta Multisport: oficjalna wyszukiwarka Multisport (19.12.2026) pokazuje szkołę z kartami Kids, Classic KIDS i Light Kids oraz limitem „jedne zajęcia raz podczas jednej wizyty w obiekcie”. Strona szkoły nie pisze o Multisporcie, więc zapytaj, na które grupy dziecięce karta działa. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "6dc563808d02",
+  "price_min": 120.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Mix taneczny (grupa kontynuacji)",
+  "source": "manual_courses",
+  "url": "https://szkolatancarondo.pl/grafiki-2/",
+  "provider": "Szkoła Tańca Rondo",
+  "city": "Rybnik",
+  "venue": "Szkoła Tańca Rondo",
+  "address": "ul. Wysoka 15",
+  "district": null,
+  "categories": [
+   "Taniec"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 1,
+    "start": "17:15",
+    "end": "18:15",
+    "note": "kontynuacja, sala A"
+   }
+  ],
+  "schedule_text": null,
+  "price": "120 zł/miesiąc",
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "Grupa, która już działa (w grafiku „kontynuacja”). Wieku grafik nie podaje.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Grafik i cennik odczytane ze strony szkoły 19.12.2026; strona podaje też, że pierwsze zajęcia dla dzieci są za darmo. W grafiku są jeszcze grupy Juniorzy ST (pn 17:15–18:30) i Juniorzy LA (cz 17:15–18:30) bez podanego wieku i bez ceny w cenniku, o nie trzeba zapytać w szkole. Telefon 605 051 438. Karta Multisport: oficjalna wyszukiwarka Multisport (19.12.2026) pokazuje szkołę z kartami Kids, Classic KIDS i Light Kids oraz limitem „jedne zajęcia raz podczas jednej wizyty w obiekcie”. Strona szkoły nie pisze o Multisporcie, więc zapytaj, na które grupy dziecięce karta działa. Dane wpisane ręcznie z publicznych stron i ogłoszeń. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": true,
+  "id": "25b379195cd5",
+  "price_min": 120.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "Ferie na Ignacym – półkolonie zimowe 2027",
+  "source": "manual_courses",
+  "url": "https://www.kopalniaignacy.pl/wydarzenia/ferie-na-ignacym-polkolonie-zimowe-2027/",
+  "provider": "Zabytkowa Kopalnia Ignacy",
+  "city": "Rybnik",
+  "venue": "Zabytkowa Kopalnia Ignacy",
+  "address": "ul. I. Mościckiego 3",
+  "district": "Niewiadom",
+  "categories": [
+   "Sztuka i rękodzieło",
+   "Ruch i sport"
+  ],
+  "age_min": 72,
+  "age_max": 179,
+  "age_label": "6–14 lat",
+  "schedule": [],
+  "schedule_text": "Codziennie 9:00–15:00 (w czwartek 8:00–16:00)",
+  "price": "550 zł za dziecko",
+  "free": null,
+  "starts": "2027-01-18",
+  "ends": "2027-01-22",
+  "kind": "półkolonie",
+  "turns": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-01-22",
+    "label": "Jeden turnus",
+    "age_min": null,
+    "age_max": null,
+    "age_label": null,
+    "price": null,
+    "note": null,
+    "price_min": null
+   }
+  ],
+  "description": "Program z tabeli na stronie. Poniedziałek: Kopalnia Ignacy (teatr Marka Żyły, warsztaty mydełkowe, prace ręczne w szybie Głowacki, SOWA, zajęcia ruchowe). Wtorek: Hype Play w Katowicach. Środa: kulig z pieczeniem kiełbasek w Wiśle. Czwartek: Alvernia Planet Nieporaz oraz Filmworld i Kino 360. Piątek: Zamek Piastowski w Raciborzu, zwiedzanie z przewodnikiem i wizyta w McDonald’s.",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Zapisy i płatność w kasie Kopalni Ignacy 4 stycznia 2027 (poniedziałek) od 8:00. Miejsca są ograniczone, decyduje kolejność zgłoszeń. Wyżywienie we własnym zakresie, tylko podczas kuligu organizator daje kiełbaski, chleb i herbatę. Dane wpisane ręcznie z publicznej strony. Sprawdź aktualność u organizatora.",
+  "manual": true,
+  "multisport": null,
+  "id": "b3211faaf2bd",
+  "price_min": 550.0,
+  "price_unit": null
+ }
+]

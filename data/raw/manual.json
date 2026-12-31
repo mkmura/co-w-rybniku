@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Koncert jubileuszowy Zespołu Edukacyjno-Artystycznego Przygoda",
+  "start": "2027-01-07T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "manual",
+  "url": "https://przygoda-rybnik.pl/",
+  "venue": null,
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Muzyka",
+   "Dla dzieci"
+  ],
+  "free": false,
+  "price": "bilet 50 zł",
+  "image": null,
+  "description": "Koncert jubileuszowy zespołów Przygody. Miejsce nie jest podane na stronie, więc sprawdź je u organizatora. Bilety w sekretariacie ZEA Przygoda, ul. Świerklańska 42a, tel. 32 422 63 76. Rok wnioskujemy z daty ogłoszenia.",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert jubileuszowy Zespołu Edukacyjno-Artystycznego Przygoda",
+  "start": "2027-01-09T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "manual",
+  "url": "https://przygoda-rybnik.pl/",
+  "venue": null,
+  "address": null,
+  "district": null,
+  "city": "Rybnik",
+  "categories": [
+   "Muzyka",
+   "Dla dzieci"
+  ],
+  "free": false,
+  "price": null,
+  "image": null,
+  "description": "Drugi koncert jubileuszowy. Cena biletu jest na stronie ucięta, a miejsce nie jest podane, więc sprawdź je u organizatora. Bilety w sekretariacie ZEA Przygoda, ul. Świerklańska 42a, tel. 32 422 63 76. Rok wnioskujemy z daty ogłoszenia.",
+  "ticket_url": null
+ }
+]
