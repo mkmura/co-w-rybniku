@@ -114,25 +114,35 @@ window.Zajecia = (() => {
     return "yes";
   }
 
+  // Rdzenie nazw dni, żeby „piątek”, „piątki” i „w piątkach” znajdowały zajęcia z terminem w piątek (kolejność jak w danych: 0 = poniedziałek).
+  const DAY_STEMS = ["poniedzial", "wtor", "srod", "czwart", "piat", "sobot", "niedziel"];
+  const dayOfWord = (w) => (w.length >= 4 ? DAY_STEMS.findIndex((stem) => w.startsWith(stem)) : -1);
+
   function passesBase(c) {
     if (state.city !== "all" && c.city !== state.city) return false;
     if (state.cats.size && !c.categories.some((x) => state.cats.has(x))) return false;
     if (state.ms && c.multisport !== true) return false;
     if (state.q) {
       const hay = fold([c.title, c.provider, c.venue, c.district, c.city, c.description, c.instructor, c.categories.join(" ")].join(" "));
-      if (!state.q.split(/\s+/).every((w) => hay.includes(fold(w)))) return false;
+      const ok = (w) => {
+        const f = fold(w);
+        const d = dayOfWord(f);
+        return hay.includes(f) || (d >= 0 && c.schedule.some((x) => x.day === d));
+      };
+      if (!state.q.split(/\s+/).every(ok)) return false;
     }
     return true;
   }
 
   function split() {
     const a = childMonths();
-    const out = { yes: [], unknown: [], unconfirmed: [], noDay: 0, total: 0 };
+    const out = { yes: [], unknown: [], unconfirmed: [], noDay: 0, total: 0, ageHidden: 0 };
     for (const c of COURSES) {
       if (!passesBase(c)) continue;
       let status = ageStatus(c, a);
       const price = Shared.priceStatus(c.price_min, c.free, Shared.parsePrice(state.price));
-      if (status === "no" || price === "no") continue;
+      if (status === "no") { if (a != null) out.ageHidden++; continue; } // bez wpisanego wieku „no” znaczy tylko: zajęcia dla dorosłych
+      if (price === "no") continue;
       if (c.unconfirmed) { out.unconfirmed.push(c); continue; } // możliwe, że teraz nie działają: osobna grupa na dole
       if (price === "unknown") status = "unknown"; // bez ceny nie wiadomo, czy mieści się w limicie
       out.total++;
@@ -266,6 +276,7 @@ window.Zajecia = (() => {
     const base = `${lead.length ? `Dla ${lead.join(", ")}: ` : ""}${res.yes.length} ${pluralCourses(res.yes.length)}${unknown}${skipped}`;
     const multi = [...res.yes, ...res.unknown].some((c) => new Set(c.schedule.map((x) => x.day).filter((d) => !state.days.size || state.days.has(d))).size > 1);
     let text = base + (base.endsWith(".") ? "" : ".");
+    if (res.ageHidden) text += ` Ukryto ${res.ageHidden} ${pluralCourses(res.ageHidden)} spoza tego wieku.`;
     if (state.ms) text += " Tylko zajęcia, przy których organizator albo oficjalna wyszukiwarka Multisport podaje, że karta jest przyjmowana.";
     if (limit != null) text += " Ceny bywają za miesiąc albo za jedno zajęcie, więc sprawdź jednostkę przy cenie.";
     if (multi) text += " Zajęcia na kilka dni stoją pod każdym z nich.";
