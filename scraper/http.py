@@ -47,4 +47,11 @@ def get_text(url: str, **kwargs) -> str:
 def get_json(url: str, **kwargs):
     # Niektóre serwisy (np. rybnik.eu/json) oddają JSON z nagłówkiem text/html.
     resp = get(url, **kwargs)
-    return json.loads(resp.content.decode("utf-8-sig"))
+    try:
+        return json.loads(resp.content.decode("utf-8-sig"))
+    except ValueError as exc:
+        # Gdy serwis zamiast JSON-a oddaje stronę blokady albo błąd, log w Actions pokazuje, co przyszło.
+        head = " ".join(resp.text[:200].split())
+        raise RuntimeError(
+            f"{url}: odpowiedź nie jest JSON-em (HTTP {resp.status_code}, {resp.headers.get('Content-Type')}, {len(resp.content)} B): {head!r}"
+        ) from exc

@@ -206,7 +206,9 @@ class FocusPark(Source):
 
     def fetch(self, now: datetime) -> list[Event]:
         today = now.date()
-        cards = [c for c in parse_list(http.get_text(LIST_URL)) if (d := parse_card_dates(c.date_text)) and d[1] >= today]
+        all_cards = parse_list(http.get_text(LIST_URL))
+        cards = [c for c in all_cards if (d := parse_card_dates(c.date_text)) and d[1] >= today]
+        print(f"  [focus_park] kafelków na liście: {len(all_cards)}, z przyszłą datą: {len(cards)}")
         events: list[Event] = []
         for card in cards[:MAX_PAGES]:
             try:

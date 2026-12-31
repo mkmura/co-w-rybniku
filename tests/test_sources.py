@@ -616,3 +616,33 @@ def test_http_client_sends_ascii_headers_to_a_real_server():
     http.USER_AGENT.encode("ascii")
     for value in http.session().headers.values():
         str(value).encode("ascii")
+
+
+def test_http_get_json_explains_a_non_json_answer():
+    import threading
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+
+    import pytest
+
+    from scraper import http
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+            self.end_headers()
+            self.wfile.write(b"<html><title>Just a moment...</title></html>")
+
+        def log_message(self, *args):
+            pass
+
+    server = HTTPServer(("127.0.0.1", 0), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    old_pause, http.PAUSE = http.PAUSE, 0
+    try:
+        with pytest.raises(RuntimeError) as err:
+            http.get_json(f"http://127.0.0.1:{server.server_port}/json")
+    finally:
+        http.PAUSE = old_pause
+        server.shutdown()
+    assert "nie jest JSON-em" in str(err.value) and "HTTP 200" in str(err.value) and "Just a moment" in str(err.value)
