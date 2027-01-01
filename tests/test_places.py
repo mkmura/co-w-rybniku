@@ -39,6 +39,20 @@ def test_known_points_are_where_they_should_be():
     utopiec = place("utopiec")
     assert utopiec["town"] == "Brenna" and 49.6 < utopiec["lat"] < 49.7   # szlak Utopca jest w Brennej, nie w Ustroniu
 
+    # małe miejsca: zagroda w Kamieniu jest w Rybniku, gród stoi w Arboretum w Raciborzu (kilkadziesiąt metrów od siebie)
+    zagroda = place("zagroda_3_siostry")
+    assert places.distance_km(zagroda["lat"], zagroda["lon"]) < 10
+    grod, arboretum = place("raciborski_grod"), place("arboretum")
+    assert places.distance_km(grod["lat"], grod["lon"], (arboretum["lat"], arboretum["lon"])) < 0.5
+    assert 25 < places.distance_km(place("warownia_pszczyna")["lat"], place("warownia_pszczyna")["lon"]) < 40  # Pszczyna
+
+
+def test_arboretum_does_not_promise_a_closed_mini_zoo():
+    # mini ZOO w raciborskim Arboretum jest zamknięte na przebudowę: opis ma to mówić, a godziny nie mogą go obiecywać
+    a = place("arboretum")
+    assert "zamknięte" in a["blurb"]
+    assert "mini zoo" not in a.get("hours", "").lower()
+
 
 def test_distance_is_a_straight_line_in_km():
     assert round(places.distance_km(50.2649, 19.0238)) in range(38, 44)   # Katowice

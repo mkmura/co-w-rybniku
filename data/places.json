@@ -1,5 +1,5 @@
 {
-  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny.",
+  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax i Rybaczówka mają pinezkę z wizytówki w Mapach Google (kod plus), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny.",
   "updated": "2027-01-01",
   "places": [
     {
@@ -420,10 +420,10 @@
       "lat": 50.096045, "lon": 18.263285,
       "indoor": "out",
       "free": true,
-      "blurb": "Ogród botaniczny w lesie Obora: Zaczarowany Ogród oglądany z platformy, kolekcje roślin, plac zabaw i mini ZOO z ptakami i ssakami.",
-      "hours": "Arboretum od świtu do zmroku. Mini ZOO wtorek–niedziela: latem 10–18, zimą 8–16.",
+      "blurb": "Ogród botaniczny w lesie Obora, wstęp bezpłatny: Zaczarowany Ogród (roślinny labirynt oglądany z platformy), kolekcje roślin, ścieżki i plac zabaw. Mini ZOO jest zamknięte na przebudowę. Lokalne media zapowiadają jego ponowne otwarcie wiosną 2027.",
+      "hours": "Zaczarowany Ogród: codziennie od 7:00 do zmierzchu.",
       "url": "http://www.arboretum-raciborz.com.pl",
-      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/nature/3825/arboretum-bramy-morawskiej-w-raciborzu"},
+      "source": {"label": "arboretum-raciborz.com.pl", "url": "https://www.arboretum-raciborz.com.pl/"},
       "checked": "2027-01-01"
     },
     {
@@ -495,6 +495,116 @@
       "season": "Portal podaje, że kolejka działa cały rok.",
       "url": "http://parkslaski.pl/3-parkslaski-kolej-linowa-elka",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/pl-PL/Poi/Pokaz/257250/5948/kolejka-linowa-elka"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "zagroda_3_siostry",
+      "name": "Zagroda 3 Siostry",
+      "kind": "Zoo i zwierzęta",
+      "town": "Rybnik-Kamień",
+      "address": "ul. Jodłowa 91, Rybnik-Kamień",
+      "lat": 50.137629, "lon": 18.586401,
+      "indoor": "out",
+      "blurb": "Kameralna, rodzinna zagroda na skraju lasu: alpaki, kozy, owce i inne zwierzęta, m.in. kapibara Wiesio. Zwierzęta można obserwować, głaskać i karmić przygotowanymi przysmakami. Jest mały plac zabaw.",
+      "season": "Przez cały rok, ale zagroda jest otwarta tylko w wybrane dni. Aktualne terminy podaje jej Facebook.",
+      "url": "https://www.facebook.com/p/Zagroda_3siostry-100063509713180",
+      "source": {"label": "zdzieckiem.slaskie.travel", "url": "https://zdzieckiem.slaskie.travel/nature/1019441/zagroda-3-siostry-w-rybniku"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "rybaczowka_wodzislaw",
+      "name": "Rybaczówka: restauracja i mini zoo",
+      "kind": "Zoo i zwierzęta",
+      "town": "Wodzisław Śląski",
+      "address": "ul. Młodzieżowa 254, Wodzisław Śląski",
+      "lat": 50.016312, "lon": 18.367687,
+      "indoor": "both",
+      "blurb": "Restauracja rybna nad stawem z małym zoo: kózki, bawoły, świnki, krówki, króliki, chomiki i ptaki. Dla dzieci jest też plac zabaw z trampoliną i piaskownicą. Godziny i zasady wstępu do zoo sprawdź na Facebooku obiektu.",
+      "url": "https://www.facebook.com/Rybacz%C3%B3wka-restauracjamini-zoo-1382859055294063/",
+      "source": {"label": "pomyslowirodzice.pl", "url": "https://pomyslowirodzice.pl/zoo-i-mini-zoo/wodzislaw-slaski/rybaczowka-restauracja-mini-zoo-1"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "aquabrax_szymocice",
+      "name": "Stadnina KJ Szymocice (Aqua Brax)",
+      "kind": "Zoo i zwierzęta",
+      "town": "Szymocice (gm. Nędza)",
+      "address": "Szymocice, gm. Nędza. Strona stadniny podaje ul. Boczna 2, a Mapy Google ul. Gliwicka 37 (pinezka wg Map Google)",
+      "lat": 50.146937, "lon": 18.341062,
+      "indoor": "out",
+      "blurb": "Stadnina z ofertą dla najmłodszych: spacerki na kucykach z elementami gimnastyki, kucykowe przedszkole, oprowadzanki na koniach i kucykach, lekcje na lonży i urodzinki w siodle. Przed wizytą zadzwoń (numer jest na stronie stadniny). Gdy nikt nie odbiera, prawdopodobnie trwają zajęcia.",
+      "url": "https://aquabrax.pl/stadnina-koni",
+      "source": {"label": "aquabrax.pl", "url": "https://aquabrax.pl/stadnina-koni"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "u_kaczyny_rogow",
+      "name": "Ośrodek Jeździecki „U Kaczyny” w Rogowie",
+      "kind": "Zoo i zwierzęta",
+      "town": "Rogów (gm. Gorzyce)",
+      "address": "ul. Leśna 12, Rogów",
+      "lat": 49.988394, "lon": 18.362147,
+      "indoor": "out",
+      "blurb": "Stadnina w Parku Leśnym koło Wodzisławia. Dla najmłodszych są oprowadzanki (konia prowadzi instruktor), początkujący jeżdżą na lonży albo w zastępie. W ofercie są też przejażdżki bryczką i hipoterapia.",
+      "hours": "Do uzgodnienia telefonicznie. Orientacyjnie: wtorek, czwartek, piątek 15–19, sobota i niedziela 14–18.",
+      "url": "https://slaskie.travel/poi/15552/osrodek-jezdziecki-w-parku-lesnym-u-kaczyny-w-rogo",
+      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/15552/osrodek-jezdziecki-w-parku-lesnym-u-kaczyny-w-rogo"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "stajnia_na_gorce",
+      "name": "Stajnia na Górce w Marklowicach",
+      "kind": "Zoo i zwierzęta",
+      "town": "Marklowice",
+      "address": "ul. Porzeczkowa 18, Marklowice",
+      "lat": 50.013556, "lon": 18.499211,
+      "indoor": "both",
+      "blurb": "Gospodarstwo agroturystyczne z całoroczną nauką jazdy konnej, także dla dzieci (na maneżu, w hali lub w terenie, początkujący na lonży). Wśród kilkunastu koni są kuce felińskie. Dzieci mają własny basenik i plac zabaw. Przed przyjazdem skontaktuj się ze stajnią.",
+      "url": "http://www.stajnia.eu",
+      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/2278/the-agritourism-farm-stajnia-na-gorce-in-marklowic"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "raciborski_grod",
+      "name": "Raciborski Gród Średniowieczny",
+      "kind": "Muzea i zabytki",
+      "town": "Racibórz",
+      "address": "ul. Markowicka 13, Racibórz (teren Arboretum)",
+      "lat": 50.095722, "lon": 18.262728,
+      "indoor": "out",
+      "free": true,
+      "blurb": "Odtworzony wczesnośredniowieczny gród w lesie Obora. Przy zwiedzaniu indywidualnym można postrzelać z łuku, są warsztaty dawnych rzemiosł i snycerskie oraz Grodowa Karczma. Organizują też średniowieczne urodziny dla dzieci. Wstęp jest bezpłatny.",
+      "season": "Tylko w sezonie: od początku maja do końca września, w soboty, niedziele i dni wolne od pracy, 10–18.",
+      "url": "https://raciborskigrod.com/",
+      "source": {"label": "raciborskigrod.com", "url": "https://raciborskigrod.com/"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "zamek_raciborz",
+      "name": "Zamek Piastowski w Raciborzu",
+      "kind": "Muzea i zabytki",
+      "town": "Racibórz",
+      "address": "ul. Zamkowa 2, Racibórz",
+      "lat": 50.095794, "lon": 18.220804,
+      "indoor": "both",
+      "blurb": "Dawna siedziba książąt raciborskich: multimedialne muzeum w dawnej słodowni, gotycka kaplica św. Tomasza Becketa, zamkowy browar z 1567 roku i wystawy. Raciborz Info pisze o elementach interaktywnych dla dzieci, m.in. chacie czarownicy i komnacie alchemika. Na dziedzińcu odbywają się festiwale średniowieczne z dniem rycerskim dla dzieci (w 2026 r. w maju).",
+      "hours": "1 kwietnia–30 września: wtorek–niedziela 10–18. 1 października–31 marca: wtorek–piątek 9–16, sobota, niedziela i święta 10–18. Zamknięte m.in. 1 stycznia, 1 listopada i w święta Bożego Narodzenia i Wielkanocy.",
+      "url": "https://www.zamekpiastowski.pl/",
+      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/515109/zamek-piastowski-w-raciborzu"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "warownia_pszczyna",
+      "name": "Warownia Pszczyńskich Rycerzy",
+      "kind": "Zabawa i rozrywka",
+      "town": "Pszczyna",
+      "address": "ul. Bielska 50, Pszczyna",
+      "lat": 49.960388, "lon": 18.961042,
+      "indoor": "both",
+      "blurb": "Obiekt stylizowany na średniowieczny zamek z restauracją, podgrodziem i Polem Bitewnym. Według strony obiektu w każdy weekend są tu bajkowe animacje, pokazy i zabawy dla rodzin, więc sprawdź kalendarz imprez. To przede wszystkim restauracja, a nie park atrakcji.",
+      "hours": "Restauracja: poniedziałek–piątek 12–22, sobota i niedziela 11–22.",
+      "url": "http://www.warownia.com.pl",
+      "source": {"label": "slaskie.travel", "url": "https://metropolia.slaskie.travel/en-US/Poi/Pokaz/19426/2975/warownia-pszczynskich-rycerzy-restaurant"},
       "checked": "2027-01-01"
     }
   ]
