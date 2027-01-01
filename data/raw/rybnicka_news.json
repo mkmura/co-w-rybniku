@@ -41,15 +41,15 @@
   "ticket_url": null
  },
  {
-  "title": "Patricia Kazadi i Sargis z Miejską Orkiestrą Dętą „Rybnik”",
+  "title": "Koncert noworoczny – Kościół Najświętszego Serca Pana Jezusa w Niedobczycach",
   "start": "2027-01-03T17:00:00+01:00",
   "end": null,
   "has_time": true,
   "source": "rybnicka_news",
   "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
-  "venue": null,
+  "venue": "Kościół Najświętszego Serca Pana Jezusa w Niedobczycach",
   "address": null,
-  "district": null,
+  "district": "Niedobczyce",
   "city": "Rybnik",
   "categories": [
    "Koncerty"
@@ -57,7 +57,127 @@
   "free": null,
   "price": null,
   "image": null,
-  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. Przed nami świąteczno-noworoczne koncerty w rybnickich kościołach z udziałem Miejskiej Orkiestry Dętej „Rybnik” i zaproszonych przez nią gości. Tym razem z rybnickimi muzykami wystąpi Patricia Kazadi, którą usłyszymy w kościołach w Rybnickiej Kuźni i Popielowie oraz Sargis, który zaśpiewa w Niedobczycach i Kamieniu. Ale to ni",
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 3 stycznia, po mszy, która rozpocznie się o 17.00 w kościele Najświętszego Serca Pana Jezusa w Niedobczycach. A zaśpiewa Sargis Davtyan, którego rybnicka publiczność może pamiętać z Ogólnopolskiego Festiwalu Piosenki Artystycznej 27. OFPA 2023, na którym zdobył II nagro",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert noworoczny – Kościół św. Brata Alberta w Kamieniu",
+  "start": "2027-01-31T15:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
+  "venue": "Kościół św. Brata Alberta w Kamieniu",
+  "address": null,
+  "district": "Kamień",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 31 stycznia (po mszy o 15.00) w kościele św. Brata Alberta w Kamieniu. Tym razem z MOD „Rybnik” wystąpi też Patricia Kazadi –",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert noworoczny – Kościół Wniebowzięcia NMP w Rybnickiej Kuźni",
+  "start": "2027-01-06T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
+  "venue": "Kościół Wniebowzięcia NMP w Rybnickiej Kuźni",
+  "address": null,
+  "district": "Rybnicka Kuźnia",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 6 stycznia w Kościele Wniebowzięcia NMP w Rybnickiej Kuźni (po mszy o 16.00) oraz",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert noworoczny – Kościół pw. Świętej Trójcy w Popielowie",
+  "start": "2027-01-17T17:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
+  "venue": "Kościół pw. Świętej Trójcy w Popielowie",
+  "address": null,
+  "district": "Popielów",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 17 stycznia Kościele Rzymskokatolickim pw. Świętej Trójcy w Popielowie (po mszy o 17.00). Patricia Kazadi, wokalistka i kompozytorka, ma na koncie cztery albumy i setki koncertów w Polsce i za granicą oraz hit „Wanna Feel You Now\" z francuskim wokalistą Mattem Pokorą, a",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert noworoczny – Sanktuarium św. Teresy od Dzieciątka Jezus w Chwałowicach",
+  "start": "2027-01-10T18:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
+  "venue": "Sanktuarium św. Teresy od Dzieciątka Jezus w Chwałowicach",
+  "address": null,
+  "district": "Chwałowice",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 10 stycznia o 18.00 w Sanktuarium św. Teresy od Dzieciątka Jezus w Chwałowicach odbędzie się Chwałowicki Koncert Noworoczny. Po raz kolejny wystąpią osoby, które tutaj mieszkają, stąd pochodzą, tu pracują lub właśnie tutaj rozwijają swoje talenty i muzyczne pasje, ale ma",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert noworoczny – Kościół św. Barbary w Boguszowicach Osiedlu",
+  "start": "2027-01-24T16:00:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
+  "venue": "Kościół św. Barbary w Boguszowicach Osiedlu",
+  "address": null,
+  "district": "Boguszowice",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 24 stycznia o 16.00 w kościele św. Barbary w Boguszowicach Osiedlu, a następnie",
+  "ticket_url": null
+ },
+ {
+  "title": "Koncert noworoczny – Kościół w Kłokocinie",
+  "start": "2027-01-31T11:30:00+01:00",
+  "end": null,
+  "has_time": true,
+  "source": "rybnicka_news",
+  "url": "https://www.rybnicka.eu/aktualnosci/kultura-i-rozrywka/Patricia-Kazadi-i-Sargis-z-Miejska-Orkiestra-Deta-Rybnik-/idn:4806",
+  "venue": "Kościół w Kłokocinie",
+  "address": null,
+  "district": "Kłokocin",
+  "city": "Rybnik",
+  "categories": [
+   "Koncerty"
+  ],
+  "free": null,
+  "price": null,
+  "image": null,
+  "description": "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle. 31 stycznia o 11.30 w kościele w Kłokocinie. Oba koncert poprowadzi Izabela Andrzejczyk. Zapraszamy do wspólnego kolędowania!",
   "ticket_url": null
  },
  {
