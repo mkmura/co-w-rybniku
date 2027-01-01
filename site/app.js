@@ -16,6 +16,7 @@ let TODAY = warsawToday();
 let HAS_COURSES = false;
 let HAS_CAMPS = false;
 let HAS_BDAYS = false;
+let HAS_PLACES = false;
 const labels = {};
 
 // --- Daty (wszystko liczymy na tekstowych kluczach YYYY-MM-DD, bez stref czasowych) -------------
@@ -379,6 +380,12 @@ function writeHash() {
     history.replaceState(null, "", "#" + p);
     return;
   }
+  if (state.tab === "places") {
+    p.set("tab", "miejsca");
+    Miejsca.write(p);
+    history.replaceState(null, "", "#" + p);
+    return;
+  }
   if (state.tab === "favs") {
     history.replaceState(null, "", "#tab=preferowane");
     return;
@@ -397,11 +404,12 @@ function writeHash() {
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   const tab = p.get("tab");
-  state.tab = tab === "zajecia" && HAS_COURSES ? "courses" : tab === "polkolonie" && HAS_CAMPS ? "camps" : tab === "urodzinki" && HAS_BDAYS ? "birthdays" : tab === "preferowane" ? "favs" : "events";
+  state.tab = tab === "zajecia" && HAS_COURSES ? "courses" : tab === "polkolonie" && HAS_CAMPS ? "camps" : tab === "urodzinki" && HAS_BDAYS ? "birthdays" : tab === "miejsca" && HAS_PLACES ? "places" : tab === "preferowane" ? "favs" : "events";
   Shared.readAge(p); // wiek dziecka jest wspólny, resztę filtrów czyta tylko aktywna zakładka
   if (state.tab === "courses") Zajecia.read(p);
   if (state.tab === "camps") Polkolonie.read(p);
   if (state.tab === "birthdays") Urodziny.read(p);
+  if (state.tab === "places") Miejsca.read(p);
   state.range = RANGES.some(([k]) => k === p.get("zakres")) ? p.get("zakres") : "all";
   state.free = p.get("darmo") === "1";
   state.q = p.get("q") || "";
@@ -415,9 +423,12 @@ function readHash() {
 
 function syncTabs() {
   // każda zakładka ma swój pasek filtrów i swój obszar listy
-  const panels = { events: ["ev-controls", "lista"], courses: ["co-controls", "zajecia"], camps: ["pk-controls", "polkolonie"], birthdays: ["ur-controls", "urodziny"], favs: ["fv-controls", "preferowane"] };
+  const panels = { events: ["ev-controls", "lista"], courses: ["co-controls", "zajecia"], camps: ["pk-controls", "polkolonie"], birthdays: ["ur-controls", "urodziny"], places: ["mi-controls", "miejsca"], favs: ["fv-controls", "preferowane"] };
   Object.entries(panels).forEach(([tab, ids]) => ids.forEach((id) => { $(id).hidden = tab !== state.tab; }));
   document.querySelectorAll("[data-tab]").forEach((b) => b.dataset.tab === state.tab ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  // na wąskim ekranie pasek zakładek się przewija: aktywna zakładka ma być widoczna w całości
+  const active = document.querySelector("#tabs [aria-current]");
+  if (active && active.scrollIntoView) active.scrollIntoView({ block: "nearest", inline: "nearest" });
 }
 
 function render() {
@@ -427,7 +438,7 @@ function render() {
     writeHash();
     return;
   }
-  const tabModule = { courses: Zajecia, camps: Polkolonie, birthdays: Urodziny }[state.tab];
+  const tabModule = { courses: Zajecia, camps: Polkolonie, birthdays: Urodziny, places: Miejsca }[state.tab];
   if (tabModule) {
     tabModule.render();
     writeHash();
@@ -484,6 +495,26 @@ async function loadBirthdays() {
   $("ur-foot").hidden = !HAS_BDAYS;
 }
 
+// --- Miejsca na wycieczki (osobny plik places.json, wybierany ręcznie; gdy go brak, zakładki nie pokazujemy) ----------
+
+async function loadPlaces() {
+  try {
+    const inline = document.getElementById("places-data");
+    let data;
+    if (inline) data = JSON.parse(inline.textContent);
+    else {
+      const res = await fetch("places.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      data = await res.json();
+    }
+    HAS_PLACES = Miejsca.init(data) > 0;
+  } catch (err) {
+    HAS_PLACES = false;
+  }
+  $("tab-places").hidden = !HAS_PLACES;
+  $("mi-foot").hidden = !HAS_PLACES;
+}
+
 // --- Start -------------------------------------------------------------------------------------
 
 async function main() {
@@ -509,6 +540,7 @@ async function main() {
     el("span", { class: s.ok ? "" : "bad" }, s.ok ? `${s.count} wydarzeń` : "chwilowo bez aktualizacji"))));
   await loadCourses();
   await loadBirthdays();
+  await loadPlaces();
   buildControls();
   readHash();
   $("q").value = state.q;

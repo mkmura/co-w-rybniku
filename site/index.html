@@ -29,6 +29,7 @@
       <button type="button" data-tab="courses" id="tab-courses" hidden>Zajęcia</button>
       <button type="button" data-tab="camps" id="tab-camps" hidden>Półkolonie</button>
       <button type="button" data-tab="birthdays" id="tab-birthdays" hidden>Urodzinki</button>
+      <button type="button" data-tab="places" id="tab-places" hidden>Miejsca</button>
       <button type="button" data-tab="favs" id="tab-favs" class="star" aria-label="Preferowane" title="Preferowane"><span aria-hidden="true">★</span></button>
     </nav>
 
@@ -173,6 +174,34 @@
 
       <div class="chips" id="ur-kinds" role="group" aria-label="Rodzaj miejsca"></div>
     </div>
+
+    <div class="controls" id="mi-controls" role="search" hidden>
+      <div class="row agebar">
+        <span class="lbl" id="mi-age-lbl">Wiek dziecka</span>
+        <label class="field num"><span class="sr">Lata</span>
+          <input id="mi-age-y" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="mi-age-lbl"></label>
+        <span class="unit">lat</span>
+        <label class="field num"><span class="sr">Miesiące</span>
+          <input id="mi-age-m" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="mi-age-lbl"></label>
+        <span class="unit">mies.</span>
+      </div>
+
+      <div class="row">
+        <label class="field grow">
+          <span class="sr">Szukaj miejsca</span>
+          <input id="mi-q" type="search" placeholder="Szukaj: zoo, park linowy, basen" autocomplete="off">
+        </label>
+        <label class="field"><span class="sr">Odległość od Rybnika</span>
+          <select id="mi-km"></select></label>
+      </div>
+
+      <div class="row wrap">
+        <button type="button" id="mi-rain" class="toggle quiet" aria-pressed="false" title="Miejsca pod dachem albo z częścią pod dachem">Na deszcz</button>
+        <button type="button" id="mi-free" class="toggle quiet" aria-pressed="false" title="Miejsca, przy których źródło podaje, że wstęp jest bezpłatny">Za darmo</button>
+      </div>
+
+      <div class="chips" id="mi-kinds" role="group" aria-label="Rodzaj miejsca, kolor oznacza kategorię"></div>
+    </div>
   </header>
 
   <main id="lista">
@@ -234,6 +263,31 @@
     </div>
   </main>
 
+  <main id="miejsca" hidden>
+    <p id="mi-count" class="count" aria-live="polite"></p>
+    <div id="mi-map" class="mi-map" role="region" aria-label="Mapa miejsc"></div>
+    <details id="mi-export" class="mi-export">
+      <summary id="mi-export-sum">Zapisz w Google Maps</summary>
+      <p>Pobierz miejsca, które widzisz na liście (po filtrach), i wczytaj je do własnej mapy w Mapach Google.</p>
+      <div class="actions">
+        <button type="button" id="mi-kml" class="btn">Pobierz plik KML</button>
+        <button type="button" id="mi-csv" class="btn alt">Pobierz CSV</button>
+      </div>
+      <ol class="plain">
+        <li>Na komputerze otwórz <a href="https://mymaps.google.com/" target="_blank" rel="noopener">mymaps.google.com</a> i zaloguj się na swoje konto Google.</li>
+        <li>Wybierz „Utwórz nową mapę”, a potem „Importuj” i wskaż pobrany plik KML.</li>
+        <li>Mapa pojawi się też w aplikacji Mapy Google na telefonie: Zapisane, zakładka Mapy.</li>
+      </ol>
+      <p class="meta">Wczytywanie plików działa tylko w przeglądarce na komputerze. Z telefonu użyj przycisku „Otwórz w Mapach” przy miejscu i zapisz je do swojej listy.</p>
+    </details>
+    <div id="mi-list"></div>
+    <div id="mi-empty" class="empty" hidden>
+      <p>Nie ma miejsca, które pasuje do filtrów.</p>
+      <p class="muted">Zmień odległość, wiek albo rodzaj miejsca, albo wyczyść filtry.</p>
+      <button type="button" id="mi-reset" class="btn">Wyczyść filtry</button>
+    </div>
+  </main>
+
   <footer class="foot">
     <p><a href="rybnik.ics">Subskrybuj cały kalendarz (.ics)</a>. Wklej ten adres do Google Kalendarza albo kalendarza w telefonie, a nowe wydarzenia dojdą same.</p>
     <details>
@@ -256,11 +310,17 @@
       <ul id="ur-sources" class="sources"></ul>
       <p class="muted">Ceny i zasady przepisujemy ze stron miejsc, a przy każdym wpisie jest data, kiedy je sprawdziliśmy. Tropy bez cennika pochodzą z artykułów i katalogów, więc zadzwoń i potwierdź, że miejsce działa. Ceny się zmieniają, dlatego przed rezerwacją zajrzyj na stronę organizatora.</p>
     </details>
+    <details id="mi-foot" hidden>
+      <summary>Skąd te miejsca</summary>
+      <ul id="mi-sources" class="sources"></ul>
+      <p class="muted">To lista wybrana ręcznie, a nie wszystko, co ma pinezkę w Google. Położenie bierzemy z oficjalnego przewodnika Śląskiej Organizacji Turystycznej. Ceny celowo nie są tu przepisane, bo się zmieniają: przy każdym miejscu jest link do strony obiektu. Mapa: © autorzy OpenStreetMap.</p>
+    </details>
   </footer>
 
   <script src="zajecia.js"></script>
   <script src="polkolonie.js"></script>
   <script src="urodziny.js"></script>
+  <script src="miejsca.js"></script>
   <script src="preferowane.js"></script>
   <script src="app.js"></script>
 </body>

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SECTION_TITLES = {"wydarzenia": "Wydarzenia", "zajęcia": "Zajęcia stałe", "półkolonie": "Półkolonie", "urodziny": "Urodzinki"}
+SECTION_TITLES = {"wydarzenia": "Wydarzenia", "zajęcia": "Zajęcia stałe", "półkolonie": "Półkolonie", "urodziny": "Urodzinki", "miejsca": "Miejsca na wycieczki"}
 ORDER = ["auto", "reczne", "do_zrobienia", "obrazki", "zablokowane", "nie_znaleziono", "odlozone"]
 
 

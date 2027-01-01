@@ -331,3 +331,26 @@ main { max-width: 52rem; margin: 0 auto; padding: 0 0 3rem; }
 .personrow .btn { flex: none; padding: .35rem .7rem; font-size: .9375rem; }
 .err { color: var(--warn); }
 .row.wrap { flex-wrap: wrap; }
+
+/* --- Miejsca: mapa, pinezki, pobieranie do Map Google ---------------------- */
+.mi-map { position: relative; z-index: 0; isolation: isolate; height: 19rem; margin-top: .5rem; background: var(--rule); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+.mi-map.off { height: auto; padding: 1rem; background: var(--paper); }
+.mi-note { margin: 0; }
+@media (min-width: 40rem) { .mi-map { height: 26rem; } }
+.mi-pin span { display: block; width: 20px; height: 20px; margin: 2px; border-radius: 50%; border: 2.5px solid #fff; box-shadow: 0 0 0 1.5px var(--ink), 0 1px 4px rgba(0, 0, 0, .35); }
+.mi-pin:focus-visible span { outline: 3px solid var(--link); outline-offset: 2px; }
+.leaflet-tooltip.mi-home { background: var(--accent); color: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--radius); font: 700 .8125rem var(--body); padding: .05rem .4rem; box-shadow: none; }
+.leaflet-tooltip.mi-home::before { display: none; }
+.mi-pop { font-family: var(--body); min-width: 11rem; }
+.mi-pop .actions { margin-top: .5rem; }
+.mi-pop .btn { padding: .35rem .6rem; font-size: .875rem; }
+.leaflet-container a.btn { color: var(--on-ink); }
+.leaflet-container a.btn.alt { color: var(--ink); }
+.mi-export { margin: .75rem 1rem 0; border: 2px solid var(--ink); background: var(--sheet); padding: 0 .9rem; }
+.mi-export summary { cursor: pointer; font: 700 calc(1.25rem * var(--bs)) / 1.2 var(--board); padding: .65rem 0; }
+.mi-export[open] summary { border-bottom: 1px solid var(--rule); margin-bottom: .6rem; }
+.mi-export p { margin: .25rem 0 .75rem; max-width: 40rem; }
+.mi-export .actions { margin-bottom: .75rem; }
+.mi-export .plain { margin-top: .25rem; }
+.mi-export .meta { margin-bottom: .75rem; }
+@media (min-width: 40rem) { .mi-export { margin-left: 1.25rem; margin-right: 1.25rem; } }

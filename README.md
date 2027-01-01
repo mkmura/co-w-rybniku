@@ -2,7 +2,7 @@
 
 Strona, która zbiera wydarzenia z Rybnika i okolic w jednym miejscu: domy kultury, biblioteka, teatr i miejski kalendarz. Ma filtr „za darmo”, kategorie, dzielnice, widok miesięczny i przycisk „dodaj do kalendarza”.
 
-Program (Python) pobiera dane ze stron instytucji, łączy duplikaty i zapisuje `site/events.json` (wydarzenia) `site/courses.json` (zajęcia stałe) oraz `site/birthdays.json` (miejsca na urodziny). Strona (`site/`) to zwykłe pliki HTML, CSS i JS, bez frameworków i bez serwera.
+Program (Python) pobiera dane ze stron instytucji, łączy duplikaty i zapisuje `site/events.json` (wydarzenia) `site/courses.json` (zajęcia stałe) `site/birthdays.json` (miejsca na urodziny) oraz `site/places.json` (miejsca na wycieczki). Strona (`site/`) to zwykłe pliki HTML, CSS i JS, bez frameworków i bez serwera.
 
 ## Źródła w tej wersji
 
@@ -218,3 +218,11 @@ Zapamiętuje tylko skróty tekstu w `data/watch_state.json`, a nie cudzą treś�
 - Parser Strefy Zajęć jest sprawdzony na odtworzonych fragmentach stron (z opisu struktury), a nie na pobranym HTML. Jeśli po pierwszym uruchomieniu zakładka „Zajęcia” ma tylko wpisy ręczne, to jest pierwsze miejsce do poprawki. Błąd tego źródła nie zatrzymuje wydarzeń, zajęcia wracają wtedy z zapisanej kopii.
 - Program wysyła kilka zapytań dziennie i przedstawia się w nagłówku User-Agent. Nie zwiększaj częstotliwości.
 - Opisy i obrazki należą do organizatorów. Strona pokazuje skrót i linkuje do źródła.
+
+## Zakładka „Miejsca”
+
+Atrakcje na wycieczki z dziećmi (parki linowe, zoo, baseny i kąpieliska, kopalnie i nauka, muzea, szlaki, parki rozrywki) na mapie i na liście. Lista jest dobrana ręcznie w `data/places.json`, a nie wzięta z map Google, bo tam jako atrakcja bywa wpisany nawet głaz. Współrzędne, adresy, godziny i wiek pochodzą z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel): pinezka stoi tam, gdzie prowadzi „wskazówki dojazdu” na stronie obiektu. Ceny celowo nie są przepisywane, bo się zmieniają, a przy każdym miejscu jest link do strony obiektu.
+
+`scraper/places.py` sprawdza plik przy każdym uruchomieniu (rodzaj z listy, współrzędne w okolicy Rybnika, źródło i data sprawdzenia, brak powtórzeń), liczy odległość w linii prostej od Rybnika i zapisuje `site/places.json`. Literówka w pliku nie zatrzyma reszty strony, a `tests/test_places.py` jej nie przepuści. Żeby dodać miejsce, dopisz wpis w `data/places.json` ze współrzędnymi ze strony obiektu (nie zgadujemy ich) i uruchom testy.
+
+Strona rysuje mapę biblioteką Leaflet (skopiowana do `site/vendor/leaflet`, licencja BSD-2) na kafelkach OpenStreetMap, ładowaną dopiero po wejściu w zakładkę. Przycisk „Zapisz w Google Maps” pobiera widoczne miejsca jako plik KML (jedna warstwa na rodzaj) albo CSV, który w przeglądarce na komputerze wczytuje się do własnej mapy na mymaps.google.com. Programowo nie zapisujemy niczego na koncie Google.

@@ -1,6 +1,6 @@
 # Źródła, które sprawdziliśmy
 
-Stan na 2026-12-31. Plik jest składany z `data/sources_registry.json` (`python tools/render_registry.py`), więc nowe źródło dopisuj w JSON-ie, a nie tutaj.
+Stan na 2027-01-01. Plik jest składany z `data/sources_registry.json` (`python tools/render_registry.py`), więc nowe źródło dopisuj w JSON-ie, a nie tutaj.
 
 Co znaczą statusy:
 
@@ -297,3 +297,17 @@ Strony ze znakiem „obserwujemy” sprawdza raz w tygodniu `tools/watch_sources
 
 - **bday.love (katalog miejsc na urodziny)**. Katalog z nazwami i adresami sal zabaw i atrakcji. Nie ma cen, więc służy tylko do szukania tropów.
   https://www.bday.love/miejsca/rybnik/urodziny-dla-dzieci
+
+## Miejsca na wycieczki (2)
+
+### Wpisane ręcznie (strażnik pilnuje zmian) (1)
+
+- **Miejsca na wycieczki: Śląska Organizacja Turystyczna (slaskie.travel)**. Lista atrakcji jest wybrana ręcznie (data/places.json), a współrzędne, adresy, godziny i wiek bierzemy ze stron obiektów w oficjalnym przewodniku. Wyszukiwarki po kategoriach: parki linowe, kąpieliska, aquaparki.
+  Przewodnik „Śląskie z dzieckiem” ma gotowe pomysły na wycieczki, także na niepogodę, według regionów. Ceny celowo nie są przepisywane. Na stronach obiektów bywają nieaktualne godziny, więc w opisie jest zawsze link do strony obiektu.
+  https://slaskie.travel/search?stype=poi&phrase=Park+linowy&area=0&city=&category=0&distance=&point=
+  https://slaskie.travel/search?stype=tags&phrase=kapieliskaslaskie
+
+### Nie znaleziono publicznego źródła (1)
+
+- **Gotowe mapy atrakcji w Google My Maps**. Szukaliśmy publicznych map z atrakcjami dla dzieci w okolicy Rybnika, które dałoby się wczytać jako gotowe dane.
+  Nie znaleźliśmy żadnej aktualnej, sensownej mapy. Są trasy na stronach turystycznych (mapa-turystyczna.pl, Decathlon Outdoor), ale bez listy atrakcji dla dzieci. Dlatego lista jest dobrana ręcznie.

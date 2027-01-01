@@ -14,7 +14,7 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
-from . import birthdays, multisport
+from . import birthdays, multisport, places
 from .model import TZ, Course, Event
 from .pipeline import merge, merge_courses, to_ics
 from .sources import all_course_sources, all_sources
@@ -95,6 +95,16 @@ def run_birthdays(data_dir: Path, site_dir: Path, now: datetime) -> None:
     print(f"Urodziny: {count} miejsc")
 
 
+def run_places(data_dir: Path, site_dir: Path, now: datetime) -> None:
+    """Miejsca na wycieczki: ręcznie wybrana lista z data/places.json. Zły plik nie psuje reszty strony."""
+    try:
+        count = places.write(data_dir, site_dir, now)
+    except Exception as exc:  # noqa: BLE001 – literówka w ręcznym pliku nie może zatrzymać kalendarza
+        print(f"::warning::miejsca: {exc}")
+        return
+    print(f"Miejsca: {count} miejsc")
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default=str(ROOT / "data"))
@@ -152,6 +162,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Razem: {len(merged)} wydarzeń z {len(sources)} źródeł, błędy: {failures}")
     run_courses(data_dir, site_dir, now, wanted, args.offline)
     run_birthdays(data_dir, site_dir, now)
+    run_places(data_dir, site_dir, now)
     return 1 if failures == len(sources) and sources and not args.offline else 0
 
 

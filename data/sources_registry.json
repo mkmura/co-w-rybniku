@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "statuses": {
   "auto": "Pobierane automatycznie",
   "reczne": "Wpisane ręcznie (strażnik pilnuje zmian)",
@@ -13,7 +13,8 @@
   "wydarzenia",
   "zajęcia",
   "półkolonie",
-  "urodziny"
+  "urodziny",
+  "miejsca"
  ],
  "sources": [
   {
@@ -1315,6 +1316,33 @@
    "notes": "Do sprawdzenia: basen, lodowisko, zajęcia dla dzieci.",
    "watch": [],
    "checked": "2026-12-31"
+  },
+  {
+   "id": "places_slaskie_travel",
+   "name": "Miejsca na wycieczki: Śląska Organizacja Turystyczna (slaskie.travel)",
+   "section": "miejsca",
+   "status": "reczne",
+   "how": "Lista atrakcji jest wybrana ręcznie (data/places.json), a współrzędne, adresy, godziny i wiek bierzemy ze stron obiektów w oficjalnym przewodniku. Wyszukiwarki po kategoriach: parki linowe, kąpieliska, aquaparki.",
+   "urls": [
+    "https://slaskie.travel/search?stype=poi&phrase=Park+linowy&area=0&city=&category=0&distance=&point=",
+    "https://slaskie.travel/search?stype=tags&phrase=kapieliskaslaskie",
+    "https://slaskie.travel/search?stype=tags&phrase=aquaparkislaskie",
+    "https://zdzieckiem.slaskie.travel/"
+   ],
+   "notes": "Przewodnik „Śląskie z dzieckiem” ma gotowe pomysły na wycieczki, także na niepogodę, według regionów. Ceny celowo nie są przepisywane. Na stronach obiektów bywają nieaktualne godziny, więc w opisie jest zawsze link do strony obiektu.",
+   "watch": [],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "places_google_maps",
+   "name": "Gotowe mapy atrakcji w Google My Maps",
+   "section": "miejsca",
+   "status": "nie_znaleziono",
+   "how": "Szukaliśmy publicznych map z atrakcjami dla dzieci w okolicy Rybnika, które dałoby się wczytać jako gotowe dane.",
+   "urls": [],
+   "notes": "Nie znaleźliśmy żadnej aktualnej, sensownej mapy. Są trasy na stronach turystycznych (mapa-turystyczna.pl, Decathlon Outdoor), ale bez listy atrakcji dla dzieci. Dlatego lista jest dobrana ręcznie.",
+   "watch": [],
+   "checked": "2027-01-01"
   }
  ]
 }

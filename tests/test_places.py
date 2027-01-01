@@ -1,0 +1,120 @@
+"""Miejsca na wycieczki: kontrola ręcznie dobranej listy (data/places.json) i zapis do site/places.json."""
+from __future__ import annotations
+
+import copy
+import json
+import re
+from datetime import datetime
+from pathlib import Path
+
+from scraper import places, run
+from scraper.model import TZ
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = json.loads((ROOT / "data" / "places.json").read_text(encoding="utf-8"))
+NOW = datetime(2027, 1, 1, 12, 0, tzinfo=TZ)
+
+
+def place(pid: str) -> dict:
+    return next(p for p in DATA["places"] if p["id"] == pid)
+
+
+def test_real_file_is_valid():
+    assert places.validate(DATA) == []
+
+
+def test_real_file_covers_the_kinds_the_user_asked_for():
+    kinds = {p["kind"] for p in DATA["places"]}
+    assert kinds == set(places.KINDS), "każdy rodzaj z listy ma mieć przynajmniej jedno miejsce"
+    names = " ".join(p["name"] for p in DATA["places"]).lower()
+    for wanted in ("park linowy", "planetarium", "zoo", "kąpielisko", "utopca"):
+        assert wanted in names or any(wanted in p["name"].lower() or wanted in p["kind"].lower() for p in DATA["places"]), wanted
+
+
+def test_known_points_are_where_they_should_be():
+    # kontrola sensu, gdyby ktoś zamienił lat i lon albo przepisał współrzędne z literówką
+    ignacy = place("ignacy")
+    assert places.distance_km(ignacy["lat"], ignacy["lon"]) < 10      # Niewiadom w Rybniku
+    assert 30 < places.distance_km(place("slaskie_zoo")["lat"], place("slaskie_zoo")["lon"]) < 45  # Chorzów
+    utopiec = place("utopiec")
+    assert utopiec["town"] == "Brenna" and 49.6 < utopiec["lat"] < 49.7   # szlak Utopca jest w Brennej, nie w Ustroniu
+
+
+def test_distance_is_a_straight_line_in_km():
+    assert round(places.distance_km(50.2649, 19.0238)) in range(38, 44)   # Katowice
+    assert places.distance_km(*places.RYBNIK) == 0
+
+
+def test_every_place_has_a_source_and_a_check_date():
+    for p in DATA["places"]:
+        assert p["source"]["url"].startswith("https://"), p["id"]
+        assert re.match(r"^\d{4}-\d{2}-\d{2}$", p["checked"]), p["id"]
+
+
+def test_prices_are_not_copied_into_the_list():
+    # ceny się zmieniają, a lista nie ma jak ich pilnować: link do strony obiektu wystarcza
+    assert not any(re.search(r"\d\s*zł", json.dumps(p, ensure_ascii=False)) for p in DATA["places"])
+
+
+def broken(**changes) -> dict:
+    data = copy.deepcopy(DATA)
+    data["places"][0].update(changes)
+    return data
+
+
+def test_validate_catches_swapped_coordinates():
+    p = DATA["places"][0]
+    assert any("poza Śląskiem" in x for x in places.validate(broken(lat=p["lon"], lon=p["lat"])))
+
+
+def test_validate_catches_a_point_too_far_from_rybnik():
+    assert any("km od Rybnika" in x for x in places.validate(broken(lat=50.9, lon=19.6)))
+
+
+def test_validate_catches_unknown_kind_duplicate_id_and_missing_source():
+    assert any("nieznany rodzaj" in x for x in places.validate(broken(kind="Lotnisko")))
+    data = copy.deepcopy(DATA)
+    data["places"][1]["id"] = data["places"][0]["id"]
+    assert any("powtórzone id" in x for x in places.validate(data))
+    assert any("brak source" in x for x in places.validate(broken(source={})))
+    assert any("indoor" in x for x in places.validate(broken(indoor="maybe")))
+
+
+def test_validate_catches_age_without_label_and_same_coordinates():
+    assert any("brak age_label" in x for x in places.validate(broken(age_min=36, age_label=None)))
+    data = copy.deepcopy(DATA)
+    data["places"][1].update(lat=data["places"][0]["lat"], lon=data["places"][0]["lon"])
+    assert any("te same współrzędne" in x for x in places.validate(data))
+
+
+def test_build_sorts_from_nearest_and_adds_km():
+    payload = places.build(DATA, NOW)
+    kms = [p["km"] for p in payload["places"]]
+    assert kms == sorted(kms) and kms[0] <= 2
+    assert payload["kinds"] == places.KINDS
+    assert not any(k.startswith("_") for p in payload["places"] for k in p)
+
+
+def test_write_and_run_keep_going_when_the_file_is_broken(tmp_path, capsys):
+    (tmp_path / "data").mkdir()
+    site = tmp_path / "site"
+    site.mkdir()
+    assert places.write(tmp_path / "data", site, NOW) == 0          # brak pliku: zakładki po prostu nie ma
+    bad = copy.deepcopy(DATA)
+    bad["places"][0]["lat"] = 10
+    (tmp_path / "data" / "places.json").write_text(json.dumps(bad), encoding="utf-8")
+    run.run_places(tmp_path / "data", site, NOW)                     # nie rzuca wyjątku
+    assert "miejsca" in capsys.readouterr().out and not (site / "places.json").exists()
+    (tmp_path / "data" / "places.json").write_text(json.dumps(DATA), encoding="utf-8")
+    assert places.write(tmp_path / "data", site, NOW) == len(DATA["places"])
+    assert json.loads((site / "places.json").read_text(encoding="utf-8"))["places"][0]["km"] <= 2
+
+
+def test_page_ids_used_by_the_script_exist_in_the_html():
+    js = (ROOT / "site" / "miejsca.js").read_text(encoding="utf-8")
+    html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+    ids = set(re.findall(r'\$\("(mi-[a-z-]+)"\)', js)) | set(re.findall(r'"(mi-age-[ym])"', js))
+    assert ids >= {"mi-map", "mi-list", "mi-count", "mi-km", "mi-kml", "mi-csv", "mi-sources"}
+    for i in ids:
+        assert f'id="{i}"' in html, i
+    assert 'data-tab="places"' in html and '<script src="miejsca.js">' in html

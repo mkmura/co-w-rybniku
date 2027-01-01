@@ -5,6 +5,7 @@ __pycache__/
 site/events.json
 site/courses.json
 site/birthdays.json
+site/places.json
 site/rybnik.ics
 
 # tajne źródła nie trafiają do repozytorium

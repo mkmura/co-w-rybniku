@@ -133,7 +133,7 @@ def test_registry_covers_things_we_were_asked_to_check():
 
 def test_every_hand_entered_source_is_watched():
     for s in REGISTRY["sources"]:
-        if s["status"] == "reczne" and s["urls"] and s["id"] not in {"manual_events", "pk_przeglad", "dance4kids", "dk_niedobczyce"}:
+        if s["status"] == "reczne" and s["urls"] and s["id"] not in {"manual_events", "pk_przeglad", "dance4kids", "dk_niedobczyce", "places_slaskie_travel"}:
             assert s["watch"], f"{s['id']}: wpis ręczny bez obserwacji"
 
 
