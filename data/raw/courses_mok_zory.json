@@ -1,54 +1,5 @@
 [
  {
-  "title": "Zespół Pieśni i Tańca SARI – zajęcia dla dzieci i młodzieży",
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-1943-zespol_piesni_i_tanca_sari_zajecia_dla-szczegoly-772038.html",
-  "provider": "MOK Żory",
-  "city": "Żory",
-  "venue": null,
-  "address": null,
-  "district": null,
-  "categories": [
-   "Dla dzieci",
-   "Warsztaty"
-  ],
-  "age_min": null,
-  "age_max": null,
-  "age_label": null,
-  "schedule": [
-   {
-    "day": 4,
-    "start": "17:30",
-    "end": null,
-    "note": null
-   },
-   {
-    "day": 4,
-    "start": "18:30",
-    "end": null,
-    "note": null
-   }
-  ],
-  "schedule_text": null,
-  "price": null,
-  "free": null,
-  "starts": null,
-  "ends": null,
-  "kind": "zajęcia",
-  "turns": [],
-  "description": "",
-  "instructor": null,
-  "spots_left": null,
-  "signup_url": null,
-  "note": "Dni i godziny z kalendarza MOK Żory (kilka najbliższych tygodni). Miejsce, wiek i cenę sprawdź u organizatora.",
-  "manual": false,
-  "unconfirmed": false,
-  "multisport": null,
-  "id": "734bda21aa86",
-  "price_min": null,
-  "price_unit": null
- },
- {
   "title": "Rodzinne warsztaty ceramiczne",
   "source": "mok_zory",
   "url": "https://mok.zory.pl/wydarzenie-3859-rodzinne_warsztaty_ceramiczne-szczegoly-777770.html",
@@ -142,6 +93,55 @@
   "unconfirmed": false,
   "multisport": null,
   "id": "9b949865dc0f",
+  "price_min": null,
+  "price_unit": null
+ },
+ {
+  "title": "Zespół Pieśni i Tańca SARI – zajęcia dla dzieci i młodzieży",
+  "source": "mok_zory",
+  "url": "https://mok.zory.pl/wydarzenie-1943-zespol_piesni_i_tanca_sari_zajecia_dla-szczegoly-772039.html",
+  "provider": "MOK Żory",
+  "city": "Żory",
+  "venue": null,
+  "address": null,
+  "district": null,
+  "categories": [
+   "Dla dzieci",
+   "Warsztaty"
+  ],
+  "age_min": null,
+  "age_max": null,
+  "age_label": null,
+  "schedule": [
+   {
+    "day": 4,
+    "start": "17:30",
+    "end": null,
+    "note": null
+   },
+   {
+    "day": 4,
+    "start": "18:30",
+    "end": null,
+    "note": null
+   }
+  ],
+  "schedule_text": null,
+  "price": null,
+  "free": null,
+  "starts": null,
+  "ends": null,
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": null,
+  "spots_left": null,
+  "signup_url": null,
+  "note": "Dni i godziny z kalendarza MOK Żory (kilka najbliższych tygodni). Miejsce, wiek i cenę sprawdź u organizatora.",
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "734bda21aa86",
   "price_min": null,
   "price_unit": null
  }
