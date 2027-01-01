@@ -1,5 +1,5 @@
 {
-  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax i Rybaczówka mają pinezkę z wizytówki w Mapach Google (kod plus), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny.",
+  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka i Hobbypark w Bohumínie mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny.",
   "updated": "2027-01-01",
   "places": [
     {
@@ -605,6 +605,21 @@
       "hours": "Restauracja: poniedziałek–piątek 12–22, sobota i niedziela 11–22.",
       "url": "http://www.warownia.com.pl",
       "source": {"label": "slaskie.travel", "url": "https://metropolia.slaskie.travel/en-US/Poi/Pokaz/19426/2975/warownia-pszczynskich-rycerzy-restaurant"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "hobbypark_bohumin",
+      "name": "Hobbypark Bohumín (Czechy)",
+      "kind": "Zabawa i rozrywka",
+      "town": "Bohumín (Czechy)",
+      "address": "Sady Petra Bezruče, Bohumín",
+      "lat": 49.907115, "lon": 18.365291,
+      "indoor": "out",
+      "free": true,
+      "blurb": "Duży, ogólnodostępny park rodzinny tuż za granicą. Jest dużo huśtawek, drewnianych domków, karuzela i kolejka linowa, a także miasteczko ruchu drogowego z rondem i sygnalizacją (warto wziąć rower, hulajnogę lub odbijak). W parku jest też Mauglího ranč, czyli małe zoo: kozy, owce, lamy, świnki morskie, drób, a pawie chodzą swobodnie. Obok jest Mauglího stezka.",
+      "season": "Park jest dostępny przez cały rok. Godziny podaje operator (Bospor), więc sprawdź je przed wyjazdem.",
+      "url": "http://www.bospor.info/cz/hobby-park/zakladni-informace/",
+      "source": {"label": "slevomat.cz", "url": "https://www.slevomat.cz/vylety/9644-hobby-park-bohumin"},
       "checked": "2027-01-01"
     }
   ]
