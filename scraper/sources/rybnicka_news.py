@@ -116,10 +116,15 @@ def parse_article(html: str) -> dict:
 
 
 def _year_for(month: int, day: int, today: date) -> int:
+    """Rok dla daty bez roku. Dzień, który minął w ciągu ostatnich dwóch miesięcy (1 stycznia i „18 grudnia”),
+    należy do poprzedniego roku, a nie do grudnia za jedenaście miesięcy. Reszta: najbliższa sensowna data."""
     try:
+        previous = date(today.year - 1, month, day)
         candidate = date(today.year, month, day)
     except ValueError:
         return today.year
+    if timedelta(0) <= today - previous <= timedelta(days=60):
+        return today.year - 1
     return today.year + 1 if candidate < today - timedelta(days=60) else today.year
 
 

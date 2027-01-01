@@ -872,3 +872,15 @@ def test_merge_keeps_different_concerts_at_the_same_time_apart():
     d = _plain("Warsztaty origami dla dzieci", at, "Biblioteka")
     e = _plain("Koncert noworoczny w Parafii św. Anny", at, "Kościół św. Anny")
     assert len(pipeline.merge([a, b, c, d, e], {})) == 5
+
+
+def test_rybnicka_news_year_for_dates_around_new_year():
+    from datetime import date
+
+    from scraper.sources.rybnicka_news import _year_for, find_dates
+
+    assert _year_for(12, 18, date(2027, 1, 1)) == 2026  # święta sprzed dwóch tygodni, nie grudzień za rok
+    assert _year_for(1, 3, date(2026, 12, 29)) == 2027
+    assert _year_for(1, 5, date(2027, 1, 10)) == 2027
+    assert _year_for(3, 1, date(2026, 12, 20)) == 2027
+    assert find_dates("Kiermasz 18 grudnia", date(2027, 1, 1)) == [(date(2026, 12, 18), date(2026, 12, 18))]
