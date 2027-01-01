@@ -185,3 +185,18 @@ def test_round_two_places_have_the_right_season_and_payment_marks():
     assert 75 < places.distance_km(place("park_ogrodzieniec")["lat"], place("park_ogrodzieniec")["lon"]) <= 100
     assert places.distance_km(place("bajtel_gruba_zabrze")["lat"], place("bajtel_gruba_zabrze")["lon"],
                               (place("luiza")["lat"], place("luiza")["lon"])) < 1
+
+
+def test_round_three_places_are_where_they_should_be_and_marked():
+    for pid in ("skalka_family_park", "dinopark_ostrava", "svet_techniky_ostrawa", "muzeum_hracek_ostrawa"):
+        p = place(pid)
+        assert 25 < places.distance_km(p["lat"], p["lon"]) <= 45, pid          # okolice Ostrawy
+        assert "Czechy" in p["town"], pid
+    for pid in ("laguna_jastrzebie", "kapielisko_zdroj_jastrzebie"):
+        p = place(pid)
+        assert places.distance_km(p["lat"], p["lon"]) < 20, pid                # Jastrzębie jest blisko
+        assert p["kind"] == "Basen i kąpielisko" and p["free"] is False, pid
+    assert place("laguna_jastrzebie")["indoor"] == "in"
+    assert "free" not in place("szyszka_park_szczyrk")                          # portal nie podaje ceny
+    assert 45 < places.distance_km(place("szczyrk_mountain_resort")["lat"], place("szczyrk_mountain_resort")["lon"]) <= 100
+    assert "kwietnia do października" in place("dinopark_ostrava")["season"]
