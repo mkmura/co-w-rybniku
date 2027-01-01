@@ -107,3 +107,12 @@ Dodane z Śląskie z Dzieckiem (współrzędne z „wskazówek dojazdu”): Park
 ## Runda 3 (2027-01-01)
 
 Dodane: Szyszka Park i Szczyrk Mountain Resort (slaskie.travel, współrzędne z „wskazówek dojazdu”), Świat Techniki w Ostrawie (Sygic Travel, współrzędne ze stopni przeliczone na ułamki), Skalka Family Park, DinoPark Ostrava, Muzeum Zabawek w Ostrawie, Laguna i Kąpielisko Zdrój w Jastrzębiu-Zdroju (pinezka z Map Google, kod plus przeliczony lokalnie względem Rybnika). Czeskie obiekty: godziny często sezonowe, więc w danych jest opis sezonu, a godziny zostają na stronie obiektu.
+
+## Kontrola linków (2027-01-01)
+
+- `stajnia.eu`: domena wystawiona na sprzedaż, link usunięty (Stajnia na Górce ma kartę na slaskie.travel).
+- `sztolniapstraga.pl`: strona przejęta, link zastąpiony przez `kopalniasrebra.pl` (tam bilety do obu obiektów).
+- Zmienione adresy: Świat Techniki (dolnivitkovice.cz), Hobbypark (bospor.info), skansen w Pszczynie (https), zagroda żubrów (bez `www`, tylko http).
+- Większość adresów podniesiona z http do https (strona wczytała się po https).
+- Nie udało się wczytać z naszej strony (timeout, ale to samo dotyczy pewnej strony muzeum w Chorzowie, więc to sieć, nie martwe strony): kapieliskolesne.pl, muzeumgpe-chorzow.pl, parklinowysilesia.eu, opprydultowy.eu. Zostawione bez zmian, do sprawdzenia przez kogoś z Polski.
+- Przyciski mają podpis zależny od adresu: „Strona internetowa”, „Strona na Facebooku” albo `url_label` z danych (artykuł, opis szlaku).

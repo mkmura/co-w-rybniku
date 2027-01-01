@@ -84,6 +84,10 @@ def validate(data: dict) -> list[str]:
 
         if p.get("url") is not None and not re.match(r"^https?://", str(p["url"])):
             bad("url ma zaczynać się od http:// albo https://")
+        if p.get("url_label") is not None and (not isinstance(p["url_label"], str) or not 0 < len(p["url_label"]) <= 40):
+            bad("url_label to krótki tekst (do 40 znaków) na przycisku linku")
+        if p.get("url_label") and not p.get("url"):
+            bad("url_label bez url")
         src = p.get("source") or {}
         if not src.get("label") or not str(src.get("url", "")).startswith("https://"):
             bad("brak source (skąd wiemy, gdzie to jest)")

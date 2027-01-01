@@ -200,3 +200,33 @@ def test_round_three_places_are_where_they_should_be_and_marked():
     assert "free" not in place("szyszka_park_szczyrk")                          # portal nie podaje ceny
     assert 45 < places.distance_km(place("szczyrk_mountain_resort")["lat"], place("szczyrk_mountain_resort")["lon"]) <= 100
     assert "kwietnia do października" in place("dinopark_ostrava")["season"]
+
+
+# Adresy, które sprawdziliśmy ręcznie i które przestały służyć swojemu obiektowi. Nie wracają do danych.
+DEAD_HOSTS = ("stajnia.eu", "sztolniapstraga.pl")
+
+
+def test_no_link_points_to_a_site_that_is_known_to_be_dead_or_hijacked():
+    for p in DATA["places"]:
+        for field in (p.get("url"), (p.get("source") or {}).get("url")):
+            host = re.sub(r"^https?://(www\.)?", "", str(field or "")).split("/")[0].lower()
+            assert host not in DEAD_HOSTS, f"{p['id']}: {host} nie jest już stroną obiektu"
+
+
+def test_object_link_is_not_just_the_tourist_portal_page_again():
+    # Przycisk ze stroną ma prowadzić do obiektu. Portal turystyczny jest już w linii ze źródłem.
+    for p in DATA["places"]:
+        if p.get("url"):
+            assert "slaskie.travel" not in p["url"], f"{p['id']}: przycisk i źródło to ten sam portal"
+
+
+def test_link_label_is_short_and_needs_a_link():
+    assert places.validate(DATA) == []
+    bad = copy.deepcopy(DATA)
+    bad["places"][0].pop("url", None)
+    bad["places"][0]["url_label"] = "Opis"
+    assert any("url_label bez url" in x for x in places.validate(bad))
+    bad = copy.deepcopy(DATA)
+    bad["places"][0]["url"] = "https://example.pl"
+    bad["places"][0]["url_label"] = "x" * 41
+    assert any("url_label" in x for x in places.validate(bad))

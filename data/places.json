@@ -13,7 +13,7 @@
       "free": true,
       "blurb": "Kąpielisko nad zalewem Pniowiec: strzeżona w sezonie plaża o długości 60 m, toalety, wstęp bez opłat.",
       "season": "Przez cały rok; ratownicy pracują w wakacje.",
-      "url": "http://mosir.rybnik.pl/obiekty/kapielisko-pniowiec",
+      "url": "https://mosir.rybnik.pl/obiekty/kapielisko-pniowiec",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1019442/kpielisko-pniowiec-w-rybniku"},
       "checked": "2027-01-01"
     },
@@ -27,7 +27,7 @@
       "indoor": "out",
       "blurb": "Ośrodek MOSiR: kąpielisko w dawnej niecce basenowej, wodny plac zabaw, place zabaw, pumptrack i boisko. Wodny plac zabaw Pluskadełko (ul. Hotelowa 12) jest bezpłatny i działa sezonowo (według rybnikinfo.pl).",
       "season": "Portal podaje, że obiekt działa cały rok; godziny kąpieliska sprawdź u organizatora.",
-      "url": "http://mosir.rybnik.pl/obiekty/osrodek-w-rybniku-kamieniu",
+      "url": "https://mosir.rybnik.pl/obiekty/osrodek-w-rybniku-kamieniu",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1019441/kpielisko-kamie----orodek-w-rybniku-kamieniu"},
       "checked": "2027-01-01"
     },
@@ -42,7 +42,7 @@
       "blurb": "Sezonowy ośrodek z basenami, dwiema zjeżdżalniami, wodnym placem zabaw dla najmłodszych, placem zabaw, boiskami i przystanią kajakową (kajaki za dopłatą).",
       "season": "Tylko lato, przy sprzyjającej pogodzie.",
       "hours": "Maj: pn–pt 12–18, sob–nd 10–18. Czerwiec: pn–pt 10–20, sob–nd 9–20. Lipiec i sierpień: codziennie 9–20. Wrzesień: codziennie 10–18.",
-      "url": "http://www.mosir.rybnik.pl",
+      "url": "https://www.mosir.rybnik.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1011014/osrodek-rekreacyjno-sportowy-ruda"},
       "checked": "2027-01-01"
     },
@@ -58,7 +58,7 @@
       "blurb": "Całoroczny park wodny: basen rekreacyjny z jacuzzi, rwącą rzeką i grotą, basen sportowy 25 m, brodzik dla dzieci, zjeżdżalnie, spa i grota solna.",
       "season": "Przez cały rok.",
       "hours": "Codziennie 6–22 (zjeżdżalnie do 21:45).",
-      "url": "http://www.parkwodny.zory.pl",
+      "url": "https://www.parkwodny.zory.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/378102/park-wodny-aquarion-w-zorach"},
       "checked": "2027-01-01"
     },
@@ -73,7 +73,7 @@
       "free": false,
       "blurb": "Park wodny z dziesięcioma strefami: sport, rekreacja, strefa surfingu, sauny i spa. Jest też basen zewnętrzny i nauka pływania dla dzieci.",
       "season": "Przez cały rok.",
-      "url": "http://www.wodnypark.tychy.pl",
+      "url": "https://www.wodnypark.tychy.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1019202/wodny-park-tychy"},
       "checked": "2027-01-01"
     },
@@ -88,7 +88,7 @@
       "free": false,
       "blurb": "Park wodny w trzech strefach (rekreacja, sport, sauny): zjeżdżalnie, rwąca rzeka, basen z falą, strefa dla dzieci. Organizuje też urodziny w wodzie.",
       "season": "Przez cały rok.",
-      "url": "http://aquadrom.pl",
+      "url": "https://aquadrom.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1019201/aquadrom-ruda-slaska"},
       "checked": "2027-01-01"
     },
@@ -103,7 +103,7 @@
       "free": false,
       "blurb": "Pięć basenów, trzy zjeżdżalnie, basen do nauki pływania z brodzikami, basen solankowy, sauna i jacuzzi. Baseny są w środku i na zewnątrz.",
       "season": "Przez cały rok.",
-      "url": "http://www.parkwodny.com.pl",
+      "url": "https://www.parkwodny.com.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/2334/aquapark-w-tarnowskich-gorach"},
       "checked": "2027-01-01"
     },
@@ -161,7 +161,7 @@
       "age_label": "od 5 lat", "age_min": 60,
       "blurb": "Park linowy w lesie na Równicy: sześć tras i ponad sto atrakcji. Zielona trasa jest od 5 lat, niebieska, pomarańczowa, żółta i czerwona od 7 lat, czarna od 10 lat. Wymagania co do wzrostu sprawdź na stronie parku.",
       "season": "Portal podaje, że park działa cały rok.",
-      "url": "http://www.parklinowy.pl",
+      "url": "https://www.parklinowy.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1019199/park-linowy-na-gorze-rownica"},
       "checked": "2027-01-01"
     },
@@ -177,7 +177,7 @@
       "age_label": "od 3 lat", "age_min": 36,
       "blurb": "Rodzinny park linowy: cztery trasy, 800 m i 70 przeszkód, darmowa trampolina i piaskownica dla maluchów. Trasa „szypułki” jest dla dzieci od 3 lat do 120 cm wzrostu, pozostałe mają progi wzrostu (zielona 140 cm, czerwona 170 cm, czarna 160 cm).",
       "season": "Portal podaje, że park działa cały rok.",
-      "url": "http://parklinowykatowice.pl/",
+      "url": "https://parklinowykatowice.pl/",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/1019415/park-linowy-trzy-maupy"},
       "checked": "2027-01-01"
     },
@@ -222,7 +222,7 @@
       "blurb": "Zagroda w parku, gdzie można oglądać żubry i inne zwierzęta z platformy widokowej, z ścieżką edukacyjną i salą z filmem 3D (pod dachem).",
       "season": "Przez cały rok, codziennie 9–19.",
       "hours": "Karmienie: od listopada do marca o 9, 11, 13 i 15, od kwietnia do października o 10, 12, 14 i 16.",
-      "url": "http://www.zubry.pszczyna.pl/pl/",
+      "url": "http://zubry.pszczyna.pl/",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/nature/3824/pokazowa-zagroda-zubrow-w-pszczynie_00174"},
       "checked": "2027-01-01"
     },
@@ -237,7 +237,7 @@
       "free": false,
       "blurb": "Planetarium i park nauki po przebudowie z 2022 roku: wystawy o astronomii, meteorologii i sejsmologii, duży kulisty ekran, symulatory lotu i wieża widokowa. Organizuje zajęcia dla dzieci z podziałem na klasy.",
       "season": "Przez cały rok.",
-      "url": "http://www.planetarium.edu.pl",
+      "url": "https://www.planetarium.edu.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/pl-PL/Poi/Pokaz/2928/559/planetarium-slaskie-i-obserwatorium-astronomiczne"},
       "checked": "2027-01-01"
     },
@@ -252,7 +252,7 @@
       "free": false,
       "blurb": "Dawna kopalnia Hoym w Niewiadomiu: interaktywne centrum nauki SOWA, wystawa maszyn parowych, wieża widokowa i plac zabaw na około hektarze terenu. Dla dzieci warsztaty z robotyki i majsterkowania.",
       "season": "Przez cały rok.",
-      "url": "http://www.kopalniaignacy.pl",
+      "url": "https://www.kopalniaignacy.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/culturalheritage/1718/zabytkowa-kopalnia-ignacy"},
       "checked": "2027-01-01"
     },
@@ -268,7 +268,7 @@
       "age_label": "od 4 lat", "age_min": 48,
       "blurb": "Podziemne trasy w dawnej kopalni i sztolni, z czynną maszyną parową i parkami na powierzchni. Trasa rodzinna jest od 4. roku życia, zwiedzanie trwa 2–2,5 godziny. Rezerwacje na stronie obiektu.",
       "season": "Przez cały rok.",
-      "url": "http://sztolnialuiza.pl",
+      "url": "https://sztolnialuiza.pl",
       "source": {"label": "slaskie.travel", "url": "https://www.slaskie.travel/culturalheritage/1703"},
       "checked": "2027-01-01"
     },
@@ -283,7 +283,7 @@
       "free": false,
       "blurb": "Podziemna trasa w dawnej kopalni srebra, ołowiu i cynku, około 40 m pod ziemią: trasa około 1,7 km i rejs łodzią 270 m. Obiekt z listy UNESCO.",
       "season": "Przez cały rok.",
-      "url": "http://kopalniasrebra.pl",
+      "url": "https://kopalniasrebra.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/culturalheritage/1712/zabytkowa-kopalnia-srebra"},
       "checked": "2027-01-01"
     },
@@ -298,7 +298,7 @@
       "free": false,
       "blurb": "Dawna sztolnia odwadniająca kopalnię, którą zwiedza się płynąc łodzią pod ziemią. Część zespołu tarnogórskiego na liście UNESCO. Wiek, od którego można wejść, sprawdź na stronie obiektu.",
       "season": "Przez cały rok.",
-      "url": "http://sztolniapstraga.pl",
+      "url": "https://kopalniasrebra.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/culturalheritage/1709/sztolnia-czarnego-pstraga"},
       "checked": "2027-01-01"
     },
@@ -313,7 +313,7 @@
       "age_label": "dla każdego",
       "blurb": "Zabytkowa stacja z lokomotywownią, parowozami i wagonami. Pociągi turystyczne, parowe i spalinowe, jeżdżą dwiema trasami: do Stanicy i do Rybnika-Stodół. Są też drezyny i przejazdy tematyczne, na przykład z Mikołajem, z bajkami albo na Halloween.",
       "season": "Kursy zależą od pory roku. Poza sezonem jeżdżą wybrane terminy, a aktualny rozkład jest na stronie kolejki.",
-      "url": "http://kolejkarudy.pl",
+      "url": "https://kolejkarudy.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/1724"},
       "checked": "2027-01-01"
     },
@@ -327,7 +327,7 @@
       "indoor": "in",
       "blurb": "Muzeum w dawnej kopalni, z wystawami o historii Górnego Śląska, strefami rodzinnymi dla dzieci i panoramiczną windą na 40-metrowej wieży szybu.",
       "hours": "Wtorek–niedziela 10–20, poniedziałek zamknięte (wg portalu).",
-      "url": "http://www.muzeumslaskie.pl",
+      "url": "https://www.muzeumslaskie.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/culturalheritage/3657/muzeum-slaskie"},
       "checked": "2027-01-01"
     },
@@ -355,7 +355,7 @@
       "indoor": "out",
       "blurb": "Mały skansen w parku: przeniesione drewniane budynki z XIX wieku, regionalna karczma w zabytkowym młynie. Są audioprzewodniki dla dzieci.",
       "hours": "Pn–pt 9–17, sob–nd 10–18 (wg portalu).",
-      "url": "http://www.skansen.pszczyna.pl",
+      "url": "https://www.skansen.pszczyna.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/3154/skansen-zagroda-wsi-pszczynskiej-w-pszczynie"},
       "checked": "2027-01-01"
     },
@@ -368,7 +368,7 @@
       "lat": 49.978116, "lon": 18.940392,
       "indoor": "in",
       "blurb": "Barokowa rezydencja książąt pszczyńskich, od 1946 roku muzeum, z zachowanym wyposażeniem wnętrz. Obok park z zagrodą żubrów i skansenem.",
-      "url": "http://www.zamek-pszczyna.pl",
+      "url": "https://www.zamek-pszczyna.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/culturalheritage/3189/zamek-w-pszczynie"},
       "checked": "2027-01-01"
     },
@@ -396,6 +396,7 @@
       "free": true,
       "blurb": "Spacerowy szlak z Brennej Centrum doliną Hołcyny do Chaty Grabowej i Ogrodu Bajek: po drodze rzeźby postaci z legend i zadania dla dzieci. Trasa ma 6,5 km, w górę około 2 godzin, w dół około 1,5 godziny. Szlak jest w Brennej (Beskid Śląski), a nie w Ustroniu.",
       "url": "https://mapa-turystyczna.pl/trail/bajkowy-szlak-utopca-tb",
+      "url_label": "Opis szlaku",
       "source": {"label": "mapa-turystyczna.pl", "url": "https://mapa-turystyczna.pl/node/11597"},
       "checked": "2027-01-01"
     },
@@ -423,7 +424,7 @@
       "free": true,
       "blurb": "Ogród botaniczny w lesie Obora, wstęp bezpłatny: Zaczarowany Ogród (roślinny labirynt oglądany z platformy), kolekcje roślin, ścieżki i plac zabaw. Mini ZOO jest zamknięte na przebudowę. Lokalne media zapowiadają jego ponowne otwarcie wiosną 2027.",
       "hours": "Zaczarowany Ogród: codziennie od 7:00 do zmierzchu.",
-      "url": "http://www.arboretum-raciborz.com.pl",
+      "url": "https://www.arboretum-raciborz.com.pl",
       "source": {"label": "arboretum-raciborz.com.pl", "url": "https://www.arboretum-raciborz.com.pl/"},
       "checked": "2027-01-01"
     },
@@ -452,7 +453,7 @@
       "indoor": "out",
       "blurb": "Park rekreacyjny o powierzchni około 5 ha na dawnej bocznicy kopalnianej: trzy fontanny, gejzer, staw z wyspą i sztucznym wodospadem, plac zabaw dla małych dzieci, ścianki wspinaczkowe, skatepark i ścieżki do spacerów, jazdy na rowerze i rolkach. Dzieci do 16 lat wchodzą bez opłaty, a bilety obowiązują tylko w sezonie (maj–wrzesień) w piątki po południu i w weekendy.",
       "hours": "Kwiecień–wrzesień 7–23, październik–marzec 8–22.",
-      "url": "http://www.marklowice.pl",
+      "url": "https://www.marklowice.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/2354/gminne-centrum-rekreacji-w-marklowicach"},
       "checked": "2027-01-01"
     },
@@ -467,7 +468,7 @@
       "free": false,
       "blurb": "Duży park rodzinny w stylu Dzikiego Zachodu: ponad 50 atrakcji, m.in. karuzele, kina 5D, małe zoo, park linowy i pokazy kaskaderskie. Część atrakcji jest pod dachem, więc da się tu pójść także w deszczowy dzień.",
       "season": "Przez cały rok.",
-      "url": "http://www.twinpigs.zory.pl",
+      "url": "https://www.twinpigs.zory.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/entertainment/2353/park-rozrywki-twinpigs"},
       "checked": "2027-01-01"
     },
@@ -482,7 +483,7 @@
       "free": false,
       "blurb": "Największy w Polsce park tematyczny, ponad 40 atrakcji na 26 ha, od spokojnych dla maluchów po ekstremalne. Część atrakcji nie ma ograniczeń wieku i wzrostu, inne mają progi wzrostu.",
       "season": "Sezonowo, godziny i cennik na stronie parku.",
-      "url": "http://www.legendia.pl",
+      "url": "https://www.legendia.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/19645/legendia-slaskie-wesole-miasteczko-w-chorzowie"},
       "checked": "2027-01-01"
     },
@@ -497,7 +498,7 @@
       "free": false,
       "blurb": "Jedyna w Polsce nizinna kolej linowa, z gondolami i krzesełkami, przejazd nad Parkiem Śląskim. Pełna runda trwa około 40 minut.",
       "season": "Portal podaje, że kolejka działa cały rok.",
-      "url": "http://parkslaski.pl/3-parkslaski-kolej-linowa-elka",
+      "url": "https://parkslaski.pl/3-parkslaski-kolej-linowa-elka",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/pl-PL/Poi/Pokaz/257250/5948/kolejka-linowa-elka"},
       "checked": "2027-01-01"
     },
@@ -551,7 +552,6 @@
       "indoor": "out",
       "blurb": "Stadnina w Parku Leśnym koło Wodzisławia. Dla najmłodszych są oprowadzanki (konia prowadzi instruktor), początkujący jeżdżą na lonży albo w zastępie. W ofercie są też przejażdżki bryczką i hipoterapia.",
       "hours": "Do uzgodnienia telefonicznie. Orientacyjnie: wtorek, czwartek, piątek 15–19, sobota i niedziela 14–18.",
-      "url": "https://slaskie.travel/poi/15552/osrodek-jezdziecki-w-parku-lesnym-u-kaczyny-w-rogo",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/15552/osrodek-jezdziecki-w-parku-lesnym-u-kaczyny-w-rogo"},
       "checked": "2027-01-01"
     },
@@ -564,7 +564,6 @@
       "lat": 50.013556, "lon": 18.499211,
       "indoor": "both",
       "blurb": "Gospodarstwo agroturystyczne z całoroczną nauką jazdy konnej, także dla dzieci (na maneżu, w hali lub w terenie, początkujący na lonży). Wśród kilkunastu koni są kuce felińskie. Dzieci mają własny basenik i plac zabaw. Przed przyjazdem skontaktuj się ze stajnią.",
-      "url": "http://www.stajnia.eu",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/2278/the-agritourism-farm-stajnia-na-gorce-in-marklowic"},
       "checked": "2027-01-01"
     },
@@ -607,7 +606,7 @@
       "indoor": "both",
       "blurb": "Obiekt stylizowany na średniowieczny zamek z restauracją, podgrodziem i Polem Bitewnym. Według strony obiektu w każdy weekend są tu bajkowe animacje, pokazy i zabawy dla rodzin, więc sprawdź kalendarz imprez. To przede wszystkim restauracja, a nie park atrakcji.",
       "hours": "Restauracja: poniedziałek–piątek 12–22, sobota i niedziela 11–22.",
-      "url": "http://www.warownia.com.pl",
+      "url": "https://www.warownia.com.pl",
       "source": {"label": "slaskie.travel", "url": "https://metropolia.slaskie.travel/en-US/Poi/Pokaz/19426/2975/warownia-pszczynskich-rycerzy-restaurant"},
       "checked": "2027-01-01"
     },
@@ -622,7 +621,7 @@
       "free": true,
       "blurb": "Duży, ogólnodostępny park rodzinny tuż za granicą. Jest dużo huśtawek, drewnianych domków, karuzela i kolejka linowa, a także miasteczko ruchu drogowego z rondem i sygnalizacją (warto wziąć rower, hulajnogę lub odbijak). W parku jest też Mauglího ranč, czyli małe zoo: kozy, owce, lamy, świnki morskie, drób, a pawie chodzą swobodnie. Obok jest Mauglího stezka.",
       "season": "Park jest dostępny przez cały rok. Godziny podaje operator (Bospor), więc sprawdź je przed wyjazdem.",
-      "url": "http://www.bospor.info/cz/hobby-park/zakladni-informace/",
+      "url": "https://www.bospor.info",
       "source": {"label": "slevomat.cz", "url": "https://www.slevomat.cz/vylety/9644-hobby-park-bohumin"},
       "checked": "2027-01-01"
     },
@@ -654,6 +653,7 @@
       "blurb": "Plac zabaw w formie dziecięcego parku linowego przy tężni solankowej, nad stawem z molem. W okolicy są też łąka kwietna, stoły do gier planszowych i plenerowa biblioteczka. Park linowy opisano w komunikacie miasta z 2019 roku, a sama tężnia jest w Mapach Google oznaczona jako otwarta.",
       "season": "Teren jest dostępny całą dobę.",
       "url": "https://portalkomunalny.pl/rybnik-zacheca-do-odwiedzania-tezni-i-parku-linowego-395738/",
+      "url_label": "Artykuł o tym miejscu",
       "source": {"label": "portalkomunalny.pl", "url": "https://portalkomunalny.pl/rybnik-zacheca-do-odwiedzania-tezni-i-parku-linowego-395738/"},
       "checked": "2027-01-01"
     },
@@ -668,7 +668,7 @@
       "free": true,
       "blurb": "Otwarty obiekt przy hali MOSiR: forma zabawy dla dzieci i ćwiczeń siłowych dla dorosłych. Strona MOSiR nie podaje ograniczeń wieku ani wzrostu. W parku Cegielnia MOSiR wymienia też tężnię solankową, miasteczko ruchu drogowego i skatepark.",
       "season": "Dostępny całą dobę, przez cały tydzień.",
-      "url": "http://mosir.zory.pl/park-linowy/",
+      "url": "https://mosir.zory.pl/park-linowy/",
       "source": {"label": "mosir.zory.pl", "url": "https://mosir.zory.pl/park-linowy/"},
       "checked": "2027-01-01"
     },
@@ -682,6 +682,7 @@
       "indoor": "out",
       "blurb": "Miejski park rekreacyjny: plac zabaw rozbudowany w 2024 roku, street workout i tor rowerowy ze slopestyle, dirtem i pumptrackiem. Katalog visiton.pl wymienia też park linowy. Godziny i zasady poszczególnych atrakcji sprawdź na miejscu.",
       "url": "https://visiton.pl/en/miejsca-atrakcje-zabytki/parki-rozrywki/ad/5945-rodzinny-park-rozrywki-trzy-wzgorza.html",
+      "url_label": "Opis w serwisie turystycznym",
       "source": {"label": "Wodzisław Śląski, sprawozdanie za 2024", "url": "https://wodzislawslaski.esesja.pl/zalaczniki/303169/rpr_2884235.pdf"},
       "checked": "2027-01-01"
     },
@@ -735,7 +736,7 @@
       "indoor": "in",
       "free": false,
       "blurb": "Kryty park trampolin: strefy trampolin, zjeżdżalnie, tory przeszkód, ścianki wspinaczkowe i basen z kulkami, a dla rodziców kawiarnia. Bilety i godziny sprawdź na stronie parku.",
-      "url": "http://fly-park.eu/radlin",
+      "url": "https://fly-park.eu/radlin",
       "source": {"label": "Mapy Google", "url": "https://www.google.com/maps/search/FlyPark+Radlin+Rybnicka+125c"},
       "checked": "2027-01-01"
     },
@@ -779,7 +780,7 @@
       "age_label": "do 12 lat", "age_min": 0, "age_max": 143,
       "blurb": "Kryty plac zabaw: trzypoziomowy labirynt ze zjeżdżalniami, pokój z pluszakami, sala kinowa z Xboksem i tematyczne urodziny z animatorkami.",
       "hours": "codziennie 10–21",
-      "url": "http://www.zoolandia.eu",
+      "url": "https://www.zoolandia.eu",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/1006784/plac-zabaw-zoolandia"},
       "checked": "2027-01-01"
     },
@@ -942,7 +943,7 @@
       "free": false,
       "blurb": "Ekologiczny park rozrywki i edukacji na około 5000 m² w centrum miasta, głównie z drewna: park linowy, strefa kreatywnej zabawy z 30 stołami do gier, Eko Kręgielnia, arena trampolin, 13-metrowy Goryl, Tajemniczy Krokodyl i interaktywna piaskownica. Jest strefa dla rodziców z przekąskami. Godziny i bilety sprawdź na stronie parku.",
       "season": "Cały rok.",
-      "url": "http://parkwdeche.pl",
+      "url": "https://parkwdeche.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/1019452/park-w-deche"},
       "checked": "2027-01-01"
     },
@@ -956,7 +957,7 @@
       "indoor": "both",
       "blurb": "Park tematyczny o dziejach właścicieli Żywca, od Komorowskich po Habsburgów: na zewnątrz stoi 23 miniatury budowli w skali 1:15 lub 1:33. W odrestaurowanym Pałacu Nowym są wystawy o życiu dworskim i miejskim.",
       "season": "Cały rok.",
-      "url": "http://www.muzeum-zywiec.pl",
+      "url": "https://www.muzeum-zywiec.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/15782/park-miniatur-w-zywcu"},
       "checked": "2027-01-01"
     },
@@ -970,7 +971,7 @@
       "indoor": "both",
       "blurb": "Rodzinny park na 5 ha: miniatury budowli świata, ruchome dinozaury, prehistoryczne oceanarium, kino 6D, labirynt w kukurydzy, plac zabaw, Wieża Mocy i park linowy z trasą dla małych dzieci. Są też warsztaty. Bilety i godziny sprawdź na stronie parku.",
       "season": "Według portalu cały rok.",
-      "url": "http://www.dream-park.pl",
+      "url": "https://www.dream-park.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/2279/dream-park-w-ochabach"},
       "checked": "2027-01-01"
     },
@@ -1001,7 +1002,7 @@
       "free": false,
       "blurb": "Pięć atrakcji przy zamku Ogrodzieniec: Park Miniatur (makiety zamków Szlaku Orlich Gniazd), Park Rozrywki w rycerskim klimacie dla dzieci, Park Doświadczeń Fizycznych (45 urządzeń i dwa symulatory), Dom Legend i Strachów oraz tor saneczkowy River Splash. To wyprawa na cały dzień, ok. 80 km od Rybnika.",
       "season": "Sezonowo. Godziny sprawdź na stronie parku przed wyjazdem.",
-      "url": "http://www.park-ogrodzieniec.pl",
+      "url": "https://www.park-ogrodzieniec.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/19770/park-ogrodzieniec"},
       "checked": "2027-01-01"
     },
@@ -1015,7 +1016,7 @@
       "indoor": "out",
       "blurb": "Mini zoo z zagrodą edukacyjną: dzieci i dorośli karmią i głaszczą kozy, owce, króliki, krowy, alpaki, kury i kaczki, pod opieką gospodarzy. Są zajęcia o pracy rolnika, plac zabaw, altana i miejsce na ognisko.",
       "season": "Dla rodzin w weekendy od maja do września, 11–16, przy sprzyjającej pogodzie. W tygodniu tylko grupy (min. 20 osób) po umówieniu.",
-      "url": "http://zagrodafolwarczek.pl",
+      "url": "https://zagrodafolwarczek.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/touristoffer/1018227/zagroda-folwarczek"},
       "checked": "2027-01-01"
     },
@@ -1029,7 +1030,7 @@
       "indoor": "both",
       "blurb": "Zabawkowa kopalnia dla dzieci przy Sztolni Królowa Luiza: pod ziemią i na powierzchni dzieci wydobywają żwirek zamiast węgla, ładują go, wożą wagonikami i przenośnikami i wywożą szybem „Bartek”. Zabawa uczy pracy zespołowej. Zasady wejścia i ceny sprawdź na stronie Sztolni.",
       "season": "Cały rok.",
-      "url": "http://www.sztolnialuiza.pl",
+      "url": "https://www.sztolnialuiza.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/1019435/bajtel-gruba-park-12-c-w-zabrzu"},
       "checked": "2027-01-01"
     },
@@ -1043,7 +1044,7 @@
       "indoor": "out",
       "blurb": "Rodzinny park rozrywki: Góral Golf (17 małych pól adventure golfa, dla każdego wieku), Linowa Wioska, Karuzela Drzewo kręcąca się wokół dużego drzewa oraz ChillZone z leżakami, huśtawkami i lodami. Szczegóły o atrakcjach dla dzieci i bilety sprawdź na stronie parku.",
       "season": "Według portalu cały rok. Godziny na stronie parku.",
-      "url": "http://szyszkapark.pl",
+      "url": "https://szyszkapark.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/1019455/szyszka-park"},
       "checked": "2027-01-01"
     },
@@ -1071,7 +1072,7 @@
       "indoor": "in",
       "free": false,
       "blurb": "Interaktywne centrum nauki w dawnej hucie, 14 000 m²: Świat Dzieci, Świat Nauki i Odkryć oraz Świat Przyrody, do tego kino naukowe i pokazy doświadczeń. W sąsiedniej hali jest Mały Świat Techniki U6 (historia hutnictwa), polecany dla młodszych dzieci.",
-      "url": "http://www.svet-techniky-ostrava.cz",
+      "url": "https://www.dolnivitkovice.cz/velky-svet-techniky",
       "source": {"label": "Sygic Travel", "url": "https://travel.sygic.com/en/poi/science-and-technology-center-ostrava-poi:51007"},
       "checked": "2027-01-01"
     },
@@ -1115,7 +1116,7 @@
       "indoor": "in",
       "free": false,
       "blurb": "Muzeum zabawek w budynku dworca autobusowego: kolekcja z różnych epok (jest m.in. wczesna lalka Barbie i model kolejki), cztery sekcje, a przy wyjściu sklepik ze starymi zabawkami. Dzieci do 3 lat wchodzą bezpłatnie.",
-      "url": "http://www.muzeumhracekostrava.cz/",
+      "url": "https://www.muzeumhracekostrava.cz/",
       "source": {"label": "Severní Morava travel", "url": "https://severnimorava.travel/?p=6460"},
       "checked": "2027-01-01"
     },

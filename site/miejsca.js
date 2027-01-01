@@ -29,6 +29,12 @@ window.Miejsca = (() => {
   const color = (p) => COLORS[p.kind] || "#66666c";
   const openLink = (p) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
   const routeLink = (p) => `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`;
+  /** Podpis przycisku ze stroną: wiadomo, czy to strona obiektu, Facebook czy tylko opis. */
+  const pageLabel = (p) => {
+    if (p.url_label) return p.url_label;
+    try { if (/(^|\.)facebook\.com$/i.test(new URL(p.url).hostname)) return "Strona na Facebooku"; } catch (e) { /* zły adres pokaże się jako zwykła strona */ }
+    return "Strona internetowa";
+  };
 
   // --- Filtry ----------------------------------------------------------------------------------
 
@@ -169,7 +175,7 @@ ${folders}
       el("span", { class: "meta", style: "display:block" }, `${p.kind}, ${p.town}, ${p.km} km`),
       el("div", { class: "actions" },
         el("button", { type: "button", class: "btn", onclick: () => focusRow(p.id) }, "Szczegóły"),
-        el("a", { class: "btn alt", href: openLink(p), target: "_blank", rel: "noopener" }, "Otwórz w Mapach")));
+        el("a", { class: "btn alt", href: openLink(p), target: "_blank", rel: "noopener" }, "Otwórz w Google Maps")));
   }
 
   function drawPins() {
@@ -244,13 +250,13 @@ ${folders}
       el("p", {}, p.blurb),
       el("dl", { class: "facts" }, facts.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
       el("div", { class: "actions" },
-        el("a", { class: "btn", href: openLink(p), target: "_blank", rel: "noopener" }, "Otwórz w Mapach"),
-        el("a", { class: "btn alt", href: routeLink(p), target: "_blank", rel: "noopener" }, "Wyznacz trasę"),
-        page ? el("a", { class: "btn alt", href: page, target: "_blank", rel: "noopener" }, "Strona obiektu") : null,
-        mapStatus === "ready" ? el("button", { type: "button", class: "btn alt", onclick: () => showOnMap(p) }, "Pokaż na mapie") : null),
-      el("p", { class: "meta" }, `Sprawdzone ${dmy(p.checked)}. Źródło: `,
+        el("a", { class: "btn", href: openLink(p), target: "_blank", rel: "noopener" }, "Otwórz w Google Maps"),
+        el("a", { class: "btn alt", href: routeLink(p), target: "_blank", rel: "noopener" }, "Dojazd w Google Maps"),
+        page ? el("a", { class: "btn alt", href: page, target: "_blank", rel: "noopener" }, pageLabel(p)) : null,
+        mapStatus === "ready" ? el("button", { type: "button", class: "btn alt", onclick: () => showOnMap(p) }, "Pokaż na mapie wyżej") : null),
+      el("p", { class: "meta" }, `Sprawdzone ${dmy(p.checked)}. Opis i położenie na podstawie: `,
         src ? el("a", { href: src, target: "_blank", rel: "noopener" }, p.source.label) : p.source.label,
-        ". Ceny i godziny potwierdź na stronie obiektu."));
+        ". Ceny i godziny sprawdź na stronie obiektu albo zadzwoń, bo potrafią się zmieniać."));
   }
 
   function render() {
