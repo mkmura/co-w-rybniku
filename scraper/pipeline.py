@@ -23,6 +23,27 @@ def _similar(a: str, b: str) -> bool:
     return SequenceMatcher(None, na, nb).ratio() >= 0.85
 
 
+# słowa, które nic nie mówią o tym, które to wydarzenie (miasto, rodzaj miejsca, spójniki)
+_GENERIC_WORDS = {"rybnik", "rybnick", "koscio", "parafi", "sanktu", "bazyli", "kaplic", "katedr", "wydarz",
+                  "zapras", "serdec", "polecam", "miejsk", "gminn"}
+
+
+def _stems(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", norm(text))
+    return {w[:6] for w in words if len(w) >= 5 and w[:6] not in _GENERIC_WORDS and w[:7] != "rybnick"}
+
+
+def _related(a: Event, b: Event) -> bool:
+    """To samo wydarzenie opisane różnymi tytułami: „Koncerty noworoczne w rybnickich kościołach” z kalendarza miasta
+    i „Koncert noworoczny – Kościół w Kłokocinie” z artykułu. Wymagamy tej samej godziny (co do minuty), braku
+    sprzecznych miejsc i co najmniej dwóch wspólnych słów kluczowych, żeby nie sklejać dwóch różnych koncertów."""
+    if not (a.has_time and b.has_time and a.start == b.start and a.city == b.city):
+        return False
+    if a.venue and b.venue and not _similar(a.venue, b.venue):
+        return False
+    return len(_stems(a.title) & _stems(b.title)) >= 2
+
+
 def fill_time(ev: Event) -> Event:
     """Wydarzenie bez godziny, której organizator nie podał w polu, ale wpisał ją w opisie („godz. 18”, „o 17.00”).
 
@@ -54,6 +75,9 @@ def merge(events: list[Event], priorities: dict[str, int]) -> list[dict]:
             if same_day and same_time and lead.city == ev.city and _similar(lead.title, ev.title):
                 group.append(ev)
                 break
+            if _related(lead, ev):
+                group.append(ev)
+                break
         else:
             groups.append([ev])
 
@@ -72,6 +96,9 @@ def merge(events: list[Event], priorities: dict[str, int]) -> list[dict]:
             timed = next((e for e in group[1:] if e.has_time), None)
             if timed:
                 out["start"], out["has_time"] = timed.start.isoformat(), True
+        if any(not _similar(lead.title, e.title) for e in group[1:]):
+            # połączone mimo różnych tytułów: pokazujemy najbardziej szczegółowy (z miejscem), id zostaje po liderze
+            out["title"] = max((e.title for e in group), key=len)
         out["id"] = lead.id
         out["sources"] = [{"key": e.source, "url": e.url} for e in group]
         out.pop("source", None)

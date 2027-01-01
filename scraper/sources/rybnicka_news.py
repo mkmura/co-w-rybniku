@@ -21,7 +21,7 @@ from bs4 import BeautifulSoup
 
 from .. import http
 from ..model import TZ, Event
-from ..textutil import classify, clean, detect_district, find_start_times
+from ..textutil import classify, clean, detect_district, find_start_times, norm
 from .base import Source
 
 BASE = "https://www.rybnicka.eu"
@@ -110,7 +110,7 @@ def parse_article(html: str) -> dict:
     h1 = soup.find("h1")
     return {
         "title": clean(h1.get_text(" ")) if h1 else "",
-        "paragraphs": paras[:12],
+        "paragraphs": paras[:24],
         "sponsored": "artykuł sponsorowany" in soup.get_text(" ").lower(),
     }
 
@@ -230,6 +230,107 @@ def build_event(article: Article, body: dict, today: date) -> Event | None:
     )
 
 
+# --- artykuł o kilku wydarzeniach (np. cykl koncertów w różnych kościołach) ---------------------------------
+_PLACE = re.compile(
+    r"(?:\b(?:w|we)\s+)?\b(?P<kind>[Kk]ościele|[Ss]anktuarium|[Bb]azylice|[Kk]aplicy|[Pp]arafii|[Kk]atedrze)\s+"
+    r"(?P<rest>(?:(?:\b(?:pw|św|ks|im|nr|ul)\.)|[^.,;()\n])+)"
+)
+_PLACE_CUT = re.compile(
+    r"\s+(?:odb[ęe]d\w+|wyst[ąa]p\w*|zabrzmi\w*|za[śs]piewa\w*|zagra\w*|rozpocznie\w*|poprowadz\w*|oraz|"
+    r"a\s+nast[ęe]pnie|i\s+\d)\b.*$"
+)
+_PLACE_NOUN = {"kościele": "Kościół", "sanktuarium": "Sanktuarium", "bazylice": "Bazylika", "kaplicy": "Kaplica",
+               "parafii": "Parafia", "katedrze": "Katedra"}
+_KINDS = [("koncert", "Koncert"), ("spektakl", "Spektakl"), ("jarmark", "Jarmark"), ("kiermasz", "Kiermasz"),
+          ("warsztat", "Warsztaty"), ("wystaw", "Wystawa")]
+_QUALIFIERS = [("noworoczn", "noworoczny"), ("bożonarodzeniow", "bożonarodzeniowy"), ("świąteczn", "świąteczny"),
+               ("kolęd", "kolędowy"), ("wielkanocn", "wielkanocny"), ("adwentow", "adwentowy")]
+
+
+def find_place(window: str) -> str | None:
+    """Miejsce z fragmentu „… w kościele św. Barbary w Boguszowicach Osiedlu, …”: „Kościół św. Barbary w …”."""
+    m = _PLACE.search(window or "")
+    if not m:
+        return None
+    rest = _PLACE_CUT.sub("", clean(m.group("rest"))).strip(" –-")
+    rest = re.sub(r"^Rzymskokatolick\w+\s+", "", rest)  # „Kościele Rzymskokatolickim pw. …” to zbędny dopisek
+    if len(rest) < 4:
+        return None
+    return f"{_PLACE_NOUN[m.group('kind').lower()]} {rest}"[:110]
+
+
+def _kind_title(text: str) -> str:
+    """„Koncert noworoczny” z treści artykułu: rzeczownik, który pojawia się pierwszy, plus przymiotnik, jeśli jest."""
+    low = (text or "").lower()
+    found = sorted((low.find(key), noun) for key, noun in _KINDS if key in low)
+    noun = found[0][1] if found else "Wydarzenie"
+    qual = next((adj for key, adj in _QUALIFIERS if key in low), "")
+    return f"{noun} {qual}".strip()
+
+
+def split_occurrences(text: str, today: date) -> list[tuple[date, tuple[int, int], str, str]]:
+    """Terminy z artykułu, w którym każda data ma własną godzinę i miejsce: (data, (g, m), miejsce, fragment).
+
+    Fragment zaczyna się na dacie i kończy przed następną. Liczymy tylko daty z przyszłości i tylko te,
+    przy których są i godzina, i miejsce, bo inaczej nie wiadomo, czy to osobne wydarzenie."""
+    text = text or ""
+    matches = list(DATE_RE.finditer(text))
+    out, seen = [], set()
+    for i, m in enumerate(matches):
+        dates = find_dates(m.group(0), today)
+        if not dates or dates[0][1] < today or dates[0][0] != dates[0][1]:
+            continue
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        window = text[m.start(): min(end, m.end() + 260)]
+        found = find_times(window) or next(iter(find_start_times(window)), None)
+        place = find_place(window)
+        if not found or not place:
+            continue
+        key = (dates[0][0], found[0], norm(place))
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append((dates[0][0], found[0], place, window))
+    return out
+
+
+def build_events(article: Article, body: dict, today: date) -> list[Event]:
+    """Jeden artykuł może zapraszać na kilka osobnych wydarzeń (cykl koncertów w kościołach): wtedy tworzymy
+    po jednym wydarzeniu na termin, z kościołem i godziną. Inaczej działa zwykły build_event."""
+    title = clean(body.get("title") or article.title)
+    paragraphs = body.get("paragraphs", [])
+    lead = " ".join(paragraphs[:3]) or article.summary
+    gate = f"{title} {lead}"
+    if NOT_EVENT_RE.search(title) or COVERED_RE.search(title) or not EVENT_RE.search(gate):
+        return []
+    full = " ".join(paragraphs)
+    occurrences = split_occurrences(full, today)
+    if len(occurrences) < 2:
+        ev = build_event(article, body, today)
+        return [ev] if ev else []
+    kind = _kind_title(gate)
+    note = "Wykryte automatycznie z artykułu w Gazecie Rybnickiej, więc sprawdź datę i godzinę w źródle."
+    if body.get("sponsored"):
+        note += " Artykuł sponsorowany."
+    events = []
+    for day, (h, mi), place, window in occurrences:
+        events.append(Event(
+            title=f"{kind} – {place}"[:140],
+            start=datetime(day.year, day.month, day.day, h, mi, tzinfo=TZ),
+            end=None,
+            has_time=True,
+            source="rybnicka_news",
+            url=article.url,
+            venue=place,
+            address=None,
+            district=detect_district(place, title),
+            categories=[c for c in classify(title, lead) if c != "Inne"] or ["Inne"],
+            free=True if FREE_RE.search(full) else None,
+            description=clean(f"{note} {window}")[:420],
+        ))
+    return events
+
+
 class RybnickaNews(Source):
     key = "rybnicka_news"
     label = "Gazeta Rybnicka (wiadomości)"
@@ -261,7 +362,5 @@ class RybnickaNews(Source):
                 body = parse_article(http.get_text(article.url))
             except Exception:
                 body = {}
-            ev = build_event(article, body, today)
-            if ev is not None:
-                events.append(ev)
+            events.extend(build_events(article, body, today))
         return events

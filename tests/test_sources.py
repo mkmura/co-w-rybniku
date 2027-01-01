@@ -792,3 +792,83 @@ def test_pipeline_fills_missing_time_from_description_only_for_single_day_events
     assert fill_time(exhibition).has_time is False  # wystawa wielodniowa nie ma jednej godziny
     already = Event(title="Koncert", start=day.replace(hour=20), source="x", url="u", description="Początek o 19:00")
     assert fill_time(already).start.hour == 20  # godzina z pola ma pierwszeństwo
+
+
+# --- artykuł o cyklu koncertów: osobne wydarzenia z kościołami i łączenie z kalendarzem miasta -----------------
+
+CYCLE_PARAGRAPHS = [
+    "Przed nami świąteczno-noworoczne koncerty w rybnickich kościołach z udziałem orkiestry i zaproszonych gości.",
+    "Pierwszy z koncertów zaplanowano na niedzielę 3 stycznia, po mszy, która rozpocznie się o 17.00 "
+    "w kościele Najświętszego Serca Pana Jezusa w Niedobczycach.",
+    "Solista zaśpiewa też podczas koncertu 31 stycznia (po mszy o 15.00) w kościele św. Brata Alberta w Kamieniu.",
+    "Wokalistka wystąpi 6 stycznia w Kościele Wniebowzięcia NMP w Rybnickiej Kuźni (po mszy o 16.00) "
+    "oraz 17 stycznia Kościele Rzymskokatolickim pw. Świętej Trójcy w Popielowie (po mszy o 17.00).",
+    "Kolędy zabrzmią 24 stycznia o 16.00 w kościele św. Barbary w Boguszowicach Osiedlu, a następnie "
+    "31 stycznia o 11.30 w kościele w Kłokocinie. Zapraszamy!",
+]
+
+
+def _cycle_events():
+    from datetime import date
+
+    from scraper.sources import rybnicka_news
+
+    article = rybnicka_news.Article("Gwiazdy z orkiestrą w rybnickich kościołach", "https://www.rybnicka.eu/x/idn:1")
+    return rybnicka_news.build_events(article, {"title": article.title, "paragraphs": CYCLE_PARAGRAPHS}, date(2027, 1, 1))
+
+
+def test_rybnicka_news_article_with_many_dates_gives_one_event_per_church():
+    events = _cycle_events()
+    got = {(e.start.strftime("%d.%m %H:%M"), e.venue) for e in events}
+    assert got == {
+        ("03.01 17:00", "Kościół Najświętszego Serca Pana Jezusa w Niedobczycach"),
+        ("31.01 15:00", "Kościół św. Brata Alberta w Kamieniu"),
+        ("06.01 16:00", "Kościół Wniebowzięcia NMP w Rybnickiej Kuźni"),
+        ("17.01 17:00", "Kościół pw. Świętej Trójcy w Popielowie"),
+        ("24.01 16:00", "Kościół św. Barbary w Boguszowicach Osiedlu"),
+        ("31.01 11:30", "Kościół w Kłokocinie"),
+    }
+    assert all(e.has_time and e.title.startswith("Koncert noworoczny – ") for e in events)
+    assert {e.district for e in events} == {"Niedobczyce", "Kamień", "Rybnicka Kuźnia", "Popielów", "Boguszowice", "Kłokocin"}
+
+
+def test_rybnicka_news_article_with_one_date_stays_single_event():
+    from datetime import date
+
+    from scraper.sources import rybnicka_news
+
+    article = rybnicka_news.Article("Kiermasz świąteczny w Parku S1", "https://www.rybnicka.eu/x/idn:2")
+    body = {"title": article.title, "paragraphs": ["Zapraszamy na kiermasz 19 grudnia od godz. 10 do 18 w Parku Handlowym S1."]}
+    events = rybnicka_news.build_events(article, body, date(2026, 12, 18))
+    assert len(events) == 1 and events[0].title == "Kiermasz świąteczny w Parku S1"
+
+
+def _plain(title, start, venue=None, source="rybnik_eu", city="Rybnik"):
+    from scraper.model import Event
+
+    return Event(title=title, start=start, end=None, has_time=True, source=source, url="https://example.com/" + title[:8],
+                 venue=venue, address=None, district=None, city=city, categories=["Koncerty"], free=None, price=None,
+                 image=None, description="", ticket_url=None)
+
+
+def test_merge_joins_city_cycle_entry_with_specific_concert_and_church_from_article():
+    at = datetime(2027, 1, 24, 16, 0, tzinfo=TZ)
+    generic = _plain("Koncerty noworoczne w rybnickich kościołach", at)
+    specific = _plain("Koncert Noworoczny w Parafii św. Barbary w Boguszowicach Osiedlu", at)
+    article = _plain("Koncert noworoczny – Kościół św. Barbary w Boguszowicach Osiedlu", at, "Kościół św. Barbary w Boguszowicach Osiedlu", "rybnicka_news")
+    other_time = _plain("Koncerty noworoczne w rybnickich kościołach", datetime(2027, 1, 17, 17, 0, tzinfo=TZ))
+    merged = pipeline.merge([generic, specific, article, other_time], {"rybnik_eu": 70, "rybnicka_news": 20})
+    assert len(merged) == 2
+    one = next(m for m in merged if m["start"].startswith("2027-01-24"))
+    assert one["venue"] == "Kościół św. Barbary w Boguszowicach Osiedlu"
+    assert "Boguszowicach" in one["title"] and len(one["sources"]) == 3
+
+
+def test_merge_keeps_different_concerts_at_the_same_time_apart():
+    at = datetime(2027, 1, 24, 17, 0, tzinfo=TZ)
+    a = _plain("Leszek Możdżer Solo", at, "Teatr Ziemi Rybnickiej")
+    b = _plain("Koncert noworoczny – Kościół w Kłokocinie", at, "Kościół w Kłokocinie", "rybnicka_news")
+    c = _plain("Warsztaty ceramiczne dla dorosłych", at)
+    d = _plain("Warsztaty origami dla dzieci", at, "Biblioteka")
+    e = _plain("Koncert noworoczny w Parafii św. Anny", at, "Kościół św. Anny")
+    assert len(pipeline.merge([a, b, c, d, e], {})) == 5
