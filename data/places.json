@@ -115,8 +115,9 @@
       "address": "ul. Toszecka 137, Gliwice",
       "lat": 50.312168, "lon": 18.669526,
       "indoor": "out",
-      "blurb": "Kilka basenów na świeżym powietrzu blisko centrum: płytkie brodziki, basen ze zjeżdżalnią, plac zabaw, boiska i punkty z jedzeniem.",
-      "url": "http://www.kapieliskolesne.pl",
+      "blurb": "Kilka basenów na świeżym powietrzu blisko centrum: płytkie brodziki, basen ze zjeżdżalnią, plac zabaw, boiska i punkty z jedzeniem. Zarządca zapowiada gruntowną modernizację, bo ekspertyzy uznały dalsze korzystanie z niecek za niebezpieczne. Czy basen będzie czynny latem 2027, sprawdź u zarządcy.",
+      "url": "https://mzuk.gliwice.pl/2026/12/29/coraz-blizej-modernizacji-kapieliska-lesnego/",
+      "url_label": "Komunikat zarządcy (MZUK Gliwice)",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/entertainment/19482/kapielisko-lesne-w-gliwicach"},
       "checked": "2027-01-01"
     },

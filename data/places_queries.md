@@ -116,3 +116,4 @@ Dodane: Szyszka Park i Szczyrk Mountain Resort (slaskie.travel, współrzędne z
 - Większość adresów podniesiona z http do https (strona wczytała się po https).
 - Nie udało się wczytać z naszej strony (timeout, ale to samo dotyczy pewnej strony muzeum w Chorzowie, więc to sieć, nie martwe strony): kapieliskolesne.pl, muzeumgpe-chorzow.pl, parklinowysilesia.eu, opprydultowy.eu. Zostawione bez zmian, do sprawdzenia przez kogoś z Polski.
 - Przyciski mają podpis zależny od adresu: „Strona internetowa”, „Strona na Facebooku” albo `url_label` z danych (artykuł, opis szlaku).
+- Kąpielisko Leśne (Gliwice): `kapieliskolesne.pl` nie otwierało się z naszej sieci, a zarządca (MZUK Gliwice) ogłosił 29.12.2026 gruntowną modernizację (ekspertyzy: niecki niebezpieczne; projekt do połowy lutego 2027, roboty możliwe od przełomu 2027/2028, brak informacji o sezonie 2027). Przycisk prowadzi do komunikatu zarządcy, w opisie jest uwaga. Do sprawdzenia wiosną, czy basen w ogóle ruszy.
