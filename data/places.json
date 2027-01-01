@@ -1,5 +1,5 @@
 {
-  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka, Hobbypark w Bohumínie, kolej w Rudach, park linowy w Radlinie, Park Linowy w Żorach, Trzy Wzgórza, Dimbo, Roszków, park przy tężni w Paruszowcu, Park nad Nacyną, FlyPark Radlin, Dżungla, Xtreme KiDS, Funzeum, Kolejkowo, House of Air, ZOO Ostrawa, Landek Park i Szlak Bajkowe Bielsko-Biała mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny; free = false dla komercyjnych obiektów z biletami (cennik jest na stronie obiektu, nie przepisujemy go); bez pola = cena niepotwierdzona. Bezpłatność Szlaku Bajkowe Bielsko-Biała jest z portalu szlakowe.pl.",
+  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka, Hobbypark w Bohumínie, kolej w Rudach, park linowy w Radlinie, Park Linowy w Żorach, Trzy Wzgórza, Dimbo, Roszków, park przy tężni w Paruszowcu, Park nad Nacyną, FlyPark Radlin, Dżungla, Xtreme KiDS, Funzeum, Kolejkowo, House of Air, ZOO Ostrawa i Landek Park mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny; free = false dla komercyjnych obiektów z biletami (cennik jest na stronie obiektu, nie przepisujemy go); bez pola = cena niepotwierdzona.",
   "updated": "2027-01-01",
   "places": [
     {
@@ -852,21 +852,6 @@
       "blurb": "Muzeum górnictwa z podziemnym korytarzem (około 250 m) i prawdziwymi stanowiskami pracy górników, kolejka kopalniana z lat 60., centrum linowe, sala zabaw Smolíčkov i family gym, boisko i workout. Są zwiedzania z animatorem.",
       "url": "https://www.landekpark.cz/pl",
       "source": {"label": "landekpark.cz", "url": "https://www.landekpark.cz/pl"},
-      "checked": "2027-01-01"
-    },
-    {
-      "id": "bajkowe_bielsko",
-      "name": "Szlak Bajkowe Bielsko-Biała",
-      "kind": "Szlak i przyroda",
-      "town": "Bielsko-Biała",
-      "address": "start przy Ratuszu, plac Ratuszowy 1, Bielsko-Biała",
-      "lat": 49.821744, "lon": 19.050661,
-      "indoor": "out",
-      "free": true,
-      "age_label": "dla każdego",
-      "blurb": "Spacerowa pętla 1,7 km na około godzinę, bardzo łatwa. Pięć miejsc z bohaterami bajek ze Studia Filmów Rysunkowych: Pampalini, Reksio, Bolek i Lolek, żaby we frakach na kamienicy Pod Żabami i postacie z „Porwania Baltazara Gąbki”. Dzieci szukają kolejnych rzeźb jak w grze miejskiej.",
-      "url": "https://www.slaskie.travel/article/1020230/szlak-spacerowy-bajkowe-bielsko-biala",
-      "source": {"label": "slaskie.travel", "url": "https://www.slaskie.travel/article/1020230/szlak-spacerowy-bajkowe-bielsko-biala"},
       "checked": "2027-01-01"
     },
     {

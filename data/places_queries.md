@@ -83,6 +83,7 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 - Pluskadełko (ul. Hotelowa 12): jest 260 m od kompleksu w Kamieniu, więc opisane w jednym wpisie „kamien”.
 - Park Linowy Zdrojowy w Goczałkowicach-Zdroju: brak oficjalnej informacji poza wizytówką Google.
 - Pirat Sala Zabaw Rybnik, Xtreme KiDS Knurów, Beebeelandia Knurów, Funpark Giraffe Ostrawa: są tylko wizytówki w Mapach Google, bez strony do sprawdzenia godzin i wieku.
+- Szlak Bajkowe Bielsko-Biała (1,7 km, pięć rzeźb bohaterów bajek, start przy Ratuszu): to spacer po pomnikach w mieście, bez zabawy po drodze. Dodany i zaraz usunięty.
 - Głazy, pomniki i pojedyncze rzeźby bez zabawy: zgodnie z zasadą wyżej nie dodajemy.
 
 ## Do sprawdzenia

@@ -151,7 +151,7 @@ def test_free_is_true_false_or_missing_and_commercial_places_are_marked_paid():
     assert any("free" in x for x in places.validate(broken(free=1)))
     for pid in ("legendia", "slaskie_zoo", "aquadrom", "funzeum_gliwice", "flypark_radlin", "zoo_ostrawa"):
         assert place(pid)["free"] is False, pid
-    for pid in ("utopiec", "bajkowe_bielsko", "park_kuronia_sosnowiec", "park_linowy_zory"):
+    for pid in ("utopiec", "park_kuronia_sosnowiec", "park_linowy_zory"):
         assert place(pid)["free"] is True, pid
     # nic, co kosztuje, nie może być jednocześnie oznaczone jako darmowe
     assert not [p["id"] for p in DATA["places"] if p.get("free") is True and p["kind"] == "Zabawa i rozrywka"
@@ -166,6 +166,10 @@ def test_range_is_up_to_100_km_and_czech_and_gliwice_points_are_where_they_shoul
     assert 18 < places.distance_km(place("funzeum_gliwice")["lat"], place("funzeum_gliwice")["lon"]) < 30
     assert place("funzeum_gliwice")["lat"] != place("kolejkowo_gliwice")["lat"]   # ta sama galeria, osobne wejścia
     assert max(p["km"] for p in places.build(DATA, NOW)["places"]) <= 100
+
+
+def test_city_statue_walks_are_not_on_the_list():
+    assert "bajkowe_bielsko" not in {p["id"] for p in DATA["places"]}
 
 
 def test_query_list_exists_and_keeps_the_rules():
