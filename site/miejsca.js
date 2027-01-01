@@ -8,14 +8,14 @@
    lista i pobieranie plików działają dalej. Korzysta z $, el, fold z app.js i z Shared (zajecia.js). */
 window.Miejsca = (() => {
   const { safeUrl, dmy, plural } = Shared;
-  const KM_OPTIONS = [15, 30, 50];
+  const KM_OPTIONS = [15, 30, 50, 75, 100];
   // kolory pinezek i pasków; te same, co zmienne --k-* w style.css (mapa rysuje je w SVG/HTML, więc tu są wartości)
   const COLORS = {
     "Park linowy": "#1d4ed8", "Zoo i zwierzęta": "#b0174f", "Basen i kąpielisko": "#0e7490", "Nauka i technika": "#7b2fc4",
     "Muzea i zabytki": "#b85c00", "Szlak i przyroda": "#0a7d52", "Zabawa i rozrywka": "#d42b1e",
   };
   const INDOOR_TEXT = { in: "Pod dachem", both: "Część pod dachem", out: "Na dworze" };
-  const state = { kinds: new Set(), q: "", rain: false, free: false, km: "" };
+  const state = { kinds: new Set(), q: "", rain: false, free: false, paid: false, km: "" };
   let DATA = { places: [], kinds: [], origin: { lat: 50.0971, lon: 18.5463, name: "Rybnik" } };
   let PLACES = [];
   let built = false;
@@ -49,6 +49,7 @@ window.Miejsca = (() => {
       if (state.kinds.size && !state.kinds.has(p.kind)) return false;
       if (state.rain && p.indoor === "out") return false;
       if (state.free && p.free !== true) return false;
+      if (state.paid && p.free !== false) return false;
       if (limit != null && p.km > limit) return false;
       if (!ageFits(p, a)) return false;
       if (state.q) {
@@ -206,7 +207,8 @@ ${folders}
 
   function row(p) {
     const tags = el("div", { class: "tags" },
-      p.free ? el("span", { class: "plate" }, "Za darmo") : null,
+      p.free === true ? el("span", { class: "plate" }, "Za darmo") : null,
+      p.free === false ? el("span", { class: "tag" }, "Płatne") : null,
       el("span", { class: "tag" }, INDOOR_TEXT[p.indoor]),
       p.age_label ? el("span", { class: "tag" }, p.age_label) : null);
     const art = el("article", { class: "co mi", "data-open": "false", "data-id": p.id, style: `--cat:${color(p)}` });
@@ -235,6 +237,7 @@ ${folders}
       p.age_label ? ["Wiek", p.age_label] : null,
       p.hours ? ["Godziny", p.hours] : null,
       p.season ? ["Sezon", p.season] : null,
+      p.free != null ? ["Wstęp", p.free ? "bezpłatny" : "płatny, cennik jest na stronie obiektu"] : null,
       ["Od Rybnika", `${p.km} km w linii prostej (dojazd jest dłuższy)`],
     ].filter(Boolean);
     box.append(
@@ -286,7 +289,8 @@ ${folders}
     sel.append(el("option", { value: "" }, "Każda odległość"), ...KM_OPTIONS.map((n) => el("option", { value: String(n) }, `do ${n} km`)));
     sel.addEventListener("change", () => { state.km = sel.value; rerender(); });
     $("mi-rain").addEventListener("click", () => { state.rain = !state.rain; rerender(); });
-    $("mi-free").addEventListener("click", () => { state.free = !state.free; rerender(); });
+    $("mi-free").addEventListener("click", () => { state.free = !state.free; if (state.free) state.paid = false; rerender(); });
+    $("mi-paid").addEventListener("click", () => { state.paid = !state.paid; if (state.paid) state.free = false; rerender(); });
     let timer;
     $("mi-q").addEventListener("input", (e) => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value.trim(); rerender(); }, 150); });
     $("mi-reset").addEventListener("click", () => { reset(); Shared.clearAge(); rerender(); });
@@ -300,6 +304,7 @@ ${folders}
     $("mi-km").value = state.km;
     $("mi-rain").setAttribute("aria-pressed", String(state.rain));
     $("mi-free").setAttribute("aria-pressed", String(state.free));
+    $("mi-paid").setAttribute("aria-pressed", String(state.paid));
     document.querySelectorAll("#mi-kinds [data-kind]").forEach((b) => b.setAttribute("aria-pressed", String(state.kinds.has(b.dataset.kind))));
   }
 
@@ -311,6 +316,7 @@ ${folders}
     if (state.q) p.set("q", state.q);
     if (state.rain) p.set("deszcz", "1");
     if (state.free) p.set("darmo", "1");
+    if (state.paid) p.set("platne", "1");
     if (kmLimit() != null) p.set("km", String(kmLimit()));
   }
 
@@ -319,11 +325,12 @@ ${folders}
     state.q = p.get("q") || "";
     state.rain = p.get("deszcz") === "1";
     state.free = p.get("darmo") === "1";
+    state.paid = !state.free && p.get("platne") === "1";
     state.km = KM_OPTIONS.includes(Number(p.get("km"))) ? String(Number(p.get("km"))) : "";
   }
 
   function reset() {
-    Object.assign(state, { q: "", rain: false, free: false, km: "" });
+    Object.assign(state, { q: "", rain: false, free: false, paid: false, km: "" });
     state.kinds.clear();
   }
 

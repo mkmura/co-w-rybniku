@@ -20,7 +20,7 @@ INDOOR = {"in", "out", "both"}
 ID_RE = re.compile(r"^[a-z0-9_]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RYBNIK = (50.0971, 18.5463)  # środek miasta, od niego liczymy odległości
-MAX_KM = 80                  # dalej niż to nie jest „blisko Rybnika”; łapie też zamienione współrzędne
+MAX_KM = 100                 # dalej niż to nie jest wycieczka na jeden dzień; łapie też zamienione współrzędne
 
 
 def distance_km(lat: float, lon: float, origin: tuple[float, float] = RYBNIK) -> float:
@@ -61,14 +61,14 @@ def validate(data: dict) -> list[str]:
             bad("indoor to in, out albo both")
         if isinstance(p.get("checked"), str) and not DATE_RE.match(p["checked"]):
             bad("checked ma mieć postać RRRR-MM-DD")
-        if p.get("free") not in (None, True):
-            bad("free to true albo brak pola (brak = nie wiadomo)")
+        if "free" in p and not isinstance(p["free"], bool):
+            bad("free to true (wstęp bezpłatny), false (płatny) albo brak pola (brak = nie wiadomo)")
 
         lat, lon = p.get("lat"), p.get("lon")
         if not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in (lat, lon)):
             bad("lat i lon mają być liczbami")
         else:
-            if not (49 <= lat <= 51 and 17.5 <= lon <= 20):
+            if not (49 <= lat <= 51.3 and 17.2 <= lon <= 20.3):
                 bad(f"współrzędne {lat}, {lon} są poza Śląskiem (zamienione lat i lon?)")
             elif distance_km(lat, lon) > MAX_KM:
                 bad(f"{distance_km(lat, lon):.0f} km od Rybnika, więcej niż {MAX_KM}")

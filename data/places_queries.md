@@ -1,0 +1,96 @@
+# Jak szukamy miejsc do zakładki „Miejsca”
+
+Ten plik jest po to, żeby nie układać listy zapytań od nowa. Przy każdym przejściu dopisujemy, co już sprawdzone, i zostawiamy w „Do sprawdzenia” to, co czeka. Dane trafiają do `data/places.json`.
+
+## Zasady
+
+- Zasięg: do 100 km od Rybnika w linii prostej (walidacja w `scraper/places.py`, `MAX_KM`). Czechy po drugiej stronie granicy (Ostrawa, Beskidy) też się liczą.
+- Bierzemy miejsca, w których dziecko coś robi: plac zabaw, park linowy, zwierzęta, woda, pociągi, nauka, szlak z zadaniami albo bajkowymi postaciami.
+- Nie dopisujemy głazów, pojedynczych pomników, tablic, kapliczek ani skwerów bez atrakcji, nawet jeśli Mapy Google mają je jako „atrakcję turystyczną”.
+- Każde miejsce sprawdzamy na stronie obiektu albo w slaskie.travel. Samo hasło z bloga lub wizytówka Google nie wystarcza do opisu.
+- Współrzędne: pierwszy wybór to „wskazówki dojazdu” w slaskie.travel. Gdy ich nie ma, bierzemy pinezkę z wizytówki w Mapach Google (w linku `!3d…!4d…` albo kod plus) i dopisujemy ją do wyjątków w polu `_comment`. Nie zgadujemy.
+- Status w Mapach Google („Zamknięte na stałe”, „Tymczasowo zamknięte”) sprawdzamy przed dodaniem. Zamknięte na stałe nie wchodzi na listę.
+- Pole `free`: `true`, gdy źródło mówi, że wstęp jest bezpłatny. `false`, gdy to obiekt z biletami (cennika nie przepisujemy, bo się zmienia). Brak pola oznacza, że ceny nie potwierdzono.
+
+## Hasła ogólne (Mapy Google i wyszukiwarka)
+
+Szukamy z miastem lub punktem środkowym z listy niżej.
+
+- atrakcje dla dzieci
+- plac zabaw tematyczny, duży plac zabaw, wodny plac zabaw
+- park rozrywki dla dzieci, rodzinny park rozrywki
+- park linowy, park linowy dla dzieci, park trampolin
+- sala zabaw, kryty plac zabaw (na deszcz)
+- mini zoo, zagroda edukacyjna, zagroda alpak, stadnina, kucyki, jazda konna dla dzieci
+- skansen, gospodarstwo edukacyjne, ogród doświadczeń, park nauki
+- kolejka wąskotorowa, kolejka parkowa, muzeum kolejnictwa
+- kąpielisko, basen z zjeżdżalniami, aquapark
+- bajkowy szlak, ścieżka edukacyjna dla dzieci, ścieżka z zadaniami, szlak z krasnalami
+- Czechy: atrakcje pro děti, pohádková stezka, dětské hřiště, zábavní park, ZOO
+
+## Hasła szczegółowe (konkretne nazwy do sprawdzenia)
+
+Park Tematyczny nad Nacyną, Pluskadełko, Skatepark Rybnik, Park Kozie Górki, Fikolandia i Baza u Cioci Kloci (Wodzisław), Park Trampolin w Jarze Południowym (Jastrzębie-Zdrój), Sensory park Tarnogórska 129 (Gliwice), Park Przygód i Atrakcji Wilkowice, Bajka Pana Kleksa, Alpakarnia Poczesna, Hokus Pokus Żarki, Dream Park Ochaby, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias Goczałkowice, Park Ogrodzieniec, Szyszka Park Szczyrk, Park w Deche Bielsko-Biała.
+
+## Punkty środkowe wyszukiwania (lat, lon)
+
+| Miejsce | Współrzędne |
+|---|---|
+| Rybnik | 50.0971, 18.5463 |
+| Katowice | 50.2649, 19.0238 |
+| Gliwice | 50.2945, 18.6714 |
+| Bielsko-Biała | 49.8225, 19.0458 |
+| Cieszyn | 49.7497, 18.6328 |
+| Racibórz | 50.0919, 18.2194 |
+| Ostrawa | 49.8209, 18.2625 |
+| Opole (skraj zasięgu) | 50.6751, 17.9213 |
+
+W Mapach Google: `https://www.google.com/maps/search/<hasło>/@<lat>,<lon>,12z?hl=pl`. Wyniki są w liście po lewej, a link każdego wyniku zawiera współrzędne.
+
+## Portale, z których bierzemy kandydatów
+
+- Śląskie z Dzieckiem (Śląska Organizacja Turystyczna): zdzieckiem.slaskie.travel. Listy: parki rozrywki `object_type[]=195`, zoo i ogrody `196`, skateparki `882`, parki linowe `stype=tags&phrase=parklinowypoi`, zagrody edukacyjne `zagrodyedukacyjnedladziecipoi`, trasy edukacyjne `trasyedukacyjnedladzieci`, trasy piesze dla dzieci `trasypieszedladzieci`, wyprawy przyrodnicze `wyprawyprzyrodniczezdziecmipoi`. Wyszukiwanie po frazie: `search?stype=poi&phrase=plac+zabaw`. Strona obiektu ma współrzędne w linku „wskazówki dojazdu”.
+- slaskie.travel i beskidy.travel (oficjalny przewodnik, trasy i obiekty).
+- familek.pl (listy miejsc per miasto), kompasik.pl (per miasto, z informacją o płatności), rybnikinfo.pl, atrakcjedzieciece.pl, polskieszlaki.pl.
+- gospodarstwaedukacyjne.pl (Szlak Gospodarstw Edukacyjnych).
+- orlegniazda.pl, slaskiesmaki.pl, zabytkitechniki.pl, przyroda.slaskie.travel (tematyczne szlaki województwa).
+- Czechy: kudyznudy.cz (naučné stezky, výlety pro děti), turistika.cz.
+
+## Szlaki jak Utopiec
+
+Bajkowy Szlak Utopca w Brennej jest zwykłym szlakiem pieszym z rzeźbami, tabliczkami i zadaniami dla dzieci. Takie szlaki nie mają wspólnego oznaczenia, bo każda gmina robi swoje. Znajdziemy je tak:
+
+1. Lista „trasy edukacyjne dla dzieci” w zdzieckiem.slaskie.travel (tag `trasyedukacyjnedladzieci`), z mapą trasy i opisem.
+2. Hasła „szlak bajkowy”, „ścieżka z zadaniami”, „aleja bajek”, „szlak z rzeźbami” plus nazwa miejscowości.
+3. Dla Czech: „pohádková stezka”, „stezka pro děti”, „hra se razítky”.
+
+Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra terenowa, stemple), nie zwykłe ścieżki przyrodnicze z tablicami.
+
+## Mapy Google: co już przejrzano
+
+| Hasło i obszar | Kiedy |
+|---|---|
+| sala zabaw dla dzieci, okolice Rybnika | 2027-01-01 |
+| atrakcje dla dzieci Ostrava | 2027-01-01 |
+| Kolejkowo, Funzeum, House of Air, Gliwice | 2027-01-01 |
+| park linowy (Rybnik, Radlin, Żory, Wodzisław, Racibórz) | 2027-01-01 |
+| kolejka wąskotorowa, zagroda, mini zoo, stadnina | wcześniej |
+
+## Sprawdzone i odrzucone
+
+- Stacyjkowo (Rudy): zamknięte na stałe, wpis usunięty.
+- Grzybówka w Rybniku: to tylko projekt z budżetu obywatelskiego, odrzucony do głosowania na 2027, nie ma go w terenie.
+- Pluskadełko (ul. Hotelowa 12): jest 260 m od kompleksu w Kamieniu, więc opisane w jednym wpisie „kamien”.
+- Park Linowy Zdrojowy w Goczałkowicach-Zdroju: brak oficjalnej informacji poza wizytówką Google.
+- Pirat Sala Zabaw Rybnik, Xtreme KiDS Knurów, Beebeelandia Knurów, Funpark Giraffe Ostrawa: są tylko wizytówki w Mapach Google, bez strony do sprawdzenia godzin i wieku.
+- Głazy, pomniki i pojedyncze rzeźby bez zabawy: zgodnie z zasadą wyżej nie dodajemy.
+
+## Do sprawdzenia
+
+- Rybnik i okolice: Skatepark Rybnik (strefa kids, pumptrack), Park Kozie Górki (ścieżka edukacyjna, plac zabaw), Fikolandia i Baza u Cioci Kloci w Wodzisławiu, Park Trampolin w Jarze Południowym (Jastrzębie-Zdrój, ul. Katowicka/Graniczna), Figlolandia w Żorach.
+- Gliwice i Zabrze: Sensory park przy ul. Tarnogórskiej 129 (bezpłatny, według miasta), Palmiarnia, Zamek Piastowski, Chatka Puchatka w Chudowie, Kopalnia Guido.
+- Zagłębie i okolice: Park Przygód i Atrakcji Wilkowice, Bajka Pana Kleksa, Alpakarnia Poczesna, Hokus Pokus Żarki, Dream Park Ochaby, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias w Goczałkowicach-Zdroju (zwiedzanie bezpłatne według rybnikinfo.pl), Park Ogrodzieniec, Park Miejski w Siewierzu, Szyszka Park w Szczyrku, Park w Deche w Bielsku-Białej.
+- Wodne place zabaw: Będzin-Warpie i Katowice-Piotrowice (zdzieckiem.slaskie.travel).
+- Zagrody i gospodarstwa: Stefanówka w Nowej Szarlejce, Owczarkowa Zagroda, Agroskałka w Przybynowie, Zielone Niwy, Niezapominajka w Garnku, U Gazdy w Brennej, Mini Zoo Żużela (Opolskie).
+- Szlaki dla dzieci: Beskidzka Ścieżka Planetarna, ścieżki w Ustroniu (Czantoria, Skalica, Olza), ścieżka Malinka w Wiśle, Aleja Bajek w Ustroniu, Brenna (Bukowa–Karkoszczonka), Góra Bucze.
+- Czechy: Science & Technology Centrum (Dolní Vítkovice, pinezka 49.8193319, 18.2825727), Muzeum zabawek w Ostrawie (49.8312882, 18.2804973), Skalka Family Park (Vřesina), DinoPark, Papilonia, „Po medvědích tlapkách” w Ostravicy i Čeladnej (szlaki z grą ze stemplami), Pohádková stezka Podhoří we Frenštáte pod Radhoštěm, naučná stezka Beskydské nebe.
