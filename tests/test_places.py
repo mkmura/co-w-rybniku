@@ -132,3 +132,14 @@ def test_page_ids_used_by_the_script_exist_in_the_html():
     for i in ids:
         assert f'id="{i}"' in html, i
     assert 'data-tab="places"' in html and '<script src="miejsca.js">' in html
+
+
+def test_narrow_gauge_railway_and_rope_parks_are_in_the_right_place():
+    # pinezka kolejki w Rudach była kiedyś ok. 5 km od stacji; Stacyjkowo jest zamknięte na stałe, więc go nie ma
+    kolejka = place("kolejka_rudy")
+    assert places.distance_km(kolejka["lat"], kolejka["lon"], (50.1899, 18.4640)) < 0.3
+    assert all(p["id"] != "stacyjkowo" for p in DATA["places"])
+    radlin = place("lesna_przygoda_radlin")
+    assert radlin["town"] == "Radlin" and places.distance_km(radlin["lat"], radlin["lon"]) < 15
+    assert places.distance_km(place("park_linowy_zory")["lat"], place("park_linowy_zory")["lon"]) < 20
+    assert place("park_linowy_paruszowiec")["town"] == "Rybnik"

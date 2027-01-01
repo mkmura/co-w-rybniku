@@ -1,5 +1,5 @@
 {
-  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka i Hobbypark w Bohumínie mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny.",
+  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka, Hobbypark w Bohumínie, kolej w Rudach, park linowy w Radlinie, Park Linowy w Żorach, Trzy Wzgórza, Dimbo, Roszków i park przy tężni w Paruszowcu mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny.",
   "updated": "2027-01-01",
   "places": [
     {
@@ -174,21 +174,6 @@
       "checked": "2027-01-01"
     },
     {
-      "id": "stacyjkowo",
-      "name": "Stacyjkowo Rudy",
-      "kind": "Park linowy",
-      "town": "Rudy",
-      "address": "ul. Szkolna 1, Rudy",
-      "lat": 50.188916, "lon": 18.465166,
-      "indoor": "out",
-      "age_label": "od 3 lat", "age_min": 36,
-      "blurb": "Dziecięcy park linowy przy zabytkowej stacji kolejki wąskotorowej: przeszkody na wysokości 2–3 m między drewnianymi domkami, bez sprzętu wspinaczkowego, bez limitu wzrostu. Obok bistro Peron 2. Można połączyć z przejażdżką kolejką.",
-      "season": "Od marca do października.",
-      "url": "http://www.stacyjkoworudy.pl",
-      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/actively/159704/stacyjkowo-rudy"},
-      "checked": "2027-01-01"
-    },
-    {
       "id": "lesny_park",
       "name": "Leśny Park Niespodzianek",
       "kind": "Zoo i zwierzęta",
@@ -308,10 +293,11 @@
       "kind": "Nauka i technika",
       "town": "Rudy",
       "address": "ul. Szkolna 1, Rudy",
-      "lat": 50.16921, "lon": 18.390345,
+      "lat": 50.1899048, "lon": 18.4640305,
       "indoor": "out",
-      "blurb": "Zabytkowa stacja z lokomotywami, wagonami i lokomotywownią, jak skansen kolejowy. Od wiosny do jesieni kursują pociągi turystyczne parowe i spalinowe, są też drezyny. Bilety i rozkład jazdy na stronie kolejki.",
       "age_label": "dla każdego",
+      "blurb": "Zabytkowa stacja z lokomotywownią, parowozami i wagonami. Pociągi turystyczne, parowe i spalinowe, jeżdżą dwiema trasami: do Stanicy i do Rybnika-Stodół. Są też drezyny i przejazdy tematyczne, na przykład z Mikołajem, z bajkami albo na Halloween.",
+      "season": "Kursy zależą od pory roku. Poza sezonem jeżdżą wybrane terminy, a aktualny rozkład jest na stronie kolejki.",
       "url": "http://kolejkarudy.pl",
       "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/poi/1724"},
       "checked": "2027-01-01"
@@ -620,6 +606,90 @@
       "season": "Park jest dostępny przez cały rok. Godziny podaje operator (Bospor), więc sprawdź je przed wyjazdem.",
       "url": "http://www.bospor.info/cz/hobby-park/zakladni-informace/",
       "source": {"label": "slevomat.cz", "url": "https://www.slevomat.cz/vylety/9644-hobby-park-bohumin"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "lesna_przygoda_radlin",
+      "name": "Park Linowy Leśna Przygoda w Radlinie",
+      "kind": "Park linowy",
+      "town": "Radlin",
+      "address": "ul. Wiosny Ludów 259, Radlin",
+      "lat": 50.0398688, "lon": 18.5007996,
+      "indoor": "out",
+      "age_label": "od 3 lat", "age_min": 36,
+      "blurb": "Park linowy w sosnowym lesie na granicy Radlina i Marklowic, obok restauracji Leśna Perła. Jest trasa dla dzieci od 3 lat oraz wyższe trasy dla starszych dzieci i dorosłych: mostki, kładki, siatki i zjazdy. Przed wejściem jest instruktaż, a parking leśny stoi przy wejściu.",
+      "season": "Park działa sezonowo. W Mapach Google jest oznaczony jako tymczasowo zamknięty, więc przed wyjazdem zadzwoń albo sprawdź profil na Facebooku.",
+      "url": "https://www.facebook.com/park.lesna.przygoda/",
+      "source": {"label": "infowodzislaw.pl", "url": "https://infowodzislaw.pl/park-linowy-lesna-przygoda-radlin/"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "park_linowy_paruszowiec",
+      "name": "Park linowy dla najmłodszych przy tężni, Paruszowiec",
+      "kind": "Park linowy",
+      "town": "Rybnik",
+      "address": "Paruszowiec, przy tężni solankowej, Rybnik",
+      "lat": 50.1024081, "lon": 18.5717609,
+      "indoor": "out",
+      "age_label": "dla najmłodszych",
+      "blurb": "Plac zabaw w formie dziecięcego parku linowego przy tężni solankowej, nad stawem z molem. W okolicy są też łąka kwietna, stoły do gier planszowych i plenerowa biblioteczka. Park linowy opisano w komunikacie miasta z 2019 roku, a sama tężnia jest w Mapach Google oznaczona jako otwarta.",
+      "season": "Teren jest dostępny całą dobę.",
+      "url": "https://portalkomunalny.pl/rybnik-zacheca-do-odwiedzania-tezni-i-parku-linowego-395738/",
+      "source": {"label": "portalkomunalny.pl", "url": "https://portalkomunalny.pl/rybnik-zacheca-do-odwiedzania-tezni-i-parku-linowego-395738/"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "park_linowy_zory",
+      "name": "Park linowy MOSiR w Żorach",
+      "kind": "Park linowy",
+      "town": "Żory",
+      "address": "ul. Folwarecka 1M, Żory",
+      "lat": 50.0439573, "lon": 18.6828055,
+      "indoor": "out",
+      "free": true,
+      "blurb": "Otwarty obiekt przy hali MOSiR: forma zabawy dla dzieci i ćwiczeń siłowych dla dorosłych. Strona MOSiR nie podaje ograniczeń wieku ani wzrostu. W parku Cegielnia MOSiR wymienia też tężnię solankową, miasteczko ruchu drogowego i skatepark.",
+      "season": "Dostępny całą dobę, przez cały tydzień.",
+      "url": "http://mosir.zory.pl/park-linowy/",
+      "source": {"label": "mosir.zory.pl", "url": "https://mosir.zory.pl/park-linowy/"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "trzy_wzgorza_wodzislaw",
+      "name": "Rodzinny Park Rozrywki Trzy Wzgórza",
+      "kind": "Zabawa i rozrywka",
+      "town": "Wodzisław Śląski",
+      "address": "ul. Franciszka Matuszczyka, Wodzisław Śląski",
+      "lat": 50.0089986, "lon": 18.4526339,
+      "indoor": "out",
+      "blurb": "Miejski park rekreacyjny: plac zabaw rozbudowany w 2024 roku, street workout i tor rowerowy ze slopestyle, dirtem i pumptrackiem. Katalog visiton.pl wymienia też park linowy. Godziny i zasady poszczególnych atrakcji sprawdź na miejscu.",
+      "url": "https://visiton.pl/en/miejsca-atrakcje-zabytki/parki-rozrywki/ad/5945-rodzinny-park-rozrywki-trzy-wzgorza.html",
+      "source": {"label": "Wodzisław Śląski, sprawozdanie za 2024", "url": "https://wodzislawslaski.esesja.pl/zalaczniki/303169/rpr_2884235.pdf"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "dimbo_plawniowice",
+      "name": "Dimbo Adventure Park Pławniowice",
+      "kind": "Park linowy",
+      "town": "Pławniowice",
+      "address": "ul. Plażowa 3, Pławniowice",
+      "lat": 50.3913901, "lon": 18.4959324,
+      "indoor": "out",
+      "blurb": "Park linowy przy plaży nad jeziorem: niskie, kolorowe przeszkody z mini tyrolkami dla dzieci oraz wyższe platformy i mosty dla młodzieży i dorosłych, a do tego tyrolka. Na miejscu są instruktorzy i asekuracja, obok stoi baza windsurfingowa. Strona nie podaje wieku, wzrostu, godzin ani sezonu, więc zapytaj przed wyjazdem.",
+      "url": "https://www.parklinowydimbo.pl/dimbo-adventure-park-plawniowice/",
+      "source": {"label": "parklinowydimbo.pl", "url": "https://www.parklinowydimbo.pl/dimbo-adventure-park-plawniowice/"},
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "park_linowy_roszkow",
+      "name": "Park Linowy Przystanek Roszków",
+      "kind": "Park linowy",
+      "town": "Roszków",
+      "address": "ul. Raciborska 42, Roszków",
+      "lat": 49.960064, "lon": 18.3023347,
+      "indoor": "out",
+      "blurb": "Park linowy w gminie Krzyżanowice, niedaleko Raciborza. Trasy, wiek i godziny podaje tylko profil na Facebooku, więc sprawdź go przed wyjazdem.",
+      "url": "https://www.facebook.com/parklinowyroszkow/",
+      "source": {"label": "Mapy Google", "url": "https://www.google.com/maps/place/Park+Linowy+Przystanek+Roszk%C3%B3w/@49.960064,18.3023347,17z"},
       "checked": "2027-01-01"
     }
   ]
