@@ -84,14 +84,20 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 - Park Linowy Zdrojowy w Goczałkowicach-Zdroju: brak oficjalnej informacji poza wizytówką Google.
 - Pirat Sala Zabaw Rybnik, Xtreme KiDS Knurów, Beebeelandia Knurów, Funpark Giraffe Ostrawa: są tylko wizytówki w Mapach Google, bez strony do sprawdzenia godzin i wieku.
 - Szlak Bajkowe Bielsko-Biała (1,7 km, pięć rzeźb bohaterów bajek, start przy Ratuszu): to spacer po pomnikach w mieście, bez zabawy po drodze. Dodany i zaraz usunięty.
+- Zagroda Alpaquero (Międzyrzecze Górne), U Gazdy (Brenna), Zielone Niwy (Niwy): portal opisuje programy dla grup, ale nie podaje zasad wejścia dla rodzin ani godzin. Wrócić, gdy będzie strona z terminami.
+- Naukotechnika w Świnnej: godziny 9–17 tylko po wcześniejszym uzgodnieniu, więc nie jest miejscem „na wskoczenie”.
 - Głazy, pomniki i pojedyncze rzeźby bez zabawy: zgodnie z zasadą wyżej nie dodajemy.
+
+## Runda 2 (2027-01-01)
+
+Dodane z Śląskie z Dzieckiem (współrzędne z „wskazówek dojazdu”): Park Miejski w Siewierzu, Park w Deche, Park Miniatur w Żywcu, Dream Park w Ochabach, Bajka Pana Kleksa, Park Ogrodzieniec, Zagroda Folwarczek w Ustroniu, Bajtel Gruba w Zabrzu.
 
 ## Do sprawdzenia
 
 - Rybnik i okolice: Skatepark Rybnik (strefa kids, pumptrack), Park Kozie Górki (ścieżka edukacyjna, plac zabaw), Fikolandia i Baza u Cioci Kloci w Wodzisławiu, Park Trampolin w Jarze Południowym (Jastrzębie-Zdrój, ul. Katowicka/Graniczna), Figlolandia w Żorach.
 - Gliwice i Zabrze: Sensory park przy ul. Tarnogórskiej 129 (bezpłatny, według miasta), Palmiarnia, Zamek Piastowski, Chatka Puchatka w Chudowie, Kopalnia Guido.
-- Zagłębie i okolice: Park Przygód i Atrakcji Wilkowice, Bajka Pana Kleksa, Alpakarnia Poczesna, Hokus Pokus Żarki, Dream Park Ochaby, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias w Goczałkowicach-Zdroju (zwiedzanie bezpłatne według rybnikinfo.pl), Park Ogrodzieniec, Park Miejski w Siewierzu, Szyszka Park w Szczyrku, Park w Deche w Bielsku-Białej.
+- Zagłębie i okolice: Park Przygód i Atrakcji Wilkowice, Alpakarnia Poczesna, Hokus Pokus Żarki, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias w Goczałkowicach-Zdroju (zwiedzanie bezpłatne według rybnikinfo.pl), Szyszka Park w Szczyrku.
 - Wodne place zabaw: Będzin-Warpie i Katowice-Piotrowice (zdzieckiem.slaskie.travel).
-- Zagrody i gospodarstwa: Stefanówka w Nowej Szarlejce, Owczarkowa Zagroda, Agroskałka w Przybynowie, Zielone Niwy, Niezapominajka w Garnku, U Gazdy w Brennej, Mini Zoo Żużela (Opolskie).
+- Zagrody i gospodarstwa: Stefanówka w Nowej Szarlejce, Owczarkowa Zagroda, Agroskałka w Przybynowie, Maciejówka w Ostrowie, Ferma Strusi w Kiełkowicach, Skansen Ochaby, Niezapominajka w Garnku, Centrum Pasterskie w Koniakowie, Mini Zoo Żużela (Opolskie). Strony obiektów na zdzieckiem.slaskie.travel są pod adresami `touristoffer/<id>/…`.
 - Szlaki dla dzieci: Beskidzka Ścieżka Planetarna, ścieżki w Ustroniu (Czantoria, Skalica, Olza), ścieżka Malinka w Wiśle, Aleja Bajek w Ustroniu, Brenna (Bukowa–Karkoszczonka), Góra Bucze.
 - Czechy: Science & Technology Centrum (Dolní Vítkovice, pinezka 49.8193319, 18.2825727), Muzeum zabawek w Ostrawie (49.8312882, 18.2804973), Skalka Family Park (Vřesina), DinoPark, Papilonia, „Po medvědích tlapkách” w Ostravicy i Čeladnej (szlaki z grą ze stemplami), Pohádková stezka Podhoří we Frenštáte pod Radhoštěm, naučná stezka Beskydské nebe.

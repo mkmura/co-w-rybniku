@@ -176,3 +176,12 @@ def test_query_list_exists_and_keeps_the_rules():
     text = (ROOT / "data" / "places_queries.md").read_text(encoding="utf-8")
     for needle in ("głaz", "100 km", "Mapy Google", "Sprawdzone i odrzucone", "Do sprawdzenia"):
         assert needle in text, needle
+
+
+def test_round_two_places_have_the_right_season_and_payment_marks():
+    assert "maja do września" in place("zagroda_folwarczek_ustron")["season"]   # zimą zagroda jest zamknięta
+    assert place("bajka_pana_kleksa")["free"] is False and place("park_w_deche_bielsko")["free"] is False
+    assert "free" not in place("park_miejski_siewierz")                          # portal nie podaje ceny
+    assert 75 < places.distance_km(place("park_ogrodzieniec")["lat"], place("park_ogrodzieniec")["lon"]) <= 100
+    assert places.distance_km(place("bajtel_gruba_zabrze")["lat"], place("bajtel_gruba_zabrze")["lon"],
+                              (place("luiza")["lat"], place("luiza")["lon"])) < 1
