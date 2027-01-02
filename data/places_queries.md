@@ -229,3 +229,6 @@ Strona ładuje teraz skrypty i style z numerem wersji (`?v=` z hasha commita, do
 
 ### Zdjęte z listy (2027-01-02, za zgodą użytkowniczki)
 Śląski Park Linowy w Chorzowie (dwa wpisy: `silesia_linowy` i `mini_linowy_chorzow`, prawdopodobnie ten sam obiekt) i Park Miniatur w Żywcu (`park_miniatur_zywiec`). Opinie w Mapach Google piszą, że są zamknięte lub zaniedbane, a u organizatorów nie udało się tego potwierdzić (strona parklinowysilesia.eu była nieosiągalna). Wrócą na listę, gdy ktoś potwierdzi, że działają (np. wpis z godzinami otwarcia z wizytówki albo strony obiektu). Lista ma teraz 198 miejsc.
+
+### Poprawka linku: Sztolnia Królowa Luiza i Bajtel Gruba (2027-01-02)
+Stary adres sztolnialuiza.pl nie odpowiada (błąd połączenia), a wyszukiwarka pokazuje z niego tylko stare kopie stron. Aktualna strona Muzeum Górnictwa Węglowego, które prowadzi Sztolnię, Kopalnię Guido i Park 12C, to kopalniaguido.pl. Wpisy `luiza` (strona „Przed przyjazdem”: adresy i godziny 9–18 codziennie) i `bajtel_gruba_zabrze` (lista obiektów z Parkiem 12C) wskazują tam. Strony muzeum odrzucają automatyczną przeglądarkę (Cloudflare 403), więc adresów nie udało się otworzyć w naszym środowisku, tylko potwierdzić w wynikach wyszukiwania (treść z 2026). Do sprawdzenia przez człowieka.

@@ -203,7 +203,7 @@ def test_round_three_places_are_where_they_should_be_and_marked():
 
 
 # Adresy, które sprawdziliśmy ręcznie i które przestały służyć swojemu obiektowi. Nie wracają do danych.
-DEAD_HOSTS = ("stajnia.eu", "sztolniapstraga.pl")
+DEAD_HOSTS = ("stajnia.eu", "sztolniapstraga.pl", "sztolnialuiza.pl")
 
 
 def test_no_link_points_to_a_site_that_is_known_to_be_dead_or_hijacked():
@@ -275,3 +275,9 @@ def test_karwina_zoo_points_to_the_zoo_listing_the_user_gave():
 def test_places_that_google_reviews_call_closed_are_not_on_the_list_until_confirmed():
     ids = {p["id"] for p in DATA["places"]}
     assert not ids & {"silesia_linowy", "mini_linowy_chorzow", "park_miniatur_zywiec"}
+
+
+def test_luiza_and_bajtel_gruba_use_the_museum_site_not_the_old_sztolnialuiza_domain():
+    for pid in ("luiza", "bajtel_gruba_zabrze"):
+        assert place(pid)["url"].startswith("https://kopalniaguido.pl/"), pid
+        assert place(pid)["hours"]

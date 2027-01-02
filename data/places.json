@@ -255,8 +255,9 @@
       "free": false,
       "age_label": "od 4 lat", "age_min": 48,
       "blurb": "Podziemne trasy w dawnej kopalni i sztolni, z czynną maszyną parową i parkami na powierzchni. Trasa rodzinna jest od 4. roku życia, zwiedzanie trwa 2–2,5 godziny. Rezerwacje na stronie obiektu.",
+      "hours": "Codziennie 9–18.",
       "season": "Przez cały rok.",
-      "url": "https://sztolnialuiza.pl",
+      "url": "https://kopalniaguido.pl/zwiedzaj/przez-przyjazdem/",
       "source": {"label": "slaskie.travel", "url": "https://www.slaskie.travel/culturalheritage/1703"},
       "checked": "2027-01-01"
     },
@@ -1070,8 +1071,9 @@
       "place_id": "ChIJdQTnFwAzEUcRPoPieqtXYsA",
       "indoor": "both",
       "blurb": "Zabawkowa kopalnia dla dzieci przy Sztolni Królowa Luiza: pod ziemią i na powierzchni dzieci wydobywają żwirek zamiast węgla, ładują go, wożą wagonikami i przenośnikami i wywożą szybem „Bartek”. Zabawa uczy pracy zespołowej. Zasady wejścia i ceny sprawdź na stronie Sztolni.",
+      "hours": "Codziennie 9–18.",
       "season": "Cały rok.",
-      "url": "https://www.sztolnialuiza.pl",
+      "url": "https://kopalniaguido.pl/poznaj/muzeum/obiekty/",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/1019435/bajtel-gruba-park-12-c-w-zabrzu"},
       "checked": "2027-01-01"
     },
