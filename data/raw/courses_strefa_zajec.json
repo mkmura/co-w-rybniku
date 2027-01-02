@@ -5289,48 +5289,6 @@
  {
   "title": "RYSUNEK I MALARSTWO",
   "source": "strefa_zajec",
-  "url": "https://www.strefazajec.pl/course/view/id/94065",
-  "provider": "Miejski Ośrodek Kultury w Pszowie",
-  "city": "Pszów",
-  "venue": "MOK Pszów",
-  "address": null,
-  "district": null,
-  "categories": [
-   "Sztuka i rękodzieło"
-  ],
-  "age_min": 96,
-  "age_max": 108,
-  "age_label": "8–9 lat",
-  "schedule": [
-   {
-    "day": 1,
-    "start": "15:30",
-    "end": "16:30",
-    "note": "Czas trwania: 60 minut Częstotliwość: 1 raz w tygodniu, 4 zajęcia w miesiącu Sta"
-   }
-  ],
-  "schedule_text": null,
-  "price": "140 zł / miesiąc (4 zajęcia w miesiącu)",
-  "free": false,
-  "starts": "2026-10-06",
-  "ends": "2027-06-30",
-  "kind": "zajęcia",
-  "turns": [],
-  "description": "",
-  "instructor": "Joanna Pawełek",
-  "spots_left": 7,
-  "signup_url": "https://www.strefazajec.pl/course/go/course_id/94065",
-  "note": null,
-  "manual": false,
-  "unconfirmed": false,
-  "multisport": null,
-  "id": "844a02efbf97",
-  "price_min": 140.0,
-  "price_unit": "miesiąc"
- },
- {
-  "title": "RYSUNEK I MALARSTWO",
-  "source": "strefa_zajec",
   "url": "https://www.strefazajec.pl/course/view/id/94043",
   "provider": "Miejski Ośrodek Kultury w Pszowie",
   "city": "Pszów",
@@ -5362,6 +5320,48 @@
   "instructor": "Joanna Pawełek",
   "spots_left": 6,
   "signup_url": "https://www.strefazajec.pl/course/go/course_id/94043",
+  "note": null,
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "844a02efbf97",
+  "price_min": 140.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "RYSUNEK I MALARSTWO",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/94065",
+  "provider": "Miejski Ośrodek Kultury w Pszowie",
+  "city": "Pszów",
+  "venue": "MOK Pszów",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Sztuka i rękodzieło"
+  ],
+  "age_min": 96,
+  "age_max": 108,
+  "age_label": "8–9 lat",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "15:30",
+    "end": "16:30",
+    "note": "Czas trwania: 60 minut Częstotliwość: 1 raz w tygodniu, 4 zajęcia w miesiącu Sta"
+   }
+  ],
+  "schedule_text": null,
+  "price": "140 zł / miesiąc (4 zajęcia w miesiącu)",
+  "free": false,
+  "starts": "2026-10-06",
+  "ends": "2027-06-30",
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "",
+  "instructor": "Joanna Pawełek",
+  "spots_left": 7,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/94065",
   "note": null,
   "manual": false,
   "unconfirmed": false,
