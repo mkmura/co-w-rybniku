@@ -7,7 +7,7 @@ Ten plik jest po to, żeby nie układać listy zapytań od nowa. Przy każdym pr
 - Zasięg: do 100 km od Rybnika w linii prostej (walidacja w `scraper/places.py`, `MAX_KM`). Czechy po drugiej stronie granicy (Ostrawa, Beskidy) też się liczą.
 - Bierzemy miejsca, w których dziecko coś robi: plac zabaw, park linowy, zwierzęta, woda, pociągi, nauka, szlak z zadaniami albo bajkowymi postaciami.
 - Nie dopisujemy głazów, pojedynczych pomników, tablic, kapliczek ani skwerów bez atrakcji, nawet jeśli Mapy Google mają je jako „atrakcję turystyczną”.
-- Każde miejsce sprawdzamy na stronie obiektu albo w slaskie.travel. Samo hasło z bloga lub wizytówka Google nie wystarcza do opisu.
+- Każde miejsce sprawdzamy na stronie obiektu albo w slaskie.travel, a jeśli jej nie ma, wystarcza wizytówka w Mapach Google, ale tylko gdy spełnia progi z sekcji „Wyszukiwanie w Mapach Google”. Samo hasło z bloga nie wystarcza. Opis z samej wizytówki ograniczamy do tego, co mówią opinie i kategoria, a telefon wpisujemy do opisu, bo strony obiektu brak.
 - Współrzędne: pierwszy wybór to „wskazówki dojazdu” w slaskie.travel. Gdy ich nie ma, bierzemy pinezkę z wizytówki w Mapach Google (w linku `!3d…!4d…` albo kod plus) i dopisujemy ją do wyjątków w polu `_comment`. Nie zgadujemy.
 - Status w Mapach Google („Zamknięte na stałe”, „Tymczasowo zamknięte”) sprawdzamy przed dodaniem. Zamknięte na stałe nie wchodzi na listę.
 - Pole `free`: `true`, gdy źródło mówi, że wstęp jest bezpłatny. `false`, gdy to obiekt z biletami (cennika nie przepisujemy, bo się zmienia). Brak pola oznacza, że ceny nie potwierdzono.
@@ -76,6 +76,34 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 | park linowy (Rybnik, Radlin, Żory, Wodzisław, Racibórz) | 2027-01-01 |
 | kolejka wąskotorowa, zagroda, mini zoo, stadnina | wcześniej |
 
+## Wyszukiwanie w Mapach Google (obowiązkowy krok, 2027-01-02)
+
+**Dlaczego AnimalWorld w Zabrzu nas ominął.** Do rundy 3 kandydatów brałam głównie z portali (zdzieckiem.slaskie.travel, slaskie.travel), czyli z list, które ktoś ręcznie redaguje. Prywatne mini zoo, zagrody i sale zabaw tam po prostu nie trafiają. Wyszukiwań w Mapach Google było kilka i tylko dla wybranych miast (Rybnik, Radlin, Żory, Wodzisław, Racibórz, Ostrawa), a zoo i zagrody w Zabrzu, Gliwicach i Mikołowie nigdy nie były sprawdzane. Do tego sama ustaliłam regułę „wizytówka Google nie wystarcza”, która wycinała wszystko bez własnej strony. Po jednym zapytaniu „mini zoo zagroda dla dzieci Zabrze” AnimalWorld jest pierwszym wynikiem (4,7 gwiazdki, ponad 1400 opinii).
+
+**Jak szukamy od teraz.** Narzędzie wyszukiwania miejsc (Google) pokazuje nazwę, adres, współrzędne, ocenę, liczbę opinii, godziny i telefon. Siatka: kategoria razy okolica, zawsze z nazwą miasta w zapytaniu.
+
+- Kategorie: mini zoo i zagroda dla dzieci, park trampolin, sala zabaw (kryty plac zabaw), tematyczny plac zabaw, park linowy, park rozrywki, basen z zjeżdżalniami i aquapark, kolejka wąskotorowa i skansen, muzeum lub centrum nauki dla dzieci, stadnina i jazda konna dla dzieci, szlak z zadaniami.
+- Okolice (środek zapytania): Rybnik, Żory i Wodzisław, Jastrzębie-Zdrój, Racibórz, Gliwice i Zabrze, Katowice i Tychy, Pszczyna, Bielsko-Biała, Ostrawa.
+- Progi: ocena co najmniej 4,3, co najmniej 100 opinii (dla obiektów do 15 km od Rybnika 50), wizytówka ma godziny (czyli działa), dystans do 100 km. Odrzucamy wizytówki z kilkoma opiniami i te z „zamknięte na stałe”. Uważamy na miejscowości o tej samej nazwie w innym województwie (Jastrzębie pod Toruniem).
+- Zapis: źródło „Mapy Google (wizytówka)” z adresem `https://www.google.com/maps/place/?q=place_id:<id>`, godziny i telefon z wizytówki, opis tylko z opinii i kategorii. Jeśli w wynikach są tylko opinie typu „Super”, a strony nie ma, wpisu nie dodajemy, tylko zostawiamy w „Do sprawdzenia”.
+
+**Siatka: co już przeszukano.**
+
+| Kategoria | Okolice | Data |
+|---|---|---|
+| mini zoo i zagroda | Zabrze, Rybnik, Gliwice, Jastrzębie/Żory/Wodzisław | 2027-01-02 |
+| park trampolin | Rybnik; Gliwice, Zabrze, Katowice | 2027-01-02 |
+| sala zabaw | Gliwice, Zabrze | 2027-01-02 |
+| tematyczny plac zabaw | Rybnik, Żory, Wodzisław (nic nowego) | 2027-01-02 |
+
+Do przeszukania (jeszcze nie ruszone): mini zoo i sale zabaw dla Katowic, Tychów, Pszczyny, Bielska-Białej, Raciborza i Ostrawy; parki linowe, baseny i aquaparki, skanseny i kolejki, muzea dla dzieci, stadniny dla wszystkich okolic.
+
+## Runda 4 (2027-01-02)
+
+Dodane z Map Google: AnimalWorld w Zabrzu (jest też strona obiektu), Gospodarstwo Wiejska Przygoda (Stanica), Zwierzakowo nad Dokawą (Pszczyna), Zamkowa Zagroda mini zoo (Rudno), Pirat Sala Zabaw (Rybnik), Ninja Park Atrakcji i Figlolandia (Żory), EloMelo i Bawialnia Dyś (Zabrze), Bajkowy Labirynt (Forum Gliwice), Happy Jumper (Zabrze), JUMPCITY (Katowice).
+
+Odrzucone albo odłożone z tego przejścia: Zagroda Pod Kopytkiem (Dzimierz, 5,0 i ponad 850 opinii) bo w opiniach samo „Super”, a strony nie znalazłam, do dopisania po opisie; Zagroda i Ogrodnictwo Niezłe Ziółka (Mikołów) i Owczarkowa Zagroda (Wąsosz), bo wizytówki nie mają godzin; Pini Mini Bawialnia (Zabrze, 143 opinie) i AleGra (Gliwice, 4,2) poniżej progów; mini zoo przy kościele w Zabrzu (4 opinie); Zwierzogród Mini Zoo (Jastrzębie 52, woj. kujawsko-pomorskie, ponad 300 km od Rybnika).
+
 ## Sprawdzone i odrzucone
 
 - Stacyjkowo (Rudy): zamknięte na stałe, wpis usunięty.
@@ -96,7 +124,7 @@ Dodane z Śląskie z Dzieckiem (współrzędne z „wskazówek dojazdu”): Park
 
 ## Do sprawdzenia
 
-- Rybnik i okolice: Skatepark Rybnik (strefa kids, pumptrack), Park Kozie Górki (ścieżka edukacyjna, plac zabaw), Fikolandia i Baza u Cioci Kloci w Wodzisławiu, Figlolandia w Żorach.
+- Rybnik i okolice: Skatepark Rybnik (strefa kids, pumptrack), Park Kozie Górki (ścieżka edukacyjna, plac zabaw), Fikolandia i Baza u Cioci Kloci w Wodzisławiu.
 - Gliwice i Zabrze: Sensory park przy ul. Tarnogórskiej 129 (bezpłatny, według miasta), Palmiarnia, Zamek Piastowski, Chatka Puchatka w Chudowie, Kopalnia Guido.
 - Zagłębie i okolice: Park Przygód i Atrakcji Wilkowice, Alpakarnia Poczesna, Hokus Pokus Żarki, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias w Goczałkowicach-Zdroju (zwiedzanie bezpłatne według rybnikinfo.pl).
 - Wodne place zabaw: Będzin-Warpie i Katowice-Piotrowice (zdzieckiem.slaskie.travel).
