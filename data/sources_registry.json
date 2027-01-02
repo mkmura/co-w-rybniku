@@ -77,9 +77,10 @@
    "how": "Strona ma własny kalendarz miesięczny (/nasz-kalendarz/?mo=M&yr=RRRR) i podstrony /events/<nazwa>/ z wiekiem, miejscem i informacją o zapisach (wtyczka Events Manager). 2.01.2027 kalendarz miał tylko dwa wpisy z grudnia (1.12 i 17.12), styczeń był pusty. Kanał iCal (/events/?ical=1) oddał mi tylko 50 najstarszych wpisów z 2024 roku, a parametr scope=future nic nie zmienił.",
    "urls": [
     "https://tuczytamy.pl/nasz-kalendarz/",
-    "https://tuczytamy.pl/events/?ical=1"
+    "https://tuczytamy.pl/events/?ical=1",
+    "https://tuczytamy.pl/tu-sztuka/"
    ],
-   "notes": "Terminy Tu Czytamy i Tu Kino mamy wcześniej z kalendarza biblioteki. Warto wrócić, gdy strona zacznie wyprzedzać bibliotekę albo gdy kanał iCal zacznie zwracać przyszłe terminy: dochodzą z niej Tu Sztuka (Galeria Rzeczna, Edukatorium Juliusz, Teatr Gliwice), wiek i cena warsztatów.",
+   "notes": "Terminy Tu Czytamy i Tu Kino mamy wcześniej z kalendarza biblioteki. Warto wrócić, gdy strona zacznie wyprzedzać bibliotekę albo gdy kanał iCal zacznie zwracać przyszłe terminy: dochodzą z niej Tu Sztuka (Galeria Rzeczna, Edukatorium Juliusz, Teatr Gliwice), wiek i cena warsztatów. Sprawdzone 2.01.2027: podstrona Tu Sztuki nie podaje żadnych terminów, cen ani wieku (odsyła do pustego kalendarza i zapisów). Warsztaty rodzinne w Galerii Rzeczna (9 i 23.01, 25 zł) i ferie w Edukatorium Juliusz mamy już z ich własnych stron.",
    "watch": [
     {
      "url": "https://tuczytamy.pl/nasz-kalendarz/?mo=2&yr=2027",
