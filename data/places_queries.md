@@ -84,7 +84,7 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 
 - Kategorie: mini zoo i zagroda dla dzieci, park trampolin, sala zabaw (kryty plac zabaw), tematyczny plac zabaw, park linowy, park rozrywki, basen z zjeżdżalniami i aquapark, kolejka wąskotorowa i skansen, muzeum lub centrum nauki dla dzieci, stadnina i jazda konna dla dzieci, szlak z zadaniami.
 - Okolice (środek zapytania): Rybnik, Żory i Wodzisław, Jastrzębie-Zdrój, Racibórz, Gliwice i Zabrze, Katowice i Tychy, Pszczyna, Bielsko-Biała, Ostrawa.
-- Progi: ocena co najmniej 4,3, co najmniej 100 opinii (dla obiektów do 15 km od Rybnika 50), wizytówka ma godziny (czyli działa), dystans do 100 km. Odrzucamy wizytówki z kilkoma opiniami i te z „zamknięte na stałe”. Uważamy na miejscowości o tej samej nazwie w innym województwie (Jastrzębie pod Toruniem).
+- Progi: ocena co najmniej 4,0 (do rundy 5 było 4,3; obniżone 2.01.2027 na prośbę użytkowniczki, przy czym i tak czytamy opinie i odrzucamy miejsca z ostrzeżeniami), co najmniej 100 opinii (dla obiektów do 15 km od Rybnika 50), wizytówka ma godziny (czyli działa), dystans do 100 km. Odrzucamy wizytówki z kilkoma opiniami i te z „zamknięte na stałe”. Uważamy na miejscowości o tej samej nazwie w innym województwie (Jastrzębie pod Toruniem).
 - Zapis: źródło „Mapy Google (wizytówka)” z adresem `https://www.google.com/maps/place/?q=place_id:<id>`, godziny i telefon z wizytówki, opis tylko z opinii i kategorii. Jeśli w wynikach są tylko opinie typu „Super”, a strony nie ma, wpisu nie dodajemy, tylko zostawiamy w „Do sprawdzenia”.
 
 **Siatka: co już przeszukano.**
@@ -105,7 +105,7 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 | stadnina, jazda konna dla dzieci | Rybnik i Żory | 2027-01-02 |
 | tematyczny plac zabaw | Gliwice, Zabrze, Katowice, Tychy, Pszczyna, Bielsko-Biała, Cieszyn | 2027-01-02 |
 
-Jeszcze nie ruszone: stadniny i zagrody poza Rybnikiem i Żorami (Racibórz, Wodzisław, Pszczyna, Gliwice), skanseny i kolejki osobno dla każdej okolicy, parki linowe i aquaparki w Czechach poza Ostrawą (Frýdek-Místek, Karviná, Opava), place zabaw w Rybniku, Żorach, Wodzisławiu i Raciborzu (tam wciąż mamy głównie to, co podały portale).
+Jeszcze nie ruszone: stadniny i zagrody poza Rybnikiem i Żorami (Racibórz, Wodzisław, Pszczyna, Gliwice), skanseny i kolejki osobno dla każdej okolicy, parki linowe i aquaparki w Czechach poza Ostrawą (Frýdek-Místek, Karviná, Opava). Place zabaw w Rybniku, Żorach, Wodzisławiu, Raciborzu, Jastrzębiu i Radlinie przeszukane w rundzie 7.
 
 **Uwagi z rundy 5.**
 
@@ -145,7 +145,15 @@ Dopisane (39): 30 sal zabaw i parków trampolin (Katowice: Nibylandia, Kropka, F
 
 Odrzucone z tego przejścia: poniżej progów (pływalnia MOSiR przy ul. Powstańców Śląskich w Rybniku 4,2; Neptun i Mewa w Gliwicach 4,2; Aquarius Kopernik w Zabrzu 4,2; pływalnia przy Markowickiej w Raciborzu 4,1; Family Club Racibórz 4,0; Radocha Pszczyna 4,1; Studio Wrażeń Żory bez godzin; Korona Kids i To Ci Heca Chorzów wg wizytówek zamknięte w poniedziałek, 91 i 65 opinii; Xtreme KiDS Gliwice i Ruda Śląska bez godzin lub 14 opinii); pływalnia MOSiR Tychy (wizytówka bez godzin); nie dla dzieci albo nie sala zabaw (Pixel XL Katowice: pokoje gier dla grup; Fabryka Przygody Zabrze: organizator urodzin; Podkręcone Radlin: lokal z godzinami do 1 w nocy; Jasna Gliwice: centrum sportowe). Nie dopisane z wcześniejszych rund, bo wpisane tylko z powodów progów: Gryfne Alpaki, Fun4kids i MIKLAND (Pszczyna) itd., patrz wyżej.
 
-Nadal nieprzeszukane: place zabaw w Rybniku, Żorach, Wodzisławiu i Raciborzu; pływalnie w Pszczynie i Bielsku-Białej; kompleksy basenowe poza miastami wymienionymi wyżej.
+### Runda 7 (2027-01-02): próg 4,0 i reszta obszarów
+
+Zapytania: „plac zabaw” dla Rybnika, Żor, Wodzisławia, Raciborza, Jastrzębia-Zdroju oraz Radlina i Rydułtów; „pływalnia Pszczyna”, „basen kryty Bielsko-Biała”.
+
+Dopisane (10): miejsca z oceną 4,0–4,2 znalezione wcześniej (Neptun w Gliwicach, Aquarius Kopernik w Zabrzu, MOSiR przy Powstańców Śląskich w Rybniku, Jungle i AleGra w Gliwicach) oraz nowe (Skwer POW w Rybniku, Park Sensoryczny w Rydułtowach, pływalnie Troclik i AQUA w Bielsku-Białej, park wodny Tropikana w Wiśle).
+
+Odrzucone albo odłożone: pływalnia Mewa w Gliwicach (4,2, opinie bez treści), Zabrzański Kompleks Rekreacji przy pl. Krakowskim (4,0, opinie o nieuprzejmej obsłudze), MOSiR Czechowice-Dziedzice (4,1, mieszane opinie, głównie stadion), MOSiR Basztowa w Pszczynie (wizytówka z godzinami biurowymi, nie wiadomo, które miejsce to kąpielisko; do sprawdzenia latem), POSiR Pszczyna (hala sportowa), Family Club Racibórz (klub nocny), Park Jordanowski, Park Zamkowy i Park Roth w Raciborzu oraz Ośrodek Wypoczynku Niedzielnego w Jastrzębiu (duże parki, opinie bez treści o dzieciach; do opisania, gdy będzie z czego), Pluskadełko w Rybniku (już w jednym wpisie z Kamieniem), Park Cegielnia w Żorach (już w wpisie o parku linowym), place zabaw z kilkudziesięcioma opiniami lub mniej (Radlin, Wodzisław, Jastrzębie), pływalnia Markowicka w Raciborzu (letnia, 4,1, godziny z wizytówki nie pasują do sezonu).
+
+Nadal nieprzeszukane: pływalnie i aquaparki w Czechach poza Ostrawą, stadniny i zagrody poza Rybnikiem i Żorami, skanseny i kolejki osobno dla każdej okolicy.
 
 ## Sprawdzone i odrzucone
 
