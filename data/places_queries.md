@@ -95,8 +95,23 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 | park trampolin | Rybnik; Gliwice, Zabrze, Katowice | 2027-01-02 |
 | sala zabaw | Gliwice, Zabrze | 2027-01-02 |
 | tematyczny plac zabaw | Rybnik, Żory, Wodzisław (nic nowego) | 2027-01-02 |
+| mini zoo, zagroda, alpaki | Katowice, Tychy i Mikołów, Bielsko-Biała i Cieszyn, Racibórz, Ostrawa i Karwina, okolice Rybnika | 2027-01-02 |
+| sala zabaw | Katowice, Tychy, Pszczyna, Bielsko-Biała, Racibórz, Ostrawa; Knurów, Czerwionka-Leszczyny, Jastrzębie-Zdrój, Mikołów, Żory, Ruda Śląska | 2027-01-02 |
+| park trampolin | Jastrzębie-Zdrój i Wodzisław (brak wyników), Ostrawa | 2027-01-02 |
+| park linowy | Katowice, Tychy, Pszczyna, Gliwice, Zabrze, Bielsko-Biała, Jastrzębie-Zdrój | 2027-01-02 |
+| aquapark i basen ze zjeżdżalniami, kąpielisko | Katowice, Gliwice, Zabrze, Pszczyna, Bielsko-Biała, Racibórz, Wodzisław, Ostrawa, Rybnik, Żory, Jastrzębie-Zdrój | 2027-01-02 |
+| skansen, kolejka wąskotorowa | Śląsk (jedno zapytanie ogólne) | 2027-01-02 |
+| centrum nauki, muzeum interaktywne dla dzieci | Katowice, Gliwice i Zabrze, Bielsko-Biała, Cieszyn, Pszczyna, Ostrawa | 2027-01-02 |
+| stadnina, jazda konna dla dzieci | Rybnik i Żory | 2027-01-02 |
+| tematyczny plac zabaw | Gliwice, Zabrze, Katowice, Tychy, Pszczyna, Bielsko-Biała, Cieszyn | 2027-01-02 |
 
-Do przeszukania (jeszcze nie ruszone): mini zoo i sale zabaw dla Katowic, Tychów, Pszczyny, Bielska-Białej, Raciborza i Ostrawy; parki linowe, baseny i aquaparki, skanseny i kolejki, muzea dla dzieci, stadniny dla wszystkich okolic.
+Jeszcze nie ruszone: stadniny i zagrody poza Rybnikiem i Żorami (Racibórz, Wodzisław, Pszczyna, Gliwice), skanseny i kolejki osobno dla każdej okolicy, parki linowe i aquaparki w Czechach poza Ostrawą (Frýdek-Místek, Karviná, Opava), place zabaw w Rybniku, Żorach, Wodzisławiu i Raciborzu (tam wciąż mamy głównie to, co podały portale).
+
+**Uwagi z rundy 5.**
+
+- Narzędzie zwraca godziny na najbliższy tydzień, więc na przełomie roku są w nich dni świąteczne (np. 4–6 stycznia). Jeśli wizytówka ma pole `usual_weekday_hours`, zapisujemy te zwykłe godziny, a nie te z bieżącego tygodnia. Godziny letnich obiektów (kąpieliska, parki linowe) są w styczniu niepewne i opisujemy je jako sezonowe.
+- Sale zabaw, trampoliny i zwykłe place zabaw są w każdym mieście, więc w dużych miastach (Katowice, Tychy, Bielsko-Biała, Ostrawa) bierzemy najwyżej dwa najlepiej oceniane, z opiniami, które coś mówią (nie samo „Super”). Zwykłych miejskich pływalni bez zjeżdżalni i strefy rekreacji nie dodajemy.
+- Rosnąca lista w `places.json` jest wyborem, nie katalogiem: wpis ma sens, gdy obiekt jest czymś więcej niż kolejną salą zabaw na osiedlu (zwierzęta, nauka, woda, wspinaczka, duży teren).
 
 ## Runda 4 (2027-01-02)
 
@@ -104,13 +119,31 @@ Dodane z Map Google: AnimalWorld w Zabrzu (jest też strona obiektu), Gospodarst
 
 Odrzucone albo odłożone z tego przejścia: Zagroda Pod Kopytkiem (Dzimierz, 5,0 i ponad 850 opinii) bo w opiniach samo „Super”, a strony nie znalazłam, do dopisania po opisie; Zagroda i Ogrodnictwo Niezłe Ziółka (Mikołów) i Owczarkowa Zagroda (Wąsosz), bo wizytówki nie mają godzin; Pini Mini Bawialnia (Zabrze, 143 opinie) i AleGra (Gliwice, 4,2) poniżej progów; mini zoo przy kościele w Zabrzu (4 opinie); Zwierzogród Mini Zoo (Jastrzębie 52, woj. kujawsko-pomorskie, ponad 300 km od Rybnika).
 
+## Runda 5 (2027-01-02)
+
+Dodane z Map Google (30 miejsc):
+
+- Woda: H2Ostróg w Raciborzu, Aquapark Olešná we Frydku-Mistku, Aquacentrum Bohumín, kąpielisko Rajska Fala w Żorach-Roju.
+- Park linowy: Park Linowy Zdrojowy w Goczałkowicach-Zdroju (zimą tylko w niedziele 14–18).
+- Nauka i muzea: ZEBRA w Zabrzu, Mały Świat Techniki U6 w Ostrawie, Beskidzkie Centrum Zabawki Drewnianej w Stryszawie.
+- Zwierzęta: Wełniana Stodoła (alpaki, Rybnik), Mini Zoo w Parku Zamkowym w Żywcu (bezpłatne), Zagroda Żubrów w Raciborzu, stadnina Kabayo w Suszcu.
+- Sale zabaw i parki: Guliwer (Katowice), 4Kids (Tychy), Patio Park (Pszczyna), Klub Fikołki (Bielsko-Biała), Gapcio (Racibórz), Funpark Giraffe i HopJump (Ostrawa), KIDDY Park (Cieszyn), Igraszka (Czerwionka-Leszczyny), Przystanek Ciuf Ciuf (Knurów), Wesołkowo (Jastrzębie-Zdrój), Strefa Bajtla (Mikołów), Safari (Ruda Śląska), Alele w Wilkowicach (z listy „Do sprawdzenia”).
+- Place zabaw: Park Aktywności w Pszczynie, „Szósty zmysł” w Bielsku-Białej, drewniany plac w Parku Kościuszki w Katowicach, plac przy ul. Parkowej w Tychach-Paprocanach.
+
+Odrzucone albo odłożone:
+
+- Poniżej progów: Gryfne Alpaki (Mikołów, 73 opinie, wizyty tylko po rezerwacji), Dančí obora w Karwinie (78 opinii), Leśny Zakątek w Połomii (bez godzin), Fun4kids (Pszczyna, 68 opinii), MIKLAND (Pszczyna, 82 opinie), Xtreme KiDS Knurów (13 opinii), Figloraj (Żory, 65 opinii, a Żory mają już dwie sale), FILU (Jastrzębie, 36 opinii), Zagroda Uśmiechu Ujena (Bielsko, 60 opinii).
+- Po przeczytaniu opinii: Muzeum Fauny i Flory w Jaworzu (dwie ostre opinie o warunkach zwierząt), Beebeelandia w Knurowie (opinie o niebezpiecznym miejscu i braku nadzoru), Sala Zabaw Nibylandia (Katowice, opinie o zimnie), Śmieszek w Żorach (glony, płytka woda), MINI ZOO w Koszycach (ponad 100 km), FunHouse Katowice (salon gier i flipperów dla starszych, nie dla dzieci).
+- Bez konkretów: Zagroda Pod Kopytkiem (Dzimierz, 5,0 i 855 opinii, ale w opiniach tylko „Super”, a strony nie znalazłam; piątek–niedziela 15–19), Kolejka Górnośląska w Bytomiu (wizytówka ma „całą dobę”, brak rozkładu jazdy), plac zabaw w Zabrzu bez nazwy (pinezka 50.2877, 18.7682, 135 opinii, liny i pająki linowe; do zidentyfikowania).
+- Zwykłe pływalnie (Basen Zadole i Burowiec w Katowicach, Neptun i Delfin w Gliwicach, Aquarius w Zabrzu, Manta w Wodzisławiu, Goczuś w Goczałkowicach): dobre, ale to pływalnie do pływania, nie miejsca na wycieczkę. Są w zakładce „Zajęcia” i w Multisporcie, jeśli trzeba.
+
 ## Sprawdzone i odrzucone
 
 - Stacyjkowo (Rudy): zamknięte na stałe, wpis usunięty.
 - Grzybówka w Rybniku: to tylko projekt z budżetu obywatelskiego, odrzucony do głosowania na 2027, nie ma go w terenie.
 - Pluskadełko (ul. Hotelowa 12): jest 260 m od kompleksu w Kamieniu, więc opisane w jednym wpisie „kamien”.
-- Park Linowy Zdrojowy w Goczałkowicach-Zdroju: brak oficjalnej informacji poza wizytówką Google.
-- Pirat Sala Zabaw Rybnik, Xtreme KiDS Knurów, Beebeelandia Knurów, Funpark Giraffe Ostrawa: są tylko wizytówki w Mapach Google, bez strony do sprawdzenia godzin i wieku.
+- Park Linowy Zdrojowy w Goczałkowicach-Zdroju: był odrzucony z powodu braku oficjalnej informacji poza wizytówką Google, dodany w rundzie 5 (ocena 4,6 i ponad 100 opinii).
+- Pirat Sala Zabaw Rybnik i Funpark Giraffe Ostrawa były tu odrzucone, bo miały tylko wizytówki w Mapach Google. Po zmianie procedury (2.01.2027) są w zakładce; Xtreme KiDS Knurów i Beebeelandia zostają poza nią z powodów z rundy 5.
 - Szlak Bajkowe Bielsko-Biała (1,7 km, pięć rzeźb bohaterów bajek, start przy Ratuszu): to spacer po pomnikach w mieście, bez zabawy po drodze. Dodany i zaraz usunięty.
 - Zagroda Alpaquero (Międzyrzecze Górne), U Gazdy (Brenna), Zielone Niwy (Niwy): portal opisuje programy dla grup, ale nie podaje zasad wejścia dla rodzin ani godzin. Wrócić, gdy będzie strona z terminami.
 - Naukotechnika w Świnnej: godziny 9–17 tylko po wcześniejszym uzgodnieniu, więc nie jest miejscem „na wskoczenie”.
@@ -126,7 +159,7 @@ Dodane z Śląskie z Dzieckiem (współrzędne z „wskazówek dojazdu”): Park
 
 - Rybnik i okolice: Skatepark Rybnik (strefa kids, pumptrack), Park Kozie Górki (ścieżka edukacyjna, plac zabaw), Fikolandia i Baza u Cioci Kloci w Wodzisławiu.
 - Gliwice i Zabrze: Sensory park przy ul. Tarnogórskiej 129 (bezpłatny, według miasta), Palmiarnia, Zamek Piastowski, Chatka Puchatka w Chudowie, Kopalnia Guido.
-- Zagłębie i okolice: Park Przygód i Atrakcji Wilkowice, Alpakarnia Poczesna, Hokus Pokus Żarki, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias w Goczałkowicach-Zdroju (zwiedzanie bezpłatne według rybnikinfo.pl).
+- Zagłębie i okolice: Alpakarnia Poczesna, Hokus Pokus Żarki, Staw Rzęsa Siemianowice, Księża Góra Radzionków, Egzotarium Sosnowiec, GEOsfera Sadowa Góra, Ogrody Kapias w Goczałkowicach-Zdroju (zwiedzanie bezpłatne według rybnikinfo.pl).
 - Wodne place zabaw: Będzin-Warpie i Katowice-Piotrowice (zdzieckiem.slaskie.travel).
 - Zagrody i gospodarstwa: Stefanówka w Nowej Szarlejce, Owczarkowa Zagroda, Agroskałka w Przybynowie, Maciejówka w Ostrowie, Ferma Strusi w Kiełkowicach, Skansen Ochaby, Niezapominajka w Garnku, Centrum Pasterskie w Koniakowie, Mini Zoo Żużela (Opolskie). Strony obiektów na zdzieckiem.slaskie.travel są pod adresami `touristoffer/<id>/…`.
 - Szlaki dla dzieci: Beskidzka Ścieżka Planetarna, ścieżki w Ustroniu (Czantoria, Skalica, Olza), ścieżka Malinka w Wiśle, Aleja Bajek w Ustroniu, Brenna (Bukowa–Karkoszczonka), Góra Bucze.
