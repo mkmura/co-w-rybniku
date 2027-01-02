@@ -105,7 +105,7 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 | stadnina, jazda konna dla dzieci | Rybnik i Żory | 2027-01-02 |
 | tematyczny plac zabaw | Gliwice, Zabrze, Katowice, Tychy, Pszczyna, Bielsko-Biała, Cieszyn | 2027-01-02 |
 
-Jeszcze nie ruszone: stadniny i zagrody poza Rybnikiem i Żorami (Racibórz, Wodzisław, Pszczyna, Gliwice), skanseny i kolejki osobno dla każdej okolicy, parki linowe i aquaparki w Czechach poza Ostrawą (Frýdek-Místek, Karviná, Opava). Place zabaw w Rybniku, Żorach, Wodzisławiu, Raciborzu, Jastrzębiu i Radlinie przeszukane w rundzie 7.
+Jeszcze nie ruszone: skanseny i kolejki osobno dla każdej okolicy. Stadniny i zagrody (runda 8) oraz czeskie parki, aquaparki i place zabaw poza Ostrawą (runda 8) są przeszukane. Place zabaw w Rybniku, Żorach, Wodzisławiu, Raciborzu, Jastrzębiu i Radlinie przeszukane w rundzie 7.
 
 **Uwagi z rundy 5.**
 
@@ -153,7 +153,17 @@ Dopisane (10): miejsca z oceną 4,0–4,2 znalezione wcześniej (Neptun w Gliwic
 
 Odrzucone albo odłożone: pływalnia Mewa w Gliwicach (4,2, opinie bez treści), Zabrzański Kompleks Rekreacji przy pl. Krakowskim (4,0, opinie o nieuprzejmej obsłudze), MOSiR Czechowice-Dziedzice (4,1, mieszane opinie, głównie stadion), MOSiR Basztowa w Pszczynie (wizytówka z godzinami biurowymi, nie wiadomo, które miejsce to kąpielisko; do sprawdzenia latem), POSiR Pszczyna (hala sportowa), Family Club Racibórz (klub nocny), Park Jordanowski, Park Zamkowy i Park Roth w Raciborzu oraz Ośrodek Wypoczynku Niedzielnego w Jastrzębiu (duże parki, opinie bez treści o dzieciach; do opisania, gdy będzie z czego), Pluskadełko w Rybniku (już w jednym wpisie z Kamieniem), Park Cegielnia w Żorach (już w wpisie o parku linowym), place zabaw z kilkudziesięcioma opiniami lub mniej (Radlin, Wodzisław, Jastrzębie), pływalnia Markowicka w Raciborzu (letnia, 4,1, godziny z wizytówki nie pasują do sezonu).
 
-Nadal nieprzeszukane: pływalnie i aquaparki w Czechach poza Ostrawą, stadniny i zagrody poza Rybnikiem i Żorami, skanseny i kolejki osobno dla każdej okolicy.
+Nadal nieprzeszukane (po rundzie 7): skanseny i kolejki osobno dla każdej okolicy. Stadniny i Czechy zostały przeszukane w rundzie 8.
+
+### Runda 8 (2027-01-02): stadniny, zagrody i Czechy poza Ostrawą
+
+Zapytania (Mapy Google): stadniny w Raciborzu, Wodzisławiu, Pszczynie, Gliwicach i Jastrzębiu; zagrody zwierząt (Racibórz, Wodzisław, Pszczyna, Gliwice, Bielsko, Cieszyn); kucyki (Katowice, Tychy); agroturystyka na Śląsku. Czechy (po czesku): dětský park i aquapark w Karvinej, Havířovie i Frýdku-Místku, zábavní park i lanový park w Opawie, Ostrawie i Frýdku-Místku, minizoo (Opava, Havířov, Karviná), indoor hřiště (Havířov, Karviná, Český Těšín, Třinec), koupaliště (Karviná, Havířov, Opava).
+
+Dopisane (21): 5 stajni (Standura w Łące, Lukasyna, SandEta, Tynka w Skrzyszowie, Rancho Broszka w Tychach), w Czechach park Boženy Němcové z mini zoo w Karwinie, baseny STaRS i Havířská w Karwinie, Water World Sareza i Bang Bang w Ostrawie, Toboga i Hippo w Opawie, mini zoo w Opawie i we Wędryni, Mini farma Relax w Cierlicku, BoboPark Čeladná, place zabaw w Hawierzowie (Fibichova, Centralny Park, miasteczko ruchu w Šumbarku), Gajánek w Trzyńcu, kąpielisko w Opawie (sezonowe).
+
+Odrzucone albo odłożone: poniżej progów (Maxík Karviná 42 opinie, Zookoutek Fryštát 31 opinii, Park Dakol 22, KennyPark 16, Prckův ráj Havířov 3,8, Dětský svět Breda Opava 3,5, Katowice Riding Club 3,8), bez godzin (Stajnia Capriola 4,0, Respondek Ranch, Stajnia Bogdanka, Lanový park Veverák 100 km), nie dla dzieci albo niejasne (Relax Centrum Třinec to restauracja i wellness, Lesopark Třinec to zwykły las, Dětské hřiště w Karvinie to ten sam park co Boženy Němcové). Pokazowa Zagroda Żubrów w Pszczynie i pozostałe zagrody (Aqua Brax, Zagroda Żubrów w Raciborzu, Zwierzakowo, Wiejska Przygoda, Mini Zoo Żywiec) już były na liście. Wpisy bez godzin w wizytówce (Standura, gdzie Mapy pokazują tylko „całą dobę”, oraz kąpielisko w Opawie) nie mają pola `hours`.
+
+Nadal nieprzeszukane: skanseny i kolejki osobno dla każdej okolicy.
 
 ## Sprawdzone i odrzucone
 
