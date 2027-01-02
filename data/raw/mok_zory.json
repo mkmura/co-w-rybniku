@@ -1,57 +1,17 @@
 [
  {
-  "title": "Warsztaty plastyczne sda",
-  "start": "2027-01-08T16:00:00+01:00",
-  "end": "2027-01-08T17:00:00+01:00",
+  "title": "Potem i Hrabi na bis",
+  "start": "2027-01-06T16:00:00+01:00",
+  "end": null,
   "has_time": true,
   "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3862-warsztaty_plastyczne_sda-szczegoly-777516.html",
-  "venue": "Plastyka",
+  "url": "https://mok.zory.pl/wydarzenie-3945-potem_i_hrabi_na_bis-szczegoly-783099.html",
+  "venue": "Miejski Ośrodek Kultury w Żorach",
   "address": null,
   "district": null,
   "city": "Żory",
   "categories": [
-   "Warsztaty"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "Warsztaty plastyczne sda",
-  "start": "2027-01-15T16:00:00+01:00",
-  "end": "2027-01-15T17:00:00+01:00",
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3862-warsztaty_plastyczne_sda-szczegoly-777517.html",
-  "venue": "Plastyka",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Warsztaty"
-  ],
-  "free": null,
-  "price": null,
-  "image": null,
-  "description": "",
-  "ticket_url": null
- },
- {
-  "title": "Warsztaty plastyczne sda",
-  "start": "2027-01-15T16:00:00+01:00",
-  "end": "2027-01-15T17:00:00+01:00",
-  "has_time": true,
-  "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3862-warsztaty_plastyczne_sda-szczegoly-777517.html",
-  "venue": "Plastyka",
-  "address": null,
-  "district": null,
-  "city": "Żory",
-  "categories": [
-   "Warsztaty"
+   "Inne"
   ],
   "free": null,
   "price": null,
