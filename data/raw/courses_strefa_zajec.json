@@ -4893,48 +4893,6 @@
  {
   "title": "ZAJĘCIA TANECZNO - RUCHOWE",
   "source": "strefa_zajec",
-  "url": "https://www.strefazajec.pl/course/view/id/93566",
-  "provider": "Miejski Ośrodek Kultury w Pszowie",
-  "city": "Pszów",
-  "venue": "MOK Pszów",
-  "address": null,
-  "district": null,
-  "categories": [
-   "Edukacja"
-  ],
-  "age_min": 36,
-  "age_max": 48,
-  "age_label": "3–4 lata",
-  "schedule": [
-   {
-    "day": 1,
-    "start": "16:00",
-    "end": null,
-    "note": "16:45"
-   }
-  ],
-  "schedule_text": null,
-  "price": "100 zł miesięcznie (4 zajęcia, raz w tygodniu) Termin: każdy wtorek, godz. 16:00–16:45",
-  "free": false,
-  "starts": "2026-09-01",
-  "ends": "2027-06-30",
-  "kind": "zajęcia",
-  "turns": [],
-  "description": "MaLi Akademia Ruchu i Zabawy",
-  "instructor": "Liwia Łękawska",
-  "spots_left": 1,
-  "signup_url": "https://www.strefazajec.pl/course/go/course_id/93566",
-  "note": null,
-  "manual": false,
-  "unconfirmed": false,
-  "multisport": null,
-  "id": "aaf3807cad46",
-  "price_min": 100.0,
-  "price_unit": "miesiąc"
- },
- {
-  "title": "ZAJĘCIA TANECZNO - RUCHOWE",
-  "source": "strefa_zajec",
   "url": "https://www.strefazajec.pl/course/view/id/93580",
   "provider": "Miejski Ośrodek Kultury w Pszowie",
   "city": "Pszów",
@@ -4966,6 +4924,48 @@
   "instructor": "Liwia Łękawska",
   "spots_left": 1,
   "signup_url": "https://www.strefazajec.pl/course/go/course_id/93580",
+  "note": null,
+  "manual": false,
+  "unconfirmed": false,
+  "multisport": null,
+  "id": "aaf3807cad46",
+  "price_min": 100.0,
+  "price_unit": "miesiąc"
+ },
+ {
+  "title": "ZAJĘCIA TANECZNO - RUCHOWE",
+  "source": "strefa_zajec",
+  "url": "https://www.strefazajec.pl/course/view/id/93566",
+  "provider": "Miejski Ośrodek Kultury w Pszowie",
+  "city": "Pszów",
+  "venue": "MOK Pszów",
+  "address": null,
+  "district": null,
+  "categories": [
+   "Edukacja"
+  ],
+  "age_min": 36,
+  "age_max": 48,
+  "age_label": "3–4 lata",
+  "schedule": [
+   {
+    "day": 1,
+    "start": "16:00",
+    "end": null,
+    "note": "16:45"
+   }
+  ],
+  "schedule_text": null,
+  "price": "100 zł miesięcznie (4 zajęcia, raz w tygodniu) Termin: każdy wtorek, godz. 16:00–16:45",
+  "free": false,
+  "starts": "2026-09-01",
+  "ends": "2027-06-30",
+  "kind": "zajęcia",
+  "turns": [],
+  "description": "MaLi Akademia Ruchu i Zabawy",
+  "instructor": "Liwia Łękawska",
+  "spots_left": 1,
+  "signup_url": "https://www.strefazajec.pl/course/go/course_id/93566",
   "note": null,
   "manual": false,
   "unconfirmed": false,

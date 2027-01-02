@@ -2,7 +2,7 @@
  {
   "title": "Rodzinne warsztaty ceramiczne",
   "source": "mok_zory",
-  "url": "https://mok.zory.pl/wydarzenie-3859-rodzinne_warsztaty_ceramiczne-szczegoly-777770.html",
+  "url": "https://mok.zory.pl/wydarzenie-3860-rodzinne_warsztaty_ceramiczne-szczegoly-777810.html",
   "provider": "MOK Żory",
   "city": "Żory",
   "venue": null,
@@ -18,14 +18,14 @@
   "schedule": [
    {
     "day": 5,
-    "start": "09:30",
-    "end": "10:30",
+    "start": "10:36",
+    "end": "11:30",
     "note": null
    },
    {
     "day": 5,
-    "start": "10:36",
-    "end": "11:30",
+    "start": "09:30",
+    "end": "10:30",
     "note": null
    }
   ],
