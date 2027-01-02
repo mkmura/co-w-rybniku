@@ -1,6 +1,6 @@
 {
-  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka, Hobbypark w Bohumínie, Skalka Family Park, DinoPark Ostrava, Muzeum Zabawek w Ostrawie, Laguna i Kąpielisko Zdrój w Jastrzębiu, kolej w Rudach, park linowy w Radlinie, Park Linowy w Żorach, Trzy Wzgórza, Dimbo, Roszków, park przy tężni w Paruszowcu, Park nad Nacyną, FlyPark Radlin, Dżungla, Xtreme KiDS, Funzeum, Kolejkowo, House of Air, ZOO Ostrawa i Landek Park mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), Świat Techniki w Ostrawie ma współrzędne z Sygic Travel (zapis w stopniach i minutach przeliczony na ułamki), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny; free = false dla komercyjnych obiektów z biletami (cennik jest na stronie obiektu, nie przepisujemy go); bez pola = cena niepotwierdzona.",
-  "updated": "2027-01-01",
+  "_comment": "Miejsca na wycieczki z dziećmi: wybrane ręcznie, ze współrzędnymi z oficjalnego przewodnika Śląskiej Organizacji Turystycznej (slaskie.travel; pinezka stoi tam, gdzie prowadzi przycisk „wskazówki dojazdu” na stronie obiektu). Ceny celowo nie są przepisywane, bo często się zmieniają: przy każdym miejscu jest link do strony obiektu. Wyjątki od slaskie.travel: stadnina Aqua Brax, Rybaczówka, Hobbypark w Bohumínie, Skalka Family Park, DinoPark Ostrava, Muzeum Zabawek w Ostrawie, Laguna i Kąpielisko Zdrój w Jastrzębiu, kolej w Rudach, park linowy w Radlinie, Park Linowy w Żorach, Trzy Wzgórza, Dimbo, Roszków, park przy tężni w Paruszowcu, Park nad Nacyną, FlyPark Radlin, Dżungla, AnimalWorld w Zabrzu, Xtreme KiDS, Funzeum, Kolejkowo, House of Air, ZOO Ostrawa i Landek Park mają pinezkę z wizytówki w Mapach Google (kod plus albo adres w linku), Świat Techniki w Ostrawie ma współrzędne z Sygic Travel (zapis w stopniach i minutach przeliczony na ułamki), a Raciborski Gród z portalu odtur.pl, sprawdzonego z punktem w Komoot. Nowe miejsce dopisuj tylko z współrzędnymi ze źródła, nie zgadujemy. Pola: indoor = in (pod dachem), out (na dworze), both (część pod dachem); age_min/age_max w miesiącach; free = true tylko gdy źródło mówi, że wstęp jest bezpłatny; free = false dla komercyjnych obiektów z biletami (cennik jest na stronie obiektu, nie przepisujemy go); bez pola = cena niepotwierdzona.",
+  "updated": "2027-01-02",
   "places": [
     {
       "id": "pniowiec",
@@ -516,6 +516,21 @@
       "url": "https://www.facebook.com/p/Zagroda_3siostry-100063509713180",
       "source": {"label": "zdzieckiem.slaskie.travel", "url": "https://zdzieckiem.slaskie.travel/nature/1019441/zagroda-3-siostry-w-rybniku"},
       "checked": "2027-01-01"
+    },
+    {
+      "id": "animalworld_zabrze",
+      "name": "AnimalWorld, mini zoo i zagroda w Zabrzu",
+      "kind": "Zoo i zwierzęta",
+      "town": "Zabrze-Makoszowy",
+      "address": "ul. Karola Niedoby 11, Zabrze",
+      "lat": 50.265289, "lon": 18.758174,
+      "indoor": "out",
+      "free": false,
+      "blurb": "Mały, rodzinny mini zoo z zagrodą: dzieci podchodzą do zwierząt, karmią je i głaszczą (alpaki, ptaki, świnki morskie, kozy). Są lekcje o alpakach i lamach, warsztaty plastyczne, zajęcia „Mały Farmer” i urodziny na świeżym powietrzu. Bilety są płatne, z osobnymi stawkami dla dzieci do 3 i do 12 lat oraz biletem rodzinnym.",
+      "season": "Działa przez cały rok. Aktualne godziny podaje Facebook obiektu.",
+      "url": "https://www.animalworld.fun/",
+      "source": {"label": "Mapy Google (wizytówka)", "url": "https://www.google.com/maps/place/AnimalWorld/@50.2652887,18.7581743,17z"},
+      "checked": "2027-01-02"
     },
     {
       "id": "rybaczowka_wodzislaw",
