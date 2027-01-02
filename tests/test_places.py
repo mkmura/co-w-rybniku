@@ -259,3 +259,14 @@ def test_map_links_use_the_google_listing_when_there_is_a_place_id():
 def test_gliwice_leśne_pin_is_on_toszecka_not_two_km_away():
     p = place("lesne_gliwice")
     assert abs(p["lat"] - 50.3284) < 0.002 and abs(p["lon"] - 18.6512) < 0.002
+
+
+def test_workflow_stamps_scripts_with_a_version_so_phones_do_not_keep_old_code():
+    wf = (ROOT / ".github" / "workflows" / "update.yml").read_text(encoding="utf-8")
+    assert "?v=$v" in wf and "site/index.html" in wf
+
+
+def test_karwina_zoo_points_to_the_zoo_listing_the_user_gave():
+    p = place("park_bozeny_nemcove_karwina")
+    assert p["place_id"] == "ChIJJSCYdxtVEUcRr02nrWrByC4"
+    assert p["place_id"] in p["source"]["url"]

@@ -2659,16 +2659,16 @@
     },
     {
       "id": "park_bozeny_nemcove_karwina",
-      "name": "Park Boženy Němcové z mini zoo w Karwinie (Czechy)",
+      "name": "Mini zoo przy zamku Fryštát i park Boženy Němcové w Karwinie (Czechy)",
       "kind": "Szlak i przyroda",
       "town": "Karwina (Czechy)",
-      "address": "park B. Němcové, Karwina",
-      "lat": 49.850241, "lon": 18.538219,
-      "place_id": "ChIJW4csWF9VEUcR5RJOZAUdA64",
+      "address": "park B. Němcové 882/1, Karwina-Fryštát",
+      "lat": 49.849868, "lon": 18.539689,
+      "place_id": "ChIJJSCYdxtVEUcRr02nrWrByC4",
       "indoor": "out",
       "blurb": "Duży park zamkowy przy zamku Fryštát, połączony z parkiem zdrojowym w Darkowie. Jest w nim mini zoo, w którym zwierzęta można karmić przez ogrodzenie (jabłka, marchewki, kasztany), duży plac zabaw, jezioro z wypożyczalnią łódek, trasy rolkarskie i kawiarnia. Opinie chwalą spokój i zadbane zwierzęta, a mini zoo jest według nich raczej na krótką wizytę.",
       "hours": "całą dobę",
-      "source": {"label": "Mapy Google (wizytówka)", "url": "https://www.google.com/maps/place/?q=place_id:ChIJW4csWF9VEUcR5RJOZAUdA64"},
+      "source": {"label": "Mapy Google (wizytówka)", "url": "https://www.google.com/maps/place/?q=place_id:ChIJJSCYdxtVEUcRr02nrWrByC4"},
       "checked": "2027-01-02"
     },
     {
