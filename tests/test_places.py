@@ -241,7 +241,7 @@ def test_google_place_ids_are_well_formed_and_match_the_source_link():
         m = re.search(r"place_id:([A-Za-z0-9_-]+)", p["source"]["url"])
         if m:
             assert m.group(1) == p["place_id"], p["id"]
-    ids = [p["place_id"] for p in with_id if p["id"] not in ("mini_linowy_chorzow", "silesia_linowy")]
+    ids = [p["place_id"] for p in with_id]
     assert len(ids) == len(set(ids)), "ten sam place_id przy dwóch różnych miejscach"
 
 
@@ -270,3 +270,8 @@ def test_karwina_zoo_points_to_the_zoo_listing_the_user_gave():
     p = place("park_bozeny_nemcove_karwina")
     assert p["place_id"] == "ChIJJSCYdxtVEUcRr02nrWrByC4"
     assert p["place_id"] in p["source"]["url"]
+
+
+def test_places_that_google_reviews_call_closed_are_not_on_the_list_until_confirmed():
+    ids = {p["id"] for p in DATA["places"]}
+    assert not ids & {"silesia_linowy", "mini_linowy_chorzow", "park_miniatur_zywiec"}

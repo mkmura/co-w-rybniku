@@ -226,3 +226,6 @@ Przy okazji: pinezka Kąpieliska Leśnego w Gliwicach (slaskie.travel) leżała 
 Wpis Karwiny miał identyfikator wizytówki samego parku Boženy Němcové (2432 opinii), a użytkowniczka podała wizytówkę Mini Zoo przy zamku Fryštát („Zookoutek u zámku Fryštát”, 31 opinii). Wpis przełączony na tę wizytówkę i nazwany po zoo. Wniosek: gdy wpis łączy kilka atrakcji w jednym miejscu, a Google ma dla nich osobne wizytówki, bierzemy tę, którą ludzie faktycznie wyszukują (nazwa wpisu = nazwa wizytówki). Próg opinii nie dotyczy takich wpisów, jeśli park jest już na liście.
 
 Strona ładuje teraz skrypty i style z numerem wersji (`?v=` z hasha commita, dopisywane w workflow), żeby telefon nie trzymał starego kodu po wdrożeniu.
+
+### Zdjęte z listy (2027-01-02, za zgodą użytkowniczki)
+Śląski Park Linowy w Chorzowie (dwa wpisy: `silesia_linowy` i `mini_linowy_chorzow`, prawdopodobnie ten sam obiekt) i Park Miniatur w Żywcu (`park_miniatur_zywiec`). Opinie w Mapach Google piszą, że są zamknięte lub zaniedbane, a u organizatorów nie udało się tego potwierdzić (strona parklinowysilesia.eu była nieosiągalna). Wrócą na listę, gdy ktoś potwierdzi, że działają (np. wpis z godzinami otwarcia z wizytówki albo strony obiektu). Lista ma teraz 198 miejsc.

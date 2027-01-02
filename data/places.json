@@ -130,37 +130,6 @@
       "checked": "2027-01-01"
     },
     {
-      "id": "silesia_linowy",
-      "name": "Park Linowy Silesia",
-      "kind": "Park linowy",
-      "town": "Chorzów",
-      "address": "ul. Dojazdowa 1, Chorzów (Park Śląski)",
-      "lat": 50.277753, "lon": 18.998537,
-      "place_id": "ChIJ8-5-3HDSFkcRPvjrY6Gc6EE",
-      "indoor": "out",
-      "free": false,
-      "blurb": "Park linowy w Parku Śląskim: trasy na trzech poziomach trudności, 46 przeszkód i 8 tyrolek. Dla młodszych dzieci jest osobny mini park linowy obok. Uwaga: część opinii w Mapach Google pisze, że ten park jest zamknięty albo już nie istnieje, więc przed wyjazdem sprawdź to u organizatora.",
-      "season": "Sezon od czerwca do października.",
-      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/entertainment/19642/park-linowy-silesia-w-chorzowie"},
-      "checked": "2027-01-01"
-    },
-    {
-      "id": "mini_linowy_chorzow",
-      "name": "Mini park linowy w Chorzowie",
-      "kind": "Park linowy",
-      "town": "Chorzów",
-      "address": "ul. Dojazdowa 1, Chorzów (Park Śląski)",
-      "lat": 50.278974, "lon": 19.001884,
-      "place_id": "ChIJ8-5-3HDSFkcRPvjrY6Gc6EE",
-      "indoor": "out",
-      "free": false,
-      "age_label": "3–12 lat", "age_min": 36, "age_max": 144,
-      "blurb": "Dziecięcy park linowy: dziesięć przeszkód między drewnianymi domkami na palach, z siatkami zabezpieczającymi przed upadkiem. Młodsze dzieci dostają łatwiejszą trasę, starsze trudniejszą. Uwaga: część opinii w Mapach Google pisze, że park linowy w Parku Śląskim jest zamknięty albo już nie istnieje, więc przed wyjazdem sprawdź to u organizatora.",
-      "url": "http://www.parklinowysilesia.eu",
-      "source": {"label": "slaskie.travel", "url": "https://slaskie.travel/entertainment/19774/mini-park-linowy-w-chorzowie"},
-      "checked": "2027-01-01"
-    },
-    {
       "id": "rownica_linowy",
       "name": "Park Linowy na Równicy",
       "kind": "Park linowy",
@@ -1026,21 +995,6 @@
       "season": "Cały rok.",
       "url": "https://parkwdeche.pl",
       "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/1019452/park-w-deche"},
-      "checked": "2027-01-01"
-    },
-    {
-      "id": "park_miniatur_zywiec",
-      "name": "Park Miniatur w Żywcu",
-      "kind": "Muzea i zabytki",
-      "town": "Żywiec",
-      "address": "ul. Zamkowa 2 (Stary Zamek), Żywiec",
-      "lat": 49.68722, "lon": 19.2015,
-      "place_id": "ChIJwx3QVigmFEcRK95yA9KNeRE",
-      "indoor": "both",
-      "blurb": "Park tematyczny o dziejach właścicieli Żywca, od Komorowskich po Habsburgów: na zewnątrz stoi 23 miniatury budowli w skali 1:15 lub 1:33. W odrestaurowanym Pałacu Nowym są wystawy o życiu dworskim i miejskim. Uwaga: opinie w Mapach Google piszą, że park jest zaniedbany i od dłuższego czasu zamknięty, więc przed wyjazdem sprawdź to w muzeum.",
-      "season": "Cały rok.",
-      "url": "https://www.muzeum-zywiec.pl",
-      "source": {"label": "Śląskie z Dzieckiem", "url": "https://zdzieckiem.slaskie.travel/entertainment/15782/park-miniatur-w-zywcu"},
       "checked": "2027-01-01"
     },
     {
