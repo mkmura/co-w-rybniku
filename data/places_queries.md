@@ -110,8 +110,8 @@ Jeszcze nie ruszone: stadniny i zagrody poza Rybnikiem i Żorami (Racibórz, Wod
 **Uwagi z rundy 5.**
 
 - Narzędzie zwraca godziny na najbliższy tydzień, więc na przełomie roku są w nich dni świąteczne (np. 4–6 stycznia). Jeśli wizytówka ma pole `usual_weekday_hours`, zapisujemy te zwykłe godziny, a nie te z bieżącego tygodnia. Godziny letnich obiektów (kąpieliska, parki linowe) są w styczniu niepewne i opisujemy je jako sezonowe.
-- Sale zabaw, trampoliny i zwykłe place zabaw są w każdym mieście, więc w dużych miastach (Katowice, Tychy, Bielsko-Biała, Ostrawa) bierzemy najwyżej dwa najlepiej oceniane, z opiniami, które coś mówią (nie samo „Super”). Zwykłych miejskich pływalni bez zjeżdżalni i strefy rekreacji nie dodajemy.
-- Rosnąca lista w `places.json` jest wyborem, nie katalogiem: wpis ma sens, gdy obiekt jest czymś więcej niż kolejną salą zabaw na osiedlu (zwierzęta, nauka, woda, wspinaczka, duży teren).
+- (Zmiana z rundy 6.) Limit „najwyżej dwie sale zabaw na miasto” i zasada „bez zwykłych pływalni” z rundy 5 zostały **zniesione**: były moim pomysłem, nie wymaganiem, i działały wbrew celowi zakładki (szybko znaleźć coś dla dzieci, także w deszczu i zimą). Obowiązują tylko progi z góry tej listy, a odległość i rodzaj wybiera filtr na stronie.
+- Wpis odrzucamy tylko z powodu progów (ocena, liczba opinii, brak godzin), ostrzeżeń z opinii albo gdy to nie miejsce dla dzieci (np. pokoje gier dla grup, organizatorzy urodzin bez własnej sali).
 
 ## Runda 4 (2027-01-02)
 
@@ -135,7 +135,17 @@ Odrzucone albo odłożone:
 - Poniżej progów: Gryfne Alpaki (Mikołów, 73 opinie, wizyty tylko po rezerwacji), Dančí obora w Karwinie (78 opinii), Leśny Zakątek w Połomii (bez godzin), Fun4kids (Pszczyna, 68 opinii), MIKLAND (Pszczyna, 82 opinie), Xtreme KiDS Knurów (13 opinii), Figloraj (Żory, 65 opinii, a Żory mają już dwie sale), FILU (Jastrzębie, 36 opinii), Zagroda Uśmiechu Ujena (Bielsko, 60 opinii).
 - Po przeczytaniu opinii: Muzeum Fauny i Flory w Jaworzu (dwie ostre opinie o warunkach zwierząt), Beebeelandia w Knurowie (opinie o niebezpiecznym miejscu i braku nadzoru), Sala Zabaw Nibylandia (Katowice, opinie o zimnie), Śmieszek w Żorach (glony, płytka woda), MINI ZOO w Koszycach (ponad 100 km), FunHouse Katowice (salon gier i flipperów dla starszych, nie dla dzieci).
 - Bez konkretów: Zagroda Pod Kopytkiem (Dzimierz, 5,0 i 855 opinii, ale w opiniach tylko „Super”, a strony nie znalazłam; piątek–niedziela 15–19), Kolejka Górnośląska w Bytomiu (wizytówka ma „całą dobę”, brak rozkładu jazdy), plac zabaw w Zabrzu bez nazwy (pinezka 50.2877, 18.7682, 135 opinii, liny i pająki linowe; do zidentyfikowania).
-- Zwykłe pływalnie (Basen Zadole i Burowiec w Katowicach, Neptun i Delfin w Gliwicach, Aquarius w Zabrzu, Manta w Wodzisławiu, Goczuś w Goczałkowicach): dobre, ale to pływalnie do pływania, nie miejsca na wycieczkę. Są w zakładce „Zajęcia” i w Multisporcie, jeśli trzeba.
+- Zwykłe pływalnie: w rundzie 5 pominięte z własnego powodu („to pływalnie do pływania”), dopisane w rundzie 6 (patrz niżej).
+
+## Runda 6 (2027-01-02): zdjęcie limitu
+
+Po uwadze użytkowniczki („ale jak to”) sprawdziłam ponownie sale zabaw, parki trampolin i pływalnie bez limitu na miasto. Zapytania: „sala zabaw dla dzieci” dla Rybnika, Katowic, Bielska-Białej, Tychów, Gliwic, Wodzisławia, Żor, Raciborza, Jastrzębia-Zdroju, Pszczyny, Rudy Śląskiej, Chorzowa, Cieszyna, Mikołowa, Zabrza, Radlina i Rydułtów; „park trampolin” dla Katowic, Bielska-Białej i Tychów; „indoor hřiště pro děti Ostrava”; pływalnie: Rybnik (dwa zapytania), Żory, Wodzisław, Racibórz, Jastrzębie-Zdrój, Gliwice, Zabrze, Katowice, Tychy i Pszczyna.
+
+Dopisane (39): 30 sal zabaw i parków trampolin (Katowice: Nibylandia, Kropka, Fajne Miejsce, KOKO; Bielsko-Biała: Papaja Park, Kraina Kropka, Honolulu, Hakuna Matata, GOjump, Jumpownia; Tychy: Hip-Hop, Psotnikowo, Małolatek, Huhu, Jumpownia; Gliwice: Czary Mary; Żory: Figloraj; Jastrzębie: Magiczna Kraina, Klub Fikołki; Ruda Śląska: Golden Kids, Urwis, Akuko; Świętochłowice: Fun&Sport; Chorzów: HOPSA; Cieszyn: Kids Club; Czechowice-Dziedzice: Wyspa Skarbów; Zabrze: Bajkowy Labirynt, Pini Mini; Ostrawa: Jojopark, Children's Paradise) oraz 9 pływalni (Rybnik: MOSiR przy Jastrzębskiej i pływalnia Elektrowni; Wodzisław: Manta; Racibórz: ZSOMS; Gliwice: Delfin i Olimpijczyk; Katowice: Brynów, Burowiec, Zadole).
+
+Odrzucone z tego przejścia: poniżej progów (pływalnia MOSiR przy ul. Powstańców Śląskich w Rybniku 4,2; Neptun i Mewa w Gliwicach 4,2; Aquarius Kopernik w Zabrzu 4,2; pływalnia przy Markowickiej w Raciborzu 4,1; Family Club Racibórz 4,0; Radocha Pszczyna 4,1; Studio Wrażeń Żory bez godzin; Korona Kids i To Ci Heca Chorzów wg wizytówek zamknięte w poniedziałek, 91 i 65 opinii; Xtreme KiDS Gliwice i Ruda Śląska bez godzin lub 14 opinii); pływalnia MOSiR Tychy (wizytówka bez godzin); nie dla dzieci albo nie sala zabaw (Pixel XL Katowice: pokoje gier dla grup; Fabryka Przygody Zabrze: organizator urodzin; Podkręcone Radlin: lokal z godzinami do 1 w nocy; Jasna Gliwice: centrum sportowe). Nie dopisane z wcześniejszych rund, bo wpisane tylko z powodów progów: Gryfne Alpaki, Fun4kids i MIKLAND (Pszczyna) itd., patrz wyżej.
+
+Nadal nieprzeszukane: place zabaw w Rybniku, Żorach, Wodzisławiu i Raciborzu; pływalnie w Pszczynie i Bielsku-Białej; kompleksy basenowe poza miastami wymienionymi wyżej.
 
 ## Sprawdzone i odrzucone
 
