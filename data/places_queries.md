@@ -214,3 +214,10 @@ Dodane: Szyszka Park i Szczyrk Mountain Resort (slaskie.travel, współrzędne z
 - Nie udało się wczytać z naszej strony (timeout, ale to samo dotyczy pewnej strony muzeum w Chorzowie, więc to sieć, nie martwe strony): kapieliskolesne.pl, muzeumgpe-chorzow.pl, parklinowysilesia.eu, opprydultowy.eu. Zostawione bez zmian, do sprawdzenia przez kogoś z Polski.
 - Przyciski mają podpis zależny od adresu: „Strona internetowa”, „Strona na Facebooku” albo `url_label` z danych (artykuł, opis szlaku).
 - Kąpielisko Leśne (Gliwice): `kapieliskolesne.pl` nie otwierało się z naszej sieci, a zarządca (MZUK Gliwice) ogłosił 29.12.2026 gruntowną modernizację (ekspertyzy: niecki niebezpieczne; projekt do połowy lutego 2027, roboty możliwe od przełomu 2027/2028, brak informacji o sezonie 2027). Przycisk prowadzi do komunikatu zarządcy, w opisie jest uwaga. Do sprawdzenia wiosną, czy basen w ogóle ruszy.
+
+
+## Identyfikatory miejsc Google (2027-01-02)
+
+Przycisk „Otwórz w Google Maps” prowadził do samych współrzędnych (goła pinezka), a użytkowniczka chce wizytówki miejsca (nazwa, zdjęcia, godziny, opinie). Każdy wpis ma teraz pole `place_id`: dla wpisów z Map Google to identyfikator z linku źródłowego, dla starszych wpisów (ze slaskie.travel i innych źródeł) dopisany z wyszukiwania „nazwa, miejscowość” w Mapach Google. Przyjęty wynik musi leżeć blisko naszej pinezki i mieć tę samą nazwę. Wpisy bez identyfikatora (brak osobnej wizytówki): park linowy dla najmłodszych przy tężni w Paruszowcu i wodny plac zabaw w Tychach (Mapy mają tam tylko zwykły plac zabaw przy ul. Parkowej). Dla takich wpisów przycisk używa współrzędnych.
+
+Przy okazji: pinezka Kąpieliska Leśnego w Gliwicach (slaskie.travel) leżała 2,2 km od adresu Toszecka 137, poprawiona według Map. Mapy Google mają opinie, że Śląski Park Linowy w Chorzowie jest zamknięty lub nie istnieje, a Park Miniatur w Żywcu jest zaniedbany i zamknięty. Nie znaleziono potwierdzenia u organizatorów, więc wpisy zostają z ostrzeżeniem w opisie (do sprawdzenia).

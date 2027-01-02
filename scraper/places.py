@@ -17,6 +17,7 @@ from pathlib import Path
 KINDS = ["Park linowy", "Zoo i zwierzęta", "Basen i kąpielisko", "Nauka i technika", "Muzea i zabytki",
          "Szlak i przyroda", "Zabawa i rozrywka"]
 INDOOR = {"in", "out", "both"}
+PLACE_ID_RE = re.compile(r"^ChIJ[A-Za-z0-9_-]{20,}$")
 ID_RE = re.compile(r"^[a-z0-9_]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RYBNIK = (50.0971, 18.5463)  # środek miasta, od niego liczymy odległości
@@ -82,6 +83,8 @@ def validate(data: dict) -> list[str]:
         if (lo is not None or hi is not None) and not p.get("age_label"):
             bad("jest wiek, ale brak age_label")
 
+        if p.get("place_id") is not None and not PLACE_ID_RE.match(str(p["place_id"])):
+            bad("place_id to identyfikator miejsca z Map Google (zaczyna się od ChIJ)")
         if p.get("url") is not None and not re.match(r"^https?://", str(p["url"])):
             bad("url ma zaczynać się od http:// albo https://")
         if p.get("url_label") is not None and (not isinstance(p["url_label"], str) or not 0 < len(p["url_label"]) <= 40):

@@ -230,3 +230,32 @@ def test_link_label_is_short_and_needs_a_link():
     bad["places"][0]["url"] = "https://example.pl"
     bad["places"][0]["url_label"] = "x" * 41
     assert any("url_label" in x for x in places.validate(bad))
+
+
+def test_google_place_ids_are_well_formed_and_match_the_source_link():
+    """Przycisk „Otwórz w Google Maps” prowadzi do wizytówki, gdy jest place_id. Identyfikator ze źródła ma być ten sam."""
+    with_id = [p for p in DATA["places"] if p.get("place_id")]
+    assert len(with_id) >= 190
+    for p in with_id:
+        assert re.match(r"^ChIJ[A-Za-z0-9_-]{20,}$", p["place_id"]), p["id"]
+        m = re.search(r"place_id:([A-Za-z0-9_-]+)", p["source"]["url"])
+        if m:
+            assert m.group(1) == p["place_id"], p["id"]
+    ids = [p["place_id"] for p in with_id if p["id"] not in ("mini_linowy_chorzow", "silesia_linowy")]
+    assert len(ids) == len(set(ids)), "ten sam place_id przy dwóch różnych miejscach"
+
+
+def test_validate_rejects_a_broken_place_id():
+    data = copy.deepcopy(DATA)
+    data["places"][0]["place_id"] = "nie-jest-identyfikatorem"
+    assert any("place_id" in msg for msg in places.validate(data))
+
+
+def test_map_links_use_the_google_listing_when_there_is_a_place_id():
+    js = (ROOT / "site" / "miejsca.js").read_text(encoding="utf-8")
+    assert "query_place_id=" in js and "destination_place_id=" in js
+
+
+def test_gliwice_leśne_pin_is_on_toszecka_not_two_km_away():
+    p = place("lesne_gliwice")
+    assert abs(p["lat"] - 50.3284) < 0.002 and abs(p["lon"] - 18.6512) < 0.002

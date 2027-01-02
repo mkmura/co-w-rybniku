@@ -27,8 +27,14 @@ window.Miejsca = (() => {
 
   const placesWord = (n) => plural(n, "miejsce", "miejsca", "miejsc");
   const color = (p) => COLORS[p.kind] || "#66666c";
-  const openLink = (p) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
-  const routeLink = (p) => `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`;
+  // Z identyfikatorem miejsca (place_id) Mapy otwierają wizytówkę: nazwę, zdjęcia, godziny i opinie.
+  // Gdyby identyfikator się zestarzał, Mapy wyszukają miejsce po nazwie. Bez identyfikatora jest goła pinezka.
+  const openLink = (p) => p.place_id
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name)}&query_place_id=${encodeURIComponent(p.place_id)}`
+    : `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+  const routeLink = (p) => p.place_id
+    ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.name)}&destination_place_id=${encodeURIComponent(p.place_id)}`
+    : `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`;
   /** Podpis przycisku ze stroną: wiadomo, czy to strona obiektu, Facebook czy tylko opis. */
   const pageLabel = (p) => {
     if (p.url_label) return p.url_label;
