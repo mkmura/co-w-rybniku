@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "statuses": {
   "auto": "Pobierane automatycznie",
   "reczne": "Wpisane ręcznie (strażnik pilnuje zmian)",
@@ -61,13 +61,32 @@
    "name": "Miejska Biblioteka Publiczna w Rybniku",
    "section": "wydarzenia",
    "status": "auto",
-   "how": "Parser kalendarza biblioteki, scraper/sources/biblioteka.py.",
+   "how": "Parser kalendarza biblioteki, scraper/sources/biblioteka.py. Wpisy bez daty w polu (zdarza się, np. Tu Kino we wrześniu) czytamy z tekstu: harmonogram z listy albo jedna fraza „dzień tygodnia, data, godzina”, ale nie przy słowie „zapisy”.",
    "urls": [
     "https://www.biblioteka.rybnik.pl/wydarzenia/"
    ],
-   "notes": "",
+   "notes": "Cykle Tu Czytamy i Tu Kino trafiają do „Dla dzieci”. Seans Tu Kino pojawia się w kalendarzu zwykle 2–3 tygodnie przed terminem (grudniowy, 17.12, wpisano 25.11), więc styczniowego 2.01.2027 jeszcze nie ma.",
    "watch": [],
-   "checked": "2026-12-19"
+   "checked": "2027-01-02"
+  },
+  {
+   "id": "tuczytamy",
+   "name": "Tu Czytamy, Tu Sztuka, Tu Kino (tuczytamy.pl, kalendarz)",
+   "section": "wydarzenia",
+   "status": "odlozone",
+   "how": "Strona ma własny kalendarz miesięczny (/nasz-kalendarz/?mo=M&yr=RRRR) i podstrony /events/<nazwa>/ z wiekiem, miejscem i informacją o zapisach (wtyczka Events Manager). 2.01.2027 kalendarz miał tylko dwa wpisy z grudnia (1.12 i 17.12), styczeń był pusty. Kanał iCal (/events/?ical=1) oddał mi tylko 50 najstarszych wpisów z 2024 roku, a parametr scope=future nic nie zmienił.",
+   "urls": [
+    "https://tuczytamy.pl/nasz-kalendarz/",
+    "https://tuczytamy.pl/events/?ical=1"
+   ],
+   "notes": "Terminy Tu Czytamy i Tu Kino mamy wcześniej z kalendarza biblioteki. Warto wrócić, gdy strona zacznie wyprzedzać bibliotekę albo gdy kanał iCal zacznie zwracać przyszłe terminy: dochodzą z niej Tu Sztuka (Galeria Rzeczna, Edukatorium Juliusz, Teatr Gliwice), wiek i cena warsztatów.",
+   "watch": [
+    {
+     "url": "https://tuczytamy.pl/nasz-kalendarz/?mo=2&yr=2027",
+     "why": "czy w kalendarzu pojawiły się terminy (Tu Kino, Tu Sztuka)"
+    }
+   ],
+   "checked": "2027-01-02"
   },
   {
    "id": "teatr_ziemi",
