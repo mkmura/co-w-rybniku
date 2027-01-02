@@ -121,6 +121,43 @@ def test_biblioteka_schedule_wraps_to_next_year_and_ignores_plain_lists():
     assert biblioteka.parse_schedule("<p>Bez listy</p>", start) == []
 
 
+def _dateless(title, html, posted="2026-09-03T14:10:00"):
+    return {"id": 9, "link": "https://www.biblioteka.rybnik.pl/wydarzenia/x/", "title": {"rendered": title}, "date": posted,
+            "excerpt": {"rendered": ""}, "content": {"rendered": html}, "kategoria_wydarzenia": [],
+            "meta_box": {"pimbp_event_date": "", "pimbp_event_hour": "", "pimbp_event_admission_type": ""}}
+
+
+def test_biblioteka_event_with_empty_date_field_takes_the_date_from_the_text():
+    """Seans „Tu Kino we wrześniu” miał puste pole daty, a termin tylko w tekście (odtworzone z opisu strony)."""
+    now = datetime(2026, 9, 10, 9, 0, tzinfo=TZ)
+    html = "<p>Zapraszamy na rodzinny seans w czwartek, 24 września, w godzinach 17:00–18:30. Wstęp wolny, obowiązują zapisy.</p>"
+    (e,) = biblioteka.parse_events([_dateless("Tu Kino we wrześniu: „Pamiętniki Tatusia Muminka”", html)], {}, {}, now)
+    assert (e.start, e.end, e.has_time) == (datetime(2026, 9, 24, 17, 0, tzinfo=TZ), datetime(2026, 9, 24, 18, 30, tzinfo=TZ), True)
+    assert "Dla dzieci" in e.categories and e.venue == "Biblioteka"
+
+
+def test_biblioteka_empty_date_field_does_not_invent_events():
+    now = datetime(2026, 9, 18, 9, 0, tzinfo=TZ)
+    # termin ruszenia zapisów to nie termin zajęć
+    signup = "<p>Zapisy ruszają w poniedziałek, 21 września, o godz. 9:00.</p>"
+    assert biblioteka.parse_events([_dateless("Tu czytamy – trwają zapisy", signup)], {}, {}, now) == []
+    assert biblioteka.parse_events([_dateless("Ogłoszenie", "<p>Biblioteka zaprasza do czytania.</p>")], {}, {}, now) == []
+    # przeszły termin jest odfiltrowany jak każdy inny
+    past = "<p>Seans odbył się w czwartek, 3 września, o godz. 17:00.</p>"
+    assert biblioteka.parse_events([_dateless("Tu Kino", past)], {}, {}, now) == []
+
+
+def test_biblioteka_empty_date_field_with_schedule_list_and_year_wrap():
+    now = datetime(2026, 12, 20, 9, 0, tzinfo=TZ)
+    html = "<ul><li>5 stycznia 10.00 Tu Czytamy 0-2</li><li>12 stycznia 17.00 Tu Czytamy 3-6</li></ul>"
+    events = biblioteka.parse_events([_dateless("Tu czytamy w styczniu", html, posted="2026-12-18T10:00:00")], {}, {}, now)
+    assert [(e.start.year, e.start.month, e.start.day, e.title) for e in events] == [
+        (2027, 1, 5, "Tu Czytamy 0-2"), (2027, 1, 12, "Tu Czytamy 3-6")]
+    one = "<p>Seans w sobotę, 9 stycznia, o godz. 11.00.</p>"
+    (e,) = biblioteka.parse_events([_dateless("Tu Kino w styczniu", one, posted="2026-12-18T10:00:00")], {}, {}, now)
+    assert e.start == datetime(2027, 1, 9, 11, 0, tzinfo=TZ)
+
+
 def test_tu_czytamy_and_tu_kino_are_children_events():
     from scraper.textutil import classify
 

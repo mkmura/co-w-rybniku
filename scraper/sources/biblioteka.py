@@ -6,7 +6,7 @@ wstępu siedzą w polu meta_box (pimbp_event_*).
 from __future__ import annotations
 
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import requests
 
@@ -57,6 +57,52 @@ def parse_schedule(content_html: str, start: datetime) -> list[tuple[datetime, s
     return out
 
 
+_WEEKDAYS = r"(?:poniedziałek|poniedzialek|wtorek|środę|srodę|środa|sroda|czwartek|piątek|piatek|sobotę|sobote|niedzielę|niedziele)"
+# „w czwartek, 24 września, w godzinach 17:00–18:30” albo „w sobotę 9 stycznia o godz. 10.00”
+_DATED_PHRASE = re.compile(
+    r"\b" + _WEEKDAYS + r",?\s+(\d{1,2})\s+(" + "|".join(MONTHS) + r")(?:\s+(\d{4}))?[\s,]*"
+    r"(?:w\s+godzinach|o\s+godzinie|o\s+godz\.?|godz\.?|od\s+godz\.?|o)?\s*(\d{1,2})[.:](\d{2})"
+    r"(?:\s*[–—-]\s*(\d{1,2})[.:](\d{2}))?",
+    re.IGNORECASE,
+)
+
+
+def guess_dates(item: dict, content_html: str, now: datetime) -> tuple[datetime | None, datetime | None, bool]:
+    """Termin wydarzenia, gdy redakcja zostawiła pole daty puste, a datę wpisała tylko w tekście.
+
+    Tak było z seansem „Tu Kino we wrześniu” (data tylko w opisie: „w czwartek, 24 września, w godzinach 17:00–18:30”).
+    Bierzemy albo harmonogram z listy w opisie, albo jedną frazę „dzień tygodnia + data + godzina”. Frazę zaraz po słowie
+    „zapisy” pomijamy, bo to termin ruszenia zapisów, a nie samo wydarzenie. Zwraca (początek, koniec, czy_jest_godzina)."""
+    posted = now
+    raw = str(item.get("date") or "")
+    if re.match(r"\d{4}-\d{2}-\d{2}", raw):
+        posted = datetime(int(raw[:4]), int(raw[5:7]), int(raw[8:10]), tzinfo=TZ)
+    schedule = parse_schedule(content_html, posted)
+    if len(schedule) >= 2:
+        times = [w for w, _ in schedule]
+        return min(times), max(times), True
+    text = _plain(content_html)
+    for m in _DATED_PHRASE.finditer(text):
+        if "zapis" in text[max(0, m.start() - 60):m.start()].lower():
+            continue
+        month = MONTHS[m[2].lower()]
+        year = int(m[3]) if m[3] else posted.year
+        try:
+            start = datetime(year, month, int(m[1]), int(m[4]), int(m[5]), tzinfo=TZ)
+        except ValueError:
+            continue
+        if not m[3] and start < posted.replace(hour=0, minute=0) - timedelta(days=3):
+            start = start.replace(year=year + 1)  # wpis z grudnia zapowiada seans w styczniu
+        end = None
+        if m[6]:
+            try:
+                end = start.replace(hour=int(m[6]), minute=int(m[7]))
+            except ValueError:
+                end = None
+        return start, end, True
+    return None, None, False
+
+
 def _dt(date: str | None, hour: str | None) -> tuple[datetime | None, bool]:
     if not date:
         return None, False
@@ -70,14 +116,17 @@ def parse_events(items: list[dict], branches: dict[int, str], categories: dict[i
     events = []
     for it in items:
         meta = it.get("meta_box") or {}
+        content_html = (it.get("content") or {}).get("rendered", "")
         start, has_time = _dt(meta.get("pimbp_event_date"), meta.get("pimbp_event_hour"))
-        if start is None:
-            continue
-        end, _ = _dt(meta.get("pimbp_event_date_end") or meta.get("pimbp_event_date"), meta.get("pimbp_event_hour_end"))
+        if start is None:  # pole daty puste: szukamy terminu w tekście wpisu
+            start, end, has_time = guess_dates(it, content_html, now)
+            if start is None:
+                continue
+        else:
+            end, _ = _dt(meta.get("pimbp_event_date_end") or meta.get("pimbp_event_date"), meta.get("pimbp_event_hour_end"))
         if (end or start) < now.replace(hour=0, minute=0):
             continue
         title = clean(it.get("title", {}).get("rendered", ""))
-        content_html = (it.get("content") or {}).get("rendered", "")
         description = _plain(it.get("excerpt", {}).get("rendered", ""))[:400]
         if not description:  # bez zajawki bierzemy pierwszy akapit opisu
             first = re.search(r"<p[^>]*>(.*?)</p>", content_html, flags=re.DOTALL | re.IGNORECASE)

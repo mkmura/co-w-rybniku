@@ -11,7 +11,7 @@ Program (Python) pobiera dane ze stron instytucji, łączy duplikaty i zapisuje 
 | Kalendarz Urzędu Miasta (rybnik.eu) | JSON + strona każdego wydarzenia |
 | Dom Kultury Chwałowice | strona „Repertuar” (tekst, parsowany regułami) |
 | Dom Kultury Boguszowice | API kalendarza WordPressa (The Events Calendar) |
-| Biblioteka Publiczna w Rybniku | API WordPressa (data, godzina i „za darmo” są w danych) |
+| Biblioteka Publiczna w Rybniku | API WordPressa (data, godzina i „za darmo” są w danych; gdy pole daty jest puste, termin czytamy z tekstu wpisu). Cykle „Tu czytamy” i „Tu Kino” są w kategorii „Dla dzieci” |
 | Teatr Ziemi Rybnickiej | lista wydarzeń na stronie teatru: spektakle, koncerty, kino DKF Ekran, wystawy, Harcówka |
 | Galeria Sztuki Rzeczna | WordPress API strony galerii (miesięczny program, cykl „Rodzinne soboty”) + lista aktualnych wystaw |
 | Zabytkowa Kopalnia Ignacy | publiczna mapa strony (sitemap) → strony ostatnich wydarzeń (data, miejsce, bilety); API WordPressa jest tam zamknięte, więc go nie używamy |
