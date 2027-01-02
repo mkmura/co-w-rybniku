@@ -1,4 +1,4 @@
-# pobrano: 2027-01-01T13:51+01:00
+# pobrano: 2027-01-02T10:07+01:00
 === MIEJSCE: Rybnik Boguszowice ===
 Przejdź do treści
 ZAPISY
@@ -6,7 +6,6 @@ ZAPISY
 Miejsce
 
 1
-Online
 Katowice Zadole
 Katowice Śródmieście SP10
 Rybnik Boguszowice
@@ -22,7 +21,7 @@ Dzień
 
 Miejsce: Rybnik Boguszowice
 WYCZYŚĆ FILTRY
-Wyświetlono 2 z 46 kursów.
+Wyświetlono 2 z 48 kursów.
 CZWARTEK
 Pływanie
 17:00 – 17:45
@@ -48,7 +47,6 @@ ZAPISY
 Miejsce
 
 1
-Online
 Katowice Zadole
 Katowice Śródmieście SP10
 Rybnik Boguszowice
@@ -64,7 +62,7 @@ Dzień
 
 Miejsce: Rybnik Elektrownia
 WYCZYŚĆ FILTRY
-Wyświetlono 6 z 46 kursów.
+Wyświetlono 6 z 48 kursów.
 PIĄTEK
 Pływanie
 15:30 – 16:00
@@ -122,7 +120,6 @@ ZAPISY
 Miejsce
 
 1
-Online
 Katowice Zadole
 Katowice Śródmieście SP10
 Rybnik Boguszowice
@@ -138,7 +135,7 @@ Dzień
 
 Miejsce: Rybnik Yntka
 WYCZYŚĆ FILTRY
-Wyświetlono 9 z 46 kursów.
+Wyświetlono 9 z 48 kursów.
 PONIEDZIAŁEK
 Pływanie
 18:00 – 18:45
