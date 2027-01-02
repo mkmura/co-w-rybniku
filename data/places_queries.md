@@ -105,7 +105,7 @@ Do listy bierzemy tylko szlaki zrobione dla dzieci (postacie, zadania, gra teren
 | stadnina, jazda konna dla dzieci | Rybnik i Żory | 2027-01-02 |
 | tematyczny plac zabaw | Gliwice, Zabrze, Katowice, Tychy, Pszczyna, Bielsko-Biała, Cieszyn | 2027-01-02 |
 
-Jeszcze nie ruszone: skanseny i kolejki osobno dla każdej okolicy. Stadniny i zagrody (runda 8) oraz czeskie parki, aquaparki i place zabaw poza Ostrawą (runda 8) są przeszukane. Place zabaw w Rybniku, Żorach, Wodzisławiu, Raciborzu, Jastrzębiu i Radlinie przeszukane w rundzie 7.
+Jeszcze nie ruszone: nic większego. Stadniny, zagrody, czeskie parki, aquaparki i place zabaw poza Ostrawą (runda 8) oraz skanseny i kolejki wąskotorowe (runda 9) są przeszukane. Place zabaw w Rybniku, Żorach, Wodzisławiu, Raciborzu, Jastrzębiu i Radlinie przeszukane w rundzie 7.
 
 **Uwagi z rundy 5.**
 
@@ -163,7 +163,15 @@ Dopisane (21): 5 stajni (Standura w Łące, Lukasyna, SandEta, Tynka w Skrzyszow
 
 Odrzucone albo odłożone: poniżej progów (Maxík Karviná 42 opinie, Zookoutek Fryštát 31 opinii, Park Dakol 22, KennyPark 16, Prckův ráj Havířov 3,8, Dětský svět Breda Opava 3,5, Katowice Riding Club 3,8), bez godzin (Stajnia Capriola 4,0, Respondek Ranch, Stajnia Bogdanka, Lanový park Veverák 100 km), nie dla dzieci albo niejasne (Relax Centrum Třinec to restauracja i wellness, Lesopark Třinec to zwykły las, Dětské hřiště w Karvinie to ten sam park co Boženy Němcové). Pokazowa Zagroda Żubrów w Pszczynie i pozostałe zagrody (Aqua Brax, Zagroda Żubrów w Raciborzu, Zwierzakowo, Wiejska Przygoda, Mini Zoo Żywiec) już były na liście. Wpisy bez godzin w wizytówce (Standura, gdzie Mapy pokazują tylko „całą dobę”, oraz kąpielisko w Opawie) nie mają pola `hours`.
 
-Nadal nieprzeszukane: skanseny i kolejki osobno dla każdej okolicy.
+Nadal nieprzeszukane: brak większych białych plam. Do sprawdzenia zostają pojedyncze miejsca z listy „Do sprawdzenia” (np. Skatepark Rybnik, Park Kozie Górki, Fikolandia, Chatka Puchatka, Kopalnia Guido).
+
+### Runda 9 (2027-01-02): skanseny i kolejki wąskotorowe
+
+Zapytania (Mapy Google, okolica 100 km od Rybnika): skansen / muzeum pod gołym niebem na Śląsku, w Małopolsce (Wadowice, Wygiełzów, Zator), w Cieszynie, Wiśle i Ustroniu; kolejka wąskotorowa na Śląsku i w Małopolsce (Żywiec, Bielsko), Bytom, Tarnowskie Góry, Gliwice; skansen kolejowy i muzeum kolejnictwa; po czesku: skanzen (Ostrawa, Frýdek-Místek, Nový Jičín, Opava, Hlučín, Krnov, Bruntál), Valašské muzeum v přírodě, úzkorozchodná železnice, muzeum Tatra w Kopřivnicy, obora Hukvaldy.
+
+Dopisane (9): skanseny w Wygiełzowie i Sidzinie, parowozownia kolei wąskotorowej w Bytomiu-Karbiu (jeden wpis na całą linię Bytom–Miasteczko Śląskie–Tarnowskie Góry), skansen w Rožnovie pod Radhoštěm, kolejka w Osoblazie, Muzeum Kolejnictwa w Ostrawie, Muzeum Regionalne Na Grapie w Jaworzynce oraz dwa muzea Tatry w Kopřivnicy (osobowe i ciężarowe, bilet łączony).
+
+Odrzucone albo odłożone: skansen Chabówka (4,6, ale ok. 114 km), Skansen Kowalski w Woźnikach (14 opinii), skanzeny w Malých Hošticach (5 opinii) i w Bolaticach (26 opinii), Krňovice i Zahradní železnice (ponad 100 km), Obora Hukvaldy (4,8, ale opinie bez treści, a godziny wyglądają na letnie), zwykłe muzea regionalne bez wątku dla dzieci (Muzeum Beskidzkie w Wiśle, Muzeum Śląska Cieszyńskiego, Muzeum Novojičínska, Dworzec Dobrych Myśli w Ustroniu to kawiarnia), pozostałe przystanki kolejki w Bytomiu, Miasteczku Śląskim i Tarnowskich Górach (ta sama linia co wpis z Karbia), Średniowieczna Wioska w Chorzowie (część Górnośląskiego Parku Etnograficznego, który już jest na liście), stacja Paproć w Rudach (ta sama kolej co wpis „Kolej Wąskotorowa w Rudach”).
 
 ## Sprawdzone i odrzucone
 
